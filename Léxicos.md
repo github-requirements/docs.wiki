@@ -9,9 +9,9 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É o arquivo criado automaticamente ou manualmente para definir quais arquivos não serão levados ao [[repositório remoto]]  |
 | **Impacto**     | Uma lista de arquivos definidas para cada projeto ou globalmente não são enviadas ao repositório, evitando assim uma sobrecarga ou a publicação de arquivos indevidos  |
 
-## A
+<!-- ## A
 
-## B
+## B -->
 
 ## C
 #### Commit
@@ -20,11 +20,11 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É o nome dado ao ato de encapsular e submeter um grupo de código ao [[repositório local]], coloquialmente a ação pode ser referenciada como *commitar*.  |
 | **Impacto**     | O grupo de arquivos selecionados são reservados e preparados para serem enviados ao [[repositório remoto]], gerando uma nova submissão ao registro de commits (log) |
 
-## D
+<!-- ## D
 
 ## E
 
-## F
+## F -->
 
 ## G
 #### Git (plataforma)
@@ -38,7 +38,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É a plataforma web que permite a interação entre usuários e a plataforma e infraestrutura do Github, é o principal site de acesso ao Github |
 | **Impacto**     | É o centralizador da plataforma de versionamento que utiliza o [[Git]] como base para o gerenciamento de versões  |
 
-## H
+<!-- ## H
 
 ## I
 
@@ -52,7 +52,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## N
 
-## O
+## O -->
 
 ## P
 #### Push
@@ -61,7 +61,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É o procedimento de envio de mudanças realizadas “committed” por um usuário para um repositório remoto. O usuário realiza as mudanças no código, faz o commit das mudanças e depois faz o push das mudanças. |
 | **Impacto**     | As mudanças são distribuídas no repositório remoto, assim outros usuários podem ter acesso às alterações. |
 
-## Q
+<!-- ## Q -->
 
 ## R
 #### Repositório Local
@@ -76,7 +76,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**     | Repositório [[Git]] que é hospedado no Github, que o foco é abrigar um repositório previamente [[local]] e agora pode ser compartilhado e utilizado por diversos [[colaboradores]]. |
 | **Impacto**   | Objeto nos qual ações como [[push]], [[pull] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
 
-## S
+<!-- ## S
 
 ## T
 
@@ -90,4 +90,4 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## Y
 
-## Z
+## Z -->
