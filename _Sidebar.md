@@ -3,7 +3,7 @@
 ## **Sobre**
 * [Github](https://github.com/about)
 * [[Projeto]]
-    * [Home Page WIP](http://github-requirements.github.io/docs/)
+    * [Home Page (WIP)](http://github-requirements.github.io/docs/)
 * [[Equipe]]
 
 ### Metodologia
