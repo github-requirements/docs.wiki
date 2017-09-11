@@ -60,6 +60,18 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Colaborando com issues e pull requests
 ### Construindo uma comunidade consistente
 ### Administrando colaboradores de um repositório
+| **Título** | Atribuindo issues a outros usuários |
+| ------------- | ------------- |
+| **Objetivo** | Atribuir responsáveis para a solução de uma issue |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Projeto, issue, colaboradores |
+| **Episódios** | O usuário acessa a página do repositório.  
+| | O usuário acessa a página de issues.
+| | O usuário cria uma nova issue ou seleciona uma existente.
+| | O usuário procura colaboradores através de seu username, tomando em conta que é possível escolher um número máximo de colaboradores.
+| | O usuário clica em “atribuir”.
+
 ### Administrando repositório remotos
 ### Hospedando seus lançamentos
 ### Visualizando dados de um repositório e gráficos
