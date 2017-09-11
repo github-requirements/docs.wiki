@@ -7,7 +7,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Sobre o Github -->
 ### Utilizando o Git
 #### 
-| **Titulo**  | Ignorando arquivos e pastas (gitignore) |
+| **Titulo**  | Ignorar arquivos e pastas (gitignore) |
 | ------------- | ------------- |
 | **Objetivo** | Ignorar arquivos não desejados na [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto) do [Git](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#git-plataforma) |
 | **Contexto** | Utilização diária e configuração |
@@ -19,7 +19,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | | O usuário faz o [commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit) do arquivo .gitignore configurado
 | | O usuário faz o [push](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#push) do [commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit) ao repositório remoto do Git |
 
-| **Título** | Bloqueando a exposição do email pessoal nos pushes do Git |
+| **Título** | Bloquear a exposição do email pessoal nos pushes do Git |
 | ------------- | ------------- |
 | **Objetivo** | Não expor emails pessoais durante a utilização de um [push](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#push) num repositório [Git](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#git-plataforma) |
 | **Contexto** | Utilização diária e configuração |
@@ -33,7 +33,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | | O usuário clica em Block command line pushes that expose my email |
 
 ### Criando e administrando a conta do Github
-| **Título** | Obtendo assinatura premium para conta de usuário |
+| **Título** | Obter assinatura premium para conta de usuário |
 | ------------- | ------------- |
 | **Objetivo** | Obter os recursos de assinatura premium na conta do usuário |
 | **Contexto** | Atualização de Conta |
@@ -60,7 +60,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Colaborando com issues e pull requests
 ### Construindo uma comunidade consistente -->
 ### Administrando colaboradores de um repositório
-| **Título** | Atribuindo issues a outros usuários |
+| **Título** | Atribuir issues a outros usuários |
 | ------------- | ------------- |
 | **Objetivo** | Atribuir responsáveis para a solução de uma issue |
 | **Contexto** | Gerenciamento de Projeto |
@@ -83,7 +83,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Wiki
 ### Automação -->
 ### Customizando seu ambiente de trabalho no Github
-| **Título** | Criando um quadro de projeto |
+| **Título** | Criaar um quadro de projeto |
 | ------------- | ------------- |
 | **Objetivo** | Criar um workflow personalizado para as necessidades do projeto. |
 | **Contexto** | Gerenciamento de Projeto |
