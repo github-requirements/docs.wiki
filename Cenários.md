@@ -83,7 +83,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Wiki
 ### Automação -->
 ### Customizando seu ambiente de trabalho no Github
-| **Título** | Criaar um quadro de projeto |
+| **Título** | Criar um quadro de projeto |
 | ------------- | ------------- |
 | **Objetivo** | Criar um workflow personalizado para as necessidades do projeto. |
 | **Contexto** | Gerenciamento de Projeto |
