@@ -1,9 +1,9 @@
 ![Github](http://www.pngall.com/wp-content/uploads/2016/04/Github-Transparent.png)
 
 ## **Sobre**
-* [[Github]]
+* [Github](https://github.com/about)
 * [[Projeto]]
-    * [GitHub Page](http://github-requirements.github.io/docs/)
+    * [Home Page](http://github-requirements.github.io/docs/)
 * [[Equipe]]
 
 ### Metodologia
