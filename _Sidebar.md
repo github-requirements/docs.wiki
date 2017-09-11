@@ -8,7 +8,10 @@
 
 ### Metodologia
 * [[Metodologia utilizada]]
-* [[Método de Elicitação e Priorização (F.A.R.P.A.S)]]
+* [[Questionários]]
+   * [[Questionário de Abertura]]
+* [[Entrevistas]]
+   * [[Entrevista de Abertura]]
 * [[RichPictures]]
    * [[RichPicture 1]]
    * [[RichPicture 2]]
@@ -17,6 +20,7 @@
    * [[Argumentação 1]]
    * [[Argumentação 2]]
    * [[Argumentação 3]]
+* [[Método de Elicitação e Priorização (F.A.R.P.A.S)]]
 
 ### Gerência do Projeto
 * [[Plano de Gerência]]
