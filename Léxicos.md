@@ -53,13 +53,18 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## K
 
-## L
+## L  -->
 
 ## M
+#### Mesclar um pull request - Verbo
+| Termo         | Push - Verbo |
+| ------------- | ------------- |
+| **Noção**       | É o procedimento de mesclar alterações feitas por um [[colaborador]] ou um [[contribuidor]] ao [[repositório]] do projeto. |
+| **Impacto**     | As alterações são disponibilizadas no repositório. O usuário é incluído como colaborador, ou contribuidor se ele não tiver acesso de escrita ao repositório. |
 
-## N
+<!-- ## N
 
-## O -->
+## O
 
 ## P
 #### Push
