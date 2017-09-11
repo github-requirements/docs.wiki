@@ -1,5 +1,4 @@
 # Github: Requisitos de Software 2/2017
-## Universidade de Brasília - Faculdade do Gama
 
 <a href="https://github.com"><img src="https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-512.png" align="left" height="100" hspace="10" vspace="6"></a>
 
@@ -26,3 +25,5 @@ Este repositório possui informações levantadas durante o segundo semestre de 
 | Varley Silva        | [@varleysilva](https://github.com/varleysilva)         | varleysilva@me.com            |
 | Weyler Almeida        | [@weyleralmeida](https://github.com/weyleralmeida)         | weyler180@gmail.com           |
 | Victor Leite       | [@victorsfleite](https://github.com/victorsfleite)         | victorsfleite@gmail.com         |
+
+#### Universidade de Brasília - Faculdade do Gama - Requisitos de Software 2/2017
