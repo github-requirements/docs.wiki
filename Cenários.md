@@ -6,6 +6,32 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Configuração de Ambiente
 ### Sobre o Github
 ### Utilizando o Git
+#### 
+| **Titulo**  | Ignorando arquivos e pastas (gitignore) |
+| ------------- | ------------- |
+| **Objetivo** | Ignorar arquivos não desejados na [[repositório remoto]] do [[Git]] |
+| **Contexto** | Utilização diária e configuração |
+| **Atores** | Usuário; Gerente de Configuração |
+| **Recursos** | Projeto, repositório |
+| **Episódios** | O usuário determina quais seriam os arquivos a serem ignorados
+| | O usuário cria um arquivo [[.gitignore]] localmente
+| | O usuário adiciona o caminho para os arquivos a serem ignorados no .gitignore
+| | O usuário faz o [[commit]] do arquivo .gitignore configurado
+| | O usuário faz o [[push]] do commit ao repositório remoto do Git |
+
+| **Título** | Bloqueando a exposição do email pessoal nos pushes do Git |
+| ------------- | ------------- |
+| **Objetivo** | Não expor emails pessoais durante a utilização de um [[push]] num repositório Git |
+| **Contexto** | Utilização diária e configuração |
+| **Atores** | Usuário |
+| **Recursos** | Projeto, repositório, [[website do Github]] |
+| **Episódios** | O usuário decide-se por não expor seu email pessoal
+| | O usuário abre o website do Github
+| | O usuário clica na sua foto de perfil e clica em Settings
+| | O usuário na barra lateral esquerda em Emails
+| | O usuário clica em Keep my email address private
+| | O usuário clica em Block command line pushes that expose my email |
+
 ### Criando e administrando a conta do Github
 ### Autenticação
 ### Criando e administrando o perfil do Github
