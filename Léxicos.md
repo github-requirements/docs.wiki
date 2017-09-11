@@ -56,12 +56,25 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## P
 #### Push
+| Termo         | Push - Verbo |
+| ------------- | ------------- |
+| **Noção**       | É o procedimento de envio de mudanças realizadas “committed” por um usuário para um repositório remoto. O usuário realiza as mudanças no código, faz o commit das mudanças e depois faz o push das mudanças. |
+| **Impacto**     | As mudanças são distribuídas no repositório remoto, assim outros usuários podem ter acesso às alterações. |
 
 ## Q
 
 ## R
 #### Repositório Local
+| Termo         | Repositório Local - Objeto |
+| ------------- | ------------- |
+| **Noção**     | Repositório [[Git]] que é criado na máquina do usuário, iniciado através de um comando ou com a [[clonagem]] de um [[repositório remoto]]. Sua utilização independe do Github |
+| **Impacto**   | Objeto nos qual ações como [[push]], [[pull] e [[commit]] são realizadas e abriga as alterações anteriores à um [[push]]  |
+
 #### Repositório Remoto
+| Termo         | Repositório Remoto - Objeto |
+| ------------- | ------------- |
+| **Noção**     | Repositório [[Git]] que é hospedado no Github, que o foco é abrigar um repositório previamente [[local]] e agora pode ser compartilhado e utilizado por diversos [[colaboradores]]. |
+| **Impacto**   | Objeto nos qual ações como [[push]], [[pull] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
 
 ## S
 
