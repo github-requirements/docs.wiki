@@ -33,6 +33,18 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | | O usuário clica em Block command line pushes that expose my email |
 
 ### Criando e administrando a conta do Github
+| **Título** | Obtendo assinatura premium para conta de usuário |
+| ------------- | ------------- |
+| **Objetivo** | Obter os recursos de assinatura premium na conta do usuário |
+| **Contexto** | Atualização de Conta |
+| **Atores** | Usuário |
+| **Recursos** | Conta de usuário, planos de assinatura, cartão de crédito |
+| **Episódios** | O usuário acessa a página de CONFIGURAÇÕES.
+| | O usuário acessa a página de COBRANÇAS.
+| | O usuário escolhe o método de pagamento (anual ou mensal).
+| | O usuário informa os dados de seu cartão de crédito.
+| | O usuário submete o pedido e a conta é atualizada caso o pedido esteja correto. 
+
 ### Autenticação
 ### Criando e administrando o perfil do Github
 ### Escrevendo no Github
@@ -59,6 +71,18 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Wiki
 ### Automação
 ### Customizando seu ambiente de trabalho no Github
+| **Título** | Criando um quadro de projeto |
+| ------------- | ------------- |
+| **Objetivo** | Criar um workflow personalizado para as necessidades do projeto. |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Projeto |
+| **Episódios** | O usuário acessa a página principal do repositório.
+| | O usuário acessa a página de projetos.
+| | O usuário clica na opção “Novo Projeto”.
+| | O usuário preenche as informações do quadro e submete o pedido.
+| | O usuário cria colunas para o quadro, de acordo com as necessidades e workflow. 
+
 ### Github Pages Básico
 ### Customizando seu Github Pages 
 ### Ensinando e aprendendo no Github Educational
