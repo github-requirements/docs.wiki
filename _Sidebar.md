@@ -1,3 +1,4 @@
+![Github](https://chart.googleapis.com/chart?cht=qr&chl=https%3A%2F%2Fgithub.com%2Fgithub-requirements%2Fdocs%2Fwiki&chs=180x180&choe=UTF-8&chld=L|2')
 ![Github](http://www.pngall.com/wp-content/uploads/2016/04/Github-Transparent.png)
 
 ## **Sobre**
