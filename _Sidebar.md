@@ -13,7 +13,8 @@
 * [[Entrevistas]]
    * [[Entrevista de Abertura]]
 * [[Cenários e Léxicos]]
-   * [[Cenário e Léxico 1]]
+   * [Cenários](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
+   * [[Léxicos]]
 * [[RichPictures]]
    * [[RichPicture 1]]
    * [[RichPicture 2]]
