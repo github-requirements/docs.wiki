@@ -19,11 +19,12 @@ Este repositório possui informações levantadas durante o segundo semestre de 
 
 | Developer           | Github                                                 | Email                         |
 |---------------------|--------------------------------------------------------|-------------------------------|
-| Luiz Guilherme      | [@luizguilherme5](https://github.com/luizguilherme5)   | do.guilherme@hotmail.com      |
 | Kairon Velozo    | [@kairon-v](https://github.com/kairon-v) | kairon.vzb@gmail.com |
+| Luiz Guilherme      | [@luizguilherme5](https://github.com/luizguilherme5)   | do.guilherme@hotmail.com      |
 | Thiago Oliveira        | [@thiagorpereira](https://github.com/thiagorpereira)       | thiagorpereira@gmail.com      |
 | Varley Silva        | [@varleysilva](https://github.com/varleysilva)         | varleysilva@me.com            |
-| Weyler Almeida        | [@weyleralmeida](https://github.com/weyleralmeida)         | weyler180@gmail.com           |
 | Victor Leite       | [@victorsfleite](https://github.com/victorsfleite)         | victorsfleite@gmail.com         |
+| Weyler Almeida        | [@weyleralmeida](https://github.com/weyleralmeida)         | weyler180@gmail.com           |
+
 
 #### Universidade de Brasília - Faculdade do Gama - Requisitos de Software 2/2017
