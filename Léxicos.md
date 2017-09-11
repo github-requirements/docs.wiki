@@ -20,6 +20,13 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É o nome dado ao ato de encapsular e submeter um grupo de código ao [[repositório local]], coloquialmente a ação pode ser referenciada como *commitar*.  |
 | **Impacto**     | O grupo de arquivos selecionados são reservados e preparados para serem enviados ao [[repositório remoto]], gerando uma nova submissão ao registro de commits (log) |
 
+#### Contribuidor
+| Termo         | Contribuidor - Objeto |
+| ------------- | ------------- |
+| **Noção**       | É um tipo de usuário que teve um [[pull request]] [[mesclado]] ao projeto. É diferente de [[colaborador]].  |
+| **Impacto**     | O seu nome é incluído no projeto como contribuidor. |
+
+
 <!-- ## D
 
 ## E
