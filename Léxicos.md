@@ -45,11 +45,16 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É a plataforma web que permite a interação entre usuários e a plataforma e infraestrutura do Github, é o principal site de acesso ao Github |
 | **Impacto**     | É o centralizador da plataforma de versionamento que utiliza o [[Git]] como base para o gerenciamento de versões  |
 
-<!-- ## H
+<!-- ## H -->
 
 ## I
+#### Issues (page)
+| Termo         | Issues (page) - Substantivo |
+| ------------- | ------------- |
+| **Noção**       | É a ferramenta específica do Github para rastreamento de bugs. |
+| **Impacto**     | Permite a um usuário do repositório cadastrar e manter rastreabilidade de bugs. |
 
-## J
+<!-- ## J
 
 ## K
 
