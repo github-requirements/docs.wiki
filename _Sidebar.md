@@ -19,6 +19,10 @@
        * [Gerênciamento de Comunidades](https://github.com/)
        * [Documentação](https://github.com/)
    * [[Léxicos]]
+       * [Revisão de Código](https://github.com/)
+       * [Gerência de Projetos](https://github.com/)
+       * [Gerênciamento de Comunidades](https://github.com/)
+       * [Documentação](https://github.com/)
 * [[RichPictures]]
    * [[RichPicture 1]]
    * [[RichPicture 2]]
