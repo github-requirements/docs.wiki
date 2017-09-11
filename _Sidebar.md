@@ -3,7 +3,7 @@
 ## **Sobre**
 * [[Github]]
 * [[Projeto]]
-    * [[GitHub Page]]
+    * [GitHub Page](http://github-requirements.github.io/docs/)
 * [[Equipe]]
 
 ### Metodologia
