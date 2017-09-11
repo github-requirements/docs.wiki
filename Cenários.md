@@ -14,7 +14,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | **Atores** | Usuário; Gerente de Configuração |
 | **Recursos** | Projeto, repositório |
 | **Episódios** | O usuário determina quais seriam os arquivos a serem ignorados
-| | O usuário cria um arquivo [[.gitignore]] localmente
+| | O usuário cria um arquivo [.gitignore](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#gitignore) localmente
 | | O usuário adiciona o caminho para os arquivos a serem ignorados no .gitignore
 | | O usuário faz o [[commit]] do arquivo .gitignore configurado
 | | O usuário faz o [[push]] do commit ao repositório remoto do Git |
