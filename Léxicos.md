@@ -28,7 +28,15 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## G
 #### Git (plataforma)
+| Termo         | Git (plataforma) - Substantivo |
+| ------------- | ------------- |
+| **Noção**       | É a plataforma de versionamento de código, utilizada em sua versão para usuários comuns, por meio de terminal, porém também utilizada por alguns clientes gráficos. É a base do [[Github]] |
+| **Impacto**     | A existência do Git é o que possibilita qualquer funcionamento do Github, do versionamento de código e da comunidade mundial de códigos abertos  |
 #### Github (website)
+| Termo         | Github (website) - Substantivo |
+| ------------- | ------------- |
+| **Noção**       | É a plataforma web que permite a interação entre usuários e a plataforma e infraestrutura do Github, é o principal site de acesso ao Github |
+| **Impacto**     | É o centralizador da plataforma de versionamento que utiliza o [[Git]] como base para o gerenciamento de versões  |
 
 ## H
 
@@ -52,6 +60,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 ## Q
 
 ## R
+#### Repositório Local
 #### Repositório Remoto
 
 ## S
