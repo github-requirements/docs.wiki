@@ -12,6 +12,8 @@
    * [[Questionário de Abertura]]
 * [[Entrevistas]]
    * [[Entrevista de Abertura]]
+* [[Cenários e Léxicos]]
+   * [[Cenário e Léxico 1]]
 * [[RichPictures]]
    * [[RichPicture 1]]
    * [[RichPicture 2]]
