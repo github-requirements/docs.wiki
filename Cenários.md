@@ -16,7 +16,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | **Episódios** | O usuário determina quais seriam os arquivos a serem ignorados
 | | O usuário cria um arquivo [.gitignore](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#gitignore) localmente
 | | O usuário adiciona o caminho para os arquivos a serem ignorados no .gitignore
-| | O usuário faz o [[commit]] do arquivo .gitignore configurado
+| | O usuário faz o [commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit) do arquivo .gitignore configurado
 | | O usuário faz o [[push]] do commit ao repositório remoto do Git |
 
 | **Título** | Bloqueando a exposição do email pessoal nos pushes do Git |
