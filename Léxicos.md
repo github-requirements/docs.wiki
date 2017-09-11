@@ -90,11 +90,16 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 <!-- ## S
 
-## T
+## T -->
 
 ## U
+#### Upstream
+| Termo         | Objeto |
+| ------------- | ------------- |
+| **Noção**     | Refere-se a uma [[branch]] ou [[fork]], a [[branch primária]], no [[repositório]] original é referenciada como *upstream*. |
+| **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras branches são chamadas de *downstream*.  |
 
-## V
+<!-- ## V
 
 ## W
 
