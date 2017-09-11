@@ -2,9 +2,9 @@ Cenário é uma aproximação utilizada na engenharia de requisitos que facilita
 
 Para o projeto desenvolvido nesse repositório utiliza os cenários justamente da forma proposta acima e os cenários são divididos em categorias descritas no módulo de ajuda do GitHub, encontrado [aqui](http://help.github.com/). Cada cenário possui diversas palavras-chave que são chamadas de léxicos. Os léxicos podem ser encontrados [[aqui]] e cada uma destas palavras-chaves que são essenciais estão sendo referenciados em cada cenário.
 
-### Básicos do Github
+<!-- ### Básicos do Github 
 ### Configuração de Ambiente
-### Sobre o Github
+### Sobre o Github -->
 ### Utilizando o Git
 #### 
 | **Titulo**  | Ignorando arquivos e pastas (gitignore) |
@@ -45,7 +45,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | | O usuário informa os dados de seu cartão de crédito.
 | | O usuário submete o pedido e a conta é atualizada caso o pedido esteja correto. 
 
-### Autenticação
+<!-- ### Autenticação
 ### Criando e administrando o perfil do Github
 ### Escrevendo no Github
 ### Criando e configurando organizações e times
@@ -58,7 +58,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Explorando projetos no Github
 ### Utilizando atalhos de teclado
 ### Colaborando com issues e pull requests
-### Construindo uma comunidade consistente
+### Construindo uma comunidade consistente -->
 ### Administrando colaboradores de um repositório
 | **Título** | Atribuindo issues a outros usuários |
 | ------------- | ------------- |
@@ -72,7 +72,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | | O usuário procura colaboradores através de seu username, tomando em conta que é possível escolher um número máximo de colaboradores.
 | | O usuário clica em “atribuir”.
 
-### Administrando repositório remotos
+<!-- ### Administrando repositório remotos
 ### Hospedando seus lançamentos
 ### Visualizando dados de um repositório e gráficos
 ### Importando seus projetos para o Github
@@ -81,7 +81,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 ### Administrando um repositório
 ### Gists
 ### Wiki
-### Automação
+### Automação -->
 ### Customizando seu ambiente de trabalho no Github
 | **Título** | Criando um quadro de projeto |
 | ------------- | ------------- |
@@ -95,8 +95,8 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | | O usuário preenche as informações do quadro e submete o pedido.
 | | O usuário cria colunas para o quadro, de acordo com as necessidades e workflow. 
 
-### Github Pages Básico
+<!-- ### Github Pages Básico
 ### Customizando seu Github Pages 
 ### Ensinando e aprendendo no Github Educational
 ### Empregos no Github
-### Trabalhando com o suporte do Github
+### Trabalhando com o suporte do Github -->
