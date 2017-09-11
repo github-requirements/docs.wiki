@@ -68,7 +68,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | Termo         | Repositório Local - Objeto |
 | ------------- | ------------- |
 | **Noção**     | Repositório [[Git]] que é criado na máquina do usuário, iniciado através de um comando ou com a [[clonagem]] de um [[repositório remoto]]. Sua utilização independe do Github |
-| **Impacto**   | Objeto nos qual ações como [[push]], [[pull] e [[commit]] são realizadas e abriga as alterações anteriores à um [[push]]  |
+| **Impacto**   | Objeto nos qual ações como [[push]] , [[pull]] e [[commit]] são realizadas e abriga as alterações anteriores à um [[push]]  |
 
 #### Repositório Remoto
 | Termo         | Repositório Remoto - Objeto |
