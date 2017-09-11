@@ -3,6 +3,7 @@
 ## **Sobre**
 * [[Github]]
 * [[Projeto]]
+    * [[GitHub Page]]
 * [[Equipe]]
 
 ### Metodologia
