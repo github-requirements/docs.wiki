@@ -9,7 +9,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 #### 
 | **Titulo**  | Ignorando arquivos e pastas (gitignore) |
 | ------------- | ------------- |
-| **Objetivo** | Ignorar arquivos não desejados na [[repositório remoto]] do [[Git]] |
+| **Objetivo** | Ignorar arquivos não desejados na [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto) do [Git](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#git-plataforma) |
 | **Contexto** | Utilização diária e configuração |
 | **Atores** | Usuário; Gerente de Configuração |
 | **Recursos** | Projeto, repositório |
@@ -17,7 +17,7 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 | | O usuário cria um arquivo [.gitignore](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#gitignore) localmente
 | | O usuário adiciona o caminho para os arquivos a serem ignorados no .gitignore
 | | O usuário faz o [commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit) do arquivo .gitignore configurado
-| | O usuário faz o [[push]] do commit ao repositório remoto do Git |
+| | O usuário faz o [push](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#push) do [commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit) ao repositório remoto do Git |
 
 | **Título** | Bloqueando a exposição do email pessoal nos pushes do Git |
 | ------------- | ------------- |
