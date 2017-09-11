@@ -21,7 +21,7 @@ Este repositório possui informações levantadas durante o segundo semestre de 
 |---------------------|--------------------------------------------------------|-------------------------------|
 | Kairon Velozo    | [@kairon-v](https://github.com/kairon-v) | kairon.vzb@gmail.com |
 | Luiz Guilherme      | [@luizguilherme5](https://github.com/luizguilherme5)   | do.guilherme@hotmail.com      |
-| Thiago Oliveira        | [@thiagorpereira](https://github.com/thiagorpereira)       | thiagorpereira@gmail.com      |
+| Thiago Oliveira        | [@thiagorpereira](https://github.com/thiagorpereira)       | thiagoflames@gmail.com      |
 | Varley Silva        | [@varleysilva](https://github.com/varleysilva)         | varleysilva@me.com            |
 | Victor Leite       | [@victorsfleite](https://github.com/victorsfleite)         | victorsfleite@gmail.com         |
 | Weyler Almeida        | [@weyleralmeida](https://github.com/weyleralmeida)         | weyler180@gmail.com           |
