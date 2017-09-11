@@ -1,4 +1,4 @@
-<a href="https://github.com"><img src="http://www.pngall.com/wp-content/uploads/2016/04/Github-Transparent.png" align="left" height="100" hspace="10" vspace="6"></a>
+<a href="https://github.com"><img src="http://www.pngall.com/wp-content/uploads/2016/04/Github-Transparent.png" align="left" height="100" hspace="10" vspace="10"></a>
 
 ## **About**
 * [Repository Policy](https://github.com/luizguilherme5/techvet-frontend/wiki/Repository-Policy)
