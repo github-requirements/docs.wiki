@@ -10,10 +10,8 @@ Este repositório possui informações levantadas durante o segundo semestre de 
 
 * [Revisão de Código](https://github.com/features#code-review)
 * [Gerência de Projetos](https://github.com/features#project-management)
-* [Integrações](https://github.com/features#integrations)
 * [Gerenciamento de Comunidade](https://github.com/features#community-management)
 * [Documentação](https://github.com/features#documentation)
-* [Hospedagem de Código](https://github.com/features#code-hosting)
 
 ## Integrantes do Grupo
 
