@@ -1,6 +1,6 @@
 Cenário é uma aproximação utilizada na engenharia de requisitos que facilita a criação e utilização de casos de uso, de uma forma simples e flexível. A utilização desta aproximação na engenharia de requisitos é baseada na hipótese de que a integração desta técnica permite melhorar o processo de especificação de requisitos através de um maior envolvimento dos utilizadores no mesmo. Esta técnica descreve os requisitos numa linguagem fácil de entender e validar para todas as pessoas relacionadas com o projeto, motivando-as a discutir e participar, obtendo assim um maior feedback sobre o que está sendo feito.
 
-Para o projeto desenvolvido nesse repositório utiliza os cenários justamente da forma proposta acima e os cenários são divididos em categorias descritas no módulo de ajuda do GitHub, encontrado [aqui](http://help.github.com/). Cada cenário possui diversas palavras-chave que são chamadas de léxicos. Os léxicos podem ser encontrados [[aqui]] e cada uma destas palavras-chaves que são essenciais estão sendo referenciados em cada cenário.
+Para o projeto desenvolvido nesse repositório utiliza os cenários justamente da forma proposta acima e os cenários são divididos em categorias descritas no módulo de ajuda do GitHub, encontrado [aqui](http://help.github.com/). Cada cenário possui diversas palavras-chave que são chamadas de léxicos. Os léxicos podem ser encontrados [aqui](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos) e cada uma destas palavras-chaves que são essenciais estão sendo referenciados em cada cenário.
 
 <!-- ### Básicos do Github 
 ### Configuração de Ambiente
@@ -21,10 +21,10 @@ Para o projeto desenvolvido nesse repositório utiliza os cenários justamente d
 
 | **Título** | Bloqueando a exposição do email pessoal nos pushes do Git |
 | ------------- | ------------- |
-| **Objetivo** | Não expor emails pessoais durante a utilização de um [[push]] num repositório Git |
+| **Objetivo** | Não expor emails pessoais durante a utilização de um [push](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#push) num repositório [Git](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#git-plataforma) |
 | **Contexto** | Utilização diária e configuração |
 | **Atores** | Usuário |
-| **Recursos** | Projeto, repositório, [[website do Github]] |
+| **Recursos** | Projeto, repositório, [website do Github](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#github-website) |
 | **Episódios** | O usuário decide-se por não expor seu email pessoal
 | | O usuário abre o website do Github
 | | O usuário clica na sua foto de perfil e clica em Settings
