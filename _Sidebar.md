@@ -58,7 +58,7 @@
 
 ### Quadros
 * [[Zenhub]]
-* [[Trello]]
+* [Trello](https://trello.com/b/ersX0MwK/requisitos)
 * [[Quadro de Requisitos]]
 
 ### Monitoramento de Sprints
@@ -71,9 +71,8 @@
 * [[Sprint 7]]
 
 ### **Ferramentas Utilizadas**
-* [[GitHub Pages]]
-* [[Ferramenta de Cenários e Léxicos]]
-* [[Google Drive]]
+* [GitHub Pages](https://pages.github.com/)
+* [Google Drive](https://drive.google.com/)
 
 ### **Referências Bibliográficas**
 * [[Referências]]
