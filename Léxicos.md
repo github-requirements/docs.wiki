@@ -7,7 +7,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | Termo         | .gitignore - Objeto |
 | ------------- | ------------- |
 | **Noção**       | É o arquivo criado automaticamente ou manualmente para definir quais arquivos não serão levados ao [[repositório remoto]]  |
-| **Impacto**     | Uma lista de arquivos definidas para cada projeto ou globalmente não são enviadas ao repositório, evitando assim uma sobrecarga ou a publicação de arquivos indevidos  |
+| **Impacto**     | Caso utilizado o .gitignore, evita-se uma sobrecarga ou a publicação de arquivos indevidos no [[repositório remoto]] |
 
 <!-- ## A
 
@@ -18,7 +18,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | Termo         | Commit - Verbo/Substantivo |
 | ------------- | ------------- |
 | **Noção**       | É o nome dado ao ato de encapsular e submeter um grupo de código ao [[repositório local]], coloquialmente a ação pode ser referenciada como *commitar*.  |
-| **Impacto**     | O grupo de arquivos selecionados são reservados e preparados para serem enviados ao [[repositório remoto]], gerando uma nova submissão ao registro de commits (log) |
+| **Impacto**     | O grupo de arquivos selecionados são reservados e preparados para serem enviados como commit ao [[repositório remoto]], gerando uma nova submissão ao [[registro de commits (log)]] |
 
 #### Contribuidor
 | Termo         | Contribuidor - Objeto |
@@ -45,16 +45,11 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É a plataforma web que permite a interação entre usuários e a plataforma e infraestrutura do Github, é o principal site de acesso ao Github |
 | **Impacto**     | É o centralizador da plataforma de versionamento que utiliza o [[Git]] como base para o gerenciamento de versões  |
 
-<!-- ## H -->
+<!-- ## H
 
 ## I
-#### Issues (page)
-| Termo         | Issues (page) - Substantivo |
-| ------------- | ------------- |
-| **Noção**       | É a ferramenta específica do Github para rastreamento de bugs. |
-| **Impacto**     | Permite a um usuário do repositório cadastrar e manter rastreabilidade de bugs. |
 
-<!-- ## J
+## J
 
 ## K
 
@@ -69,14 +64,32 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 <!-- ## N
 
-## O
+## O -->
 
 ## P
-#### Push
-| Termo         | Push - Verbo |
+#### Pull Request (substantivo)
+| Termo         | Pull Request - Substantitivo |
 | ------------- | ------------- |
-| **Noção**       | É o procedimento de envio de mudanças realizadas “committed” por um usuário para um repositório remoto. O usuário realiza as mudanças no código, faz o commit das mudanças e depois faz o push das mudanças. |
-| **Impacto**     | As mudanças são distribuídas no repositório remoto, assim outros usuários podem ter acesso às alterações. |
+| **Noção**       | Tarefa realizada pelo desenvolvedor envolvido com a funcionalidade, acontece quando um conjunto de [[commits]] é realizado e outro [[colaborador]] verifica se o pedido cumpre os critérios definidos previamente. Ao aceito, a funcionalidade é transferida para outra [[branch]] |
+| **Impacto**     | O projeto recebe uma nova [[funcionalidade]] ou [[correção]] |
+
+#### Pull Request (verbo)
+| Termo         | Pull Request - Verbo|
+| ------------- | ------------- |
+| **Noção**       | Ação de realizar um [[pull request (substantivo)]] |
+| **Impacto**     | O pull request (verbo) é realizado |
+
+#### Pull Request Aberto
+| Termo         | Pull Request Aberto - Objeto |
+| ------------- | ------------- |
+| **Noção**     | Um [[colaborador]] abre a requisição de envio de um [[conjunto de commits]] para outra [[branch]], alterando o estado do mesmo para *aberto* |
+| **Impacto**   | Quando um segundo desenvolvedor aceita o [[pull request]], o mesmo é fechado, tornando um [[pull request fechado]] |
+
+#### Pull Request Fechado
+| Termo         | Pull Request Fechado - Objeto |
+| ------------- | ------------- |
+| **Noção**     | Um [[colaborador]] aceita um [[pull request aberto]] e o estado do mesmo é alterado para *fechado* |
+| **Impacto**   | Um [[pull request]] é considerado resolvido e é fechado |
 
 <!-- ## Q -->
 
