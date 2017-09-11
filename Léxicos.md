@@ -74,7 +74,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | Termo         | Repositório Remoto - Objeto |
 | ------------- | ------------- |
 | **Noção**     | Repositório [[Git]] que é hospedado no Github, que o foco é abrigar um repositório previamente [[local]] e agora pode ser compartilhado e utilizado por diversos [[colaboradores]]. |
-| **Impacto**   | Objeto nos qual ações como [[push]], [[pull] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
+| **Impacto**   | Objeto nos qual ações como [[push]], [[pull]] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
 
 <!-- ## S
 
