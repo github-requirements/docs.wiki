@@ -2,9 +2,9 @@
 
 As argumentações foram criadas de acordo com as principais funcionalidades apresentadas pelo GitHub, na página “Features”, disponível em https://github.com/features.
 
-Cada membro ficou responsável por uma funcionalidade. Através de tempos definidos, a equipe discutiu cada funcionalidade, e cada membro apresentou seus pontos de vista acerca da funcionalidade.
+Cada membro ficou responsável por uma funcionalidade. Através de tempos definidos, a equipe discutiu cada funcionalidade, e cada membro apresentou seus pontos de vista acerca da dela.
 
-O responsável pela funcionalidade, pode então elaborar o diagrama de argumentação de acordo com as inferências, conflitos e predições levantadas, seguindo os padrões do framework ACE (_Acceptability Evaluation Framework_).
+O responsável pela funcionalidade pode então elaborar o diagrama de argumentação de acordo com as inferências, conflitos e predições levantadas, seguindo os padrões do framework ACE (_Acceptability Evaluation Framework_).
 
 Ao final do processo, obteve-se o diagrama de argumentação de cada funcionalidade. 
 
