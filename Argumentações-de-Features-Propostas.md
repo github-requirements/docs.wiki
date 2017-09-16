@@ -1,3 +1,7 @@
+## Sobre
+
+Este artefato apresenta as argumentações elaboradas para funcionalidades sugeridas pela equipe a serem incluídas na plataforma estudada.
+
 ## Feature 1 - Sistema de branch para Wiki
 
 ![wiki-branches-v1](images/argumentation/wiki-branches-v1.png)  
