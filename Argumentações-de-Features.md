@@ -48,3 +48,20 @@ alguém para revisar o código a ser integrado ao projeto.
 um desenvolvedor comum.  
 i(p4): Essa demora para ser aprovado não é algo negativo pois o dono do repositório que vai definir a frequência de revisão de código, se um repositório estiver com velocidade alta de aprovações as pessoas irão contribuir com ele, caso os desenvolvedores verem que não há uma velocidade em aprovar os PRs logo os desenvolvedores não irão consequentemente trabalhar nesses projetos. Logo é opção do dono da branch em aprovar ou não. Os desenvolvedores poderão ver as diferenças aplicadas em um trecho de código, identificando o autor da mudança e a data. Os desenvolvedores poderão comentar numa mudança realizada, afim de prover feedback ao autor da mudança. Resolução de conflitos.
 
+### Documentação
+#### Diagrama
+
+ *Inserir*  
+
+#### Informações
+* Data: 04/09/2017
+* Autor: *inserir*
+* Versão: 1.0
+
+#### Argumentações
+* i(p1):  Ferramenta para hospedagem de documentação dos projetos.  
+* i(p2):  Hospedar a documentação na Wiki.  
+* i(p3):  Hospedar a documentação em uma pagina.  
+* i(p4):  Criar o "readme.md" do projeto que servirá para expor a introdução e informações básicas acerca do projeto, licença, contribuição etc.  
+* i(p5): Permitir que o desenvolvedor se comunique com o usuário de forma fácil e clara. 
+* i(p6): Velocidade na edição.
