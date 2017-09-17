@@ -91,7 +91,7 @@ i(p4): Essa demora para ser aprovado não é algo negativo pois o dono do reposi
 
 #### 5.2. Informações
 * Data: 04/09/2017
-* Autor: *Inserir*
+* Autor: Weyler Almeida Gomes
 * Versão: 1.0
 
 #### 5.3. Argumentações
