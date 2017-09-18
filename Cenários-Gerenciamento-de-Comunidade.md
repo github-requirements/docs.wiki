@@ -32,7 +32,7 @@
 
 | **Titulo** | Criando uma organização |
 | ------------- | ------------- |
-| **Objetivo** | Criar uma organização do GitHub. |
+| **Objetivo** | [Criar uma organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-uma-organiza%C3%A7%C3%A3o) do GitHub. |
 | **Contexto** | Pré-condição: Ter uma conta do GitHub. |
 | **Atores** | Usuário. |
 | **Recursos** | Nome da organização e e-mail. |
