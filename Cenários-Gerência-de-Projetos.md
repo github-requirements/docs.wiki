@@ -1,3 +1,6 @@
+| **Título** | Criar uma issue|
+| ------------- | ------------- |
+| **Objetivo** | Rastrear idéias, aprimoramentos, tarefa ou erros para o projeto Github |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
 | **Recursos** | Título da Issue |
