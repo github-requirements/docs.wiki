@@ -66,18 +66,18 @@
 
 | **Titulo** | Criando um time |
 | ------------- | ------------- |
-| **Objetivo** | Criar um time dentro de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Objetivo** | [Criar um time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time) dentro de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Contexto** | Pré-condição: Estar em uma organização e possuir permissão. |
 | **Atores** | Usuário. |
-| **Recursos** | Nome do time |
+| **Recursos** | Nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
 | | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário acessa a aba “Teams” e clica em “New team”. |
-| | Usuário insere o nome do time, a descrição (opcional) e o time pai. |
-| | Usuário escolhe a visibilidade do time. |
-| | Usuário confirma a criação do time. |
+| | Usuário insere o nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time), a descrição (opcional) e o time pai. |
+| | Usuário escolhe a visibilidade do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time). |
+| | Usuário confirma a criação do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time). |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Exceção** | Nome do time inválido. |
+| **Exceção** | Nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time) inválido. |
 | | Time pai não encontrado. |
 | | Permissão negada. |
 
@@ -116,16 +116,16 @@
 
 | **Titulo** | Renomear um time |
 | ------------- | ------------- |
-| **Objetivo** | Alterar o nome de um time em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Contexto** | Pré-condição: Estar em uma organização. Algum membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente criar um time. |
+| **Objetivo** | Alterar o nome de um [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time) em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Contexto** | Pré-condição: Estar em uma organização. Algum membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente [criar um time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time). |
 | | Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
-| **Recursos** | Novo nome do time. |
+| **Recursos** | Novo nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
 | | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| | Usuário acessa a aba “Teams” e seleciona o time que se deseja renomear. |
+| | Usuário acessa a aba “Teams” e seleciona o [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) que se deseja renomear. |
 | | Usuário acessa a parte de configuração. |
-| | Usuário altera o nome do time. |
+| | Usuário altera o nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
 | | Usuário confirma a alteração. |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
@@ -134,14 +134,14 @@
 | **Titulo** | Removendo um time |
 | ------------- | ------------- |
 | **Objetivo** | Excluir um time de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Algum membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente criar um time. |
+| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Algum membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente [criar um time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time). |
 | | Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
-| **Recursos** | Novo do time. |
+| **Recursos** | Nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
 | | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| | Usuário acessa a aba “Teams” e seleciona o(s) time(s) que se deseja excluir. |
-| | Usuário seleciona “Delete” no menu de rolagem acima da lista de times. |
+| | Usuário acessa a aba “Teams” e seleciona o(s) [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time)(s) que se deseja excluir. |
+| | Usuário seleciona “Delete” no menu de rolagem acima da lista de [times](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
 | | Usuário confirma a exclusão do time. |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
@@ -149,14 +149,14 @@
 
 | **Titulo** | Mudando a visibilidade do time |
 | ------------- | ------------- |
-| **Objetivo** | Mudar a visibilidade do time para visível ou secreto. |
+| **Objetivo** | Mudar a visibilidade do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) para visível ou secreto. |
 | **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o).  Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
-| **Recursos** | Nome do time. |
+| **Recursos** | Nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
 | | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| | Usuário acessa a aba “Teams” e seleciona o(s) time(s) que se deseja alterar a visibilidade. |
-| | Usuário seleciona “Change visibility” no menu de rolagem acima da lista de times. |
-| | Usuário escolhe o time de visibilidade do time e confirma a alteração. |
+| | Usuário acessa a aba “Teams” e seleciona o(s) [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time)(s) que se deseja alterar a visibilidade. |
+| | Usuário seleciona “Change visibility” no menu de rolagem acima da lista de [times](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
+| | Usuário escolhe se o [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) será visível ou secreto. |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
