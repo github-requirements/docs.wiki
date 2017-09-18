@@ -23,12 +23,12 @@
    * [Cenários](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Cenários-Revisão-de-Código)
        * [Gerência de Projetos](https://github.com/)
-       * [Gerênciamento de Comunidades](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Gerenciamento-de-Comunidade)
+       * [Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Gerenciamento-de-Comunidade)
        * [Documentação](https://github.com/)
    * [Léxicos](https://github.com/github-requirements/docs/wiki/Léxicos)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Léxicos-Revisão-de-Código)
        * [Gerência de Projetos](https://github.com/)
-       * [Gerênciamento de Comunidades](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade)
+       * [Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade)
        * [Documentação](https://github.com/)
 * [[RichPictures]]
    * [[RichPicture 1]]
