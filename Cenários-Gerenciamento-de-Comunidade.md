@@ -81,3 +81,34 @@
 | | Time pai não encontrado. |
 | | Permissão negada. |
 
+
+| **Titulo** | Removendo um membro da organização |
+| ------------- | ------------- |
+| **Objetivo** | Remover um membro de sua organização. |
+| **Contexto** | Pré-condição: Estar em uma organização. Deve possuir permissão para a exclusão de membros. |
+| **Atores** | Usuário. |
+| **Recursos** | Nome da organização, nome dos membros. |
+| **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
+| | Usuário seleciona sua organização. |
+| | Usuário seleciona a aba “People”. |
+| | Usuário seleciona os membros no qual deseja remover. |
+| | Usuário seleciona “Remove from organization” no menu de rolagem em cima da lista de usuários. |
+| | Usuário confirma a remoção. |
+| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Exceção** | Permissão negada. |
+
+
+| **Titulo** | Mudança de permissões |
+| ------------- | ------------- |
+| **Objetivo** | Promover o papel de um membro da organização para proprietário. |
+| **Contexto** | Pré-condição: Estar em uma organização. Ter permissão na organização para realizar tal operação. |
+| **Atores** | Usuário. |
+| **Recursos** | Nome dos membros. |
+| **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
+| | Usuário seleciona sua organização. |
+| | Usuário seleciona a aba “People”. |
+| | Usuário seleciona um ou mais membros para promover. |
+| | Usuário clica em “Change role” no menu de rolagem em cima da lista de membros. |
+| | Usuário seleciona qual papel os membros devem exercer e confirma a alteração. |
+| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Exceção** | Permissão negada. |
