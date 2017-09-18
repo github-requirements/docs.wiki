@@ -35,48 +35,48 @@
 | **Objetivo** | [Criar uma organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-uma-organiza%C3%A7%C3%A3o) do GitHub. |
 | **Contexto** | Pré-condição: Ter uma conta do GitHub. |
 | **Atores** | Usuário. |
-| **Recursos** | Nome da organização e e-mail. |
+| **Recursos** | Nome da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) e e-mail. |
 | **Episódios** | Usuário abre a aba de seu perfil e entra em configurações. |
-| | Usuário acessa a parte de organizações e clica em “New organization”. |
-| | Usuário adiciona o nome e o e-mail da organização. |
+| | Usuário acessa a parte de [organizações](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) e clica em “New organization”. |
+| | Usuário adiciona o nome e o e-mail da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário escolhe o plano de pagamento. |
 | | Usuário aceita os termos de serviço e política de privacidade. |
-| | Usuário adiciona o nome da empresa ao qual a organização pertence. |
-| | Usuário confirma a criação da organização. |
+| | Usuário adiciona o nome da empresa ao qual a [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) pertence. |
+| | Usuário confirma a criação da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Restrição** | Ter o link para as configurações de seu perfil. |
 | **Exceção** | Nome da organização inválido. |
 
 
 | **Titulo** | Convidando membros para a organização |
 | ------------- | ------------- |
-| **Objetivo** | Convidar usuários para se tornarem membros de uma organização. |
-| **Contexto** | Pré-condição: Estar em uma organização. Ter permissão para tal operação. |
+| **Objetivo** | Convidar usuários para se tornarem membros de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Ter permissão para tal operação. |
 | **Atores** | Usuário e Sistema. |
 | **Recursos** | Nome do usuário ou e-mail. |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
-| | Usuário seleciona sua organização. |
+| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário seleciona a aba “People” e clica em “Invite member”. |
 | | Usuário insere o nome ou o e-mail da pessoa que se quer convidar. |
-| | Usuário escolhe os privilégios da pessoa na organização. |
+| | Usuário escolhe os privilégios da pessoa na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário confirma o envio do convite. |
 | | Sistema envia um e-mail com o convite para a pessoa. |
-| **Restrição** | Ter o link da página principal de sua organização. |
+| **Restrição** | Ter o link da página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Usuário não encontrado. |
 
 
 | **Titulo** | Criando um time |
 | ------------- | ------------- |
-| **Objetivo** | Criar um time dentro de uma organização. |
+| **Objetivo** | Criar um time dentro de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Contexto** | Pré-condição: Estar em uma organização e possuir permissão. |
 | **Atores** | Usuário. |
 | **Recursos** | Nome do time |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
-| | Usuário seleciona sua organização. |
+| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário acessa a aba “Teams” e clica em “New team”. |
 | | Usuário insere o nome do time, a descrição (opcional) e o time pai. |
 | | Usuário escolhe a visibilidade do time. |
 | | Usuário confirma a criação do time. |
-| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Nome do time inválido. |
 | | Time pai não encontrado. |
 | | Permissão negada. |
@@ -84,79 +84,79 @@
 
 | **Titulo** | Removendo um membro da organização |
 | ------------- | ------------- |
-| **Objetivo** | Remover um membro de sua organização. |
-| **Contexto** | Pré-condição: Estar em uma organização. Deve possuir permissão para a exclusão de membros. |
+| **Objetivo** | Remover um membro de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Deve possuir permissão para a exclusão de membros. |
 | **Atores** | Usuário. |
-| **Recursos** | Nome da organização, nome dos membros. |
+| **Recursos** | Nome da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o), nome dos membros. |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
-| | Usuário seleciona sua organização. |
+| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário seleciona a aba “People”. |
 | | Usuário seleciona os membros no qual deseja remover. |
 | | Usuário seleciona “Remove from organization” no menu de rolagem em cima da lista de usuários. |
 | | Usuário confirma a remoção. |
-| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
 
 
 | **Titulo** | Mudança de permissões |
 | ------------- | ------------- |
-| **Objetivo** | Alterar o papel de um membro da organização para proprietário/membro. |
-| **Contexto** | Pré-condição: Estar em uma organização. Ter permissão na organização para realizar tal operação. |
+| **Objetivo** | Alterar o papel de um membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para proprietário/membro. |
+| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Ter permissão na organização para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Nome dos membros. |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
-| | Usuário seleciona sua organização. |
+| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário seleciona a aba “People”. |
 | | Usuário seleciona um ou mais membros para promover. |
 | | Usuário clica em “Change role” no menu de rolagem em cima da lista de membros. |
 | | Usuário seleciona qual papel os membros devem exercer e confirma a alteração. |
-| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
 
 
 | **Titulo** | Renomear um time |
 | ------------- | ------------- |
-| **Objetivo** | Alterar o nome de um time em uma organização. |
-| **Contexto** | Pré-condição: Estar em uma organização. Algum membro da organização deve previamente criar um time. |
-| | Ter permissão na organização para realizar tal operação. |
+| **Objetivo** | Alterar o nome de um time em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Contexto** | Pré-condição: Estar em uma organização. Algum membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente criar um time. |
+| | Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Novo nome do time. |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
-| | Usuário seleciona sua organização. |
+| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário acessa a aba “Teams” e seleciona o time que se deseja renomear. |
 | | Usuário acessa a parte de configuração. |
 | | Usuário altera o nome do time. |
 | | Usuário confirma a alteração. |
-| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
 
 
 | **Titulo** | Removendo um time |
 | ------------- | ------------- |
-| **Objetivo** | Excluir um time de uma organização. |
-| **Contexto** | Pré-condição: Estar em uma organização. Algum membro da organização deve previamente criar um time. |
-| | Ter permissão na organização para realizar tal operação. |
+| **Objetivo** | Excluir um time de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Algum membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente criar um time. |
+| | Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Novo do time. |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
-| | Usuário seleciona sua organização. |
+| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário acessa a aba “Teams” e seleciona o(s) time(s) que se deseja excluir. |
 | | Usuário seleciona “Delete” no menu de rolagem acima da lista de times. |
 | | Usuário confirma a exclusão do time. |
-| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
 
 
 | **Titulo** | Mudando a visibilidade do time |
 | ------------- | ------------- |
 | **Objetivo** | Mudar a visibilidade do time para visível ou secreto. |
-| **Contexto** | Pré-condição: Estar em uma organização.  Ter permissão na organização para realizar tal operação. |
+| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o).  Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Nome do time. |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
-| | Usuário seleciona sua organização. |
+| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário acessa a aba “Teams” e seleciona o(s) time(s) que se deseja alterar a visibilidade. |
 | | Usuário seleciona “Change visibility” no menu de rolagem acima da lista de times. |
 | | Usuário escolhe o time de visibilidade do time e confirma a alteração. |
-| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
