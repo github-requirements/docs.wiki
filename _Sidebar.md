@@ -28,7 +28,7 @@
    * [Léxicos](https://github.com/github-requirements/docs/wiki/Léxicos)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Léxicos-Revisão-de-Código)
        * [Gerência de Projetos](https://github.com/)
-       * [Gerênciamento de Comunidades](https://github.com/)
+       * [Gerênciamento de Comunidades](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade)
        * [Documentação](https://github.com/)
 * [[RichPictures]]
    * [[RichPicture 1]]
