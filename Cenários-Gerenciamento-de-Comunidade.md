@@ -46,3 +46,38 @@
 | **Restrição** | Ter o link para as configurações de seu perfil. |
 | **Exceção** | Nome da organização inválido. |
 
+
+| **Titulo** | Convidando membros para a organização |
+| ------------- | ------------- |
+| **Objetivo** | Convidar usuários para se tornarem membros de uma organização. |
+| **Contexto** | Pré-condição: Estar em uma organização. Ter permissão para tal operação. |
+| **Atores** | Usuário e Sistema. |
+| **Recursos** | Nome do usuário ou e-mail. |
+| **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
+| | Usuário seleciona sua organização. |
+| | Usuário seleciona a aba “People” e clica em “Invite member”. |
+| | Usuário insere o nome ou o e-mail da pessoa que se quer convidar. |
+| | Usuário escolhe os privilégios da pessoa na organização. |
+| | Usuário confirma o envio do convite. |
+| | Sistema envia um e-mail com o convite para a pessoa. |
+| **Restrição** | Ter o link da página principal de sua organização. |
+| **Exceção** | Usuário não encontrado. |
+
+
+| **Titulo** | Criando um time |
+| ------------- | ------------- |
+| **Objetivo** | Criar um time dentro de uma organização. |
+| **Contexto** | Pré-condição: Estar em uma organização e possuir permissão. |
+| **Atores** | Usuário. |
+| **Recursos** | Nome do time |
+| **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
+| | Usuário seleciona sua organização. |
+| | Usuário acessa a aba “Teams” e clica em “New team”. |
+| | Usuário insere o nome do time, a descrição (opcional) e o time pai. |
+| | Usuário escolhe a visibilidade do time. |
+| | Usuário confirma a criação do time. |
+| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Exceção** | Nome do time inválido. |
+| | Time pai não encontrado. |
+| | Permissão negada. |
+
