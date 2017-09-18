@@ -100,7 +100,7 @@
 
 | **Titulo** | Mudança de permissões |
 | ------------- | ------------- |
-| **Objetivo** | Promover o papel de um membro da organização para proprietário. |
+| **Objetivo** | Alterar o papel de um membro da organização para proprietário/membro. |
 | **Contexto** | Pré-condição: Estar em uma organização. Ter permissão na organização para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Nome dos membros. |
@@ -110,5 +110,53 @@
 | | Usuário seleciona um ou mais membros para promover. |
 | | Usuário clica em “Change role” no menu de rolagem em cima da lista de membros. |
 | | Usuário seleciona qual papel os membros devem exercer e confirma a alteração. |
+| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Exceção** | Permissão negada. |
+
+
+| **Titulo** | Renomear um time |
+| ------------- | ------------- |
+| **Objetivo** | Alterar o nome de um time em uma organização. |
+| **Contexto** | Pré-condição: Estar em uma organização. Algum membro da organização deve previamente criar um time. |
+| | Ter permissão na organização para realizar tal operação. |
+| **Atores** | Usuário. |
+| **Recursos** | Novo nome do time. |
+| **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
+| | Usuário seleciona sua organização. |
+| | Usuário acessa a aba “Teams” e seleciona o time que se deseja renomear. |
+| | Usuário acessa a parte de configuração. |
+| | Usuário altera o nome do time. |
+| | Usuário confirma a alteração. |
+| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Exceção** | Permissão negada. |
+
+
+| **Titulo** | Removendo um time |
+| ------------- | ------------- |
+| **Objetivo** | Excluir um time de uma organização. |
+| **Contexto** | Pré-condição: Estar em uma organização. Algum membro da organização deve previamente criar um time. |
+| | Ter permissão na organização para realizar tal operação. |
+| **Atores** | Usuário. |
+| **Recursos** | Novo do time. |
+| **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
+| | Usuário seleciona sua organização. |
+| | Usuário acessa a aba “Teams” e seleciona o(s) time(s) que se deseja excluir. |
+| | Usuário seleciona “Delete” no menu de rolagem acima da lista de times. |
+| | Usuário confirma a exclusão do time. |
+| **Restrição** | Ter o link para a página principal de sua organização. |
+| **Exceção** | Permissão negada. |
+
+
+| **Titulo** | Mudando a visibilidade do time |
+| ------------- | ------------- |
+| **Objetivo** | Mudar a visibilidade do time para visível ou secreto. |
+| **Contexto** | Pré-condição: Estar em uma organização.  Ter permissão na organização para realizar tal operação. |
+| **Atores** | Usuário. |
+| **Recursos** | Nome do time. |
+| **Episódios** | Usuário clica em sua foto de perfil e em “Your profile”. |
+| | Usuário seleciona sua organização. |
+| | Usuário acessa a aba “Teams” e seleciona o(s) time(s) que se deseja alterar a visibilidade. |
+| | Usuário seleciona “Change visibility” no menu de rolagem acima da lista de times. |
+| | Usuário escolhe o time de visibilidade do time e confirma a alteração. |
 | **Restrição** | Ter o link para a página principal de sua organização. |
 | **Exceção** | Permissão negada. |
