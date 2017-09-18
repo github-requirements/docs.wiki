@@ -22,7 +22,7 @@
 * [[Cenários e Léxicos]]
    * [Cenários](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Cenários-Revisão-de-Código)
-       * [Gerência de Projetos](https://github.com/)
+       * [Gerência de Projetos](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Ger%C3%AAncia-de-Projetos)
        * [Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Gerenciamento-de-Comunidade)
        * [Documentação](https://github.com/)
    * [Léxicos](https://github.com/github-requirements/docs/wiki/Léxicos)
