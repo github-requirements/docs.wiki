@@ -1,4 +1,4 @@
-## Cenários relaciodados à Feature _**Code Review**_ do Github
+## Cenários relaciodados à feature _**Code Review**_ do Github
 
 | **Titulo**  | Abrir um pull-request |
 | ------------- | ------------- |

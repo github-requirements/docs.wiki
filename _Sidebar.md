@@ -21,12 +21,12 @@
        * [Entrevista 3 - Weyler](https://www.evernote.com/shard/s720/sh/0e49db3f-e37d-483c-b1a1-a934704812f2/db7cd4fd1a18680493caf25b79d66a56)
 * [[Cenários e Léxicos]]
    * [Cenários](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
-       * [Revisão de Código](https://github.com/wiki/Cenários-Revisão-de-Código)
+       * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Cenários-Revisão-de-Código)
        * [Gerência de Projetos](https://github.com/)
        * [Gerênciamento de Comunidades](https://github.com/)
        * [Documentação](https://github.com/)
    * [[Léxicos]]
-       * [Revisão de Código](https://github.com/docs/wiki/Léxicos-Revisão-de-Código)
+       * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Léxicos-Revisão-de-Código)
        * [Gerência de Projetos](https://github.com/)
        * [Gerênciamento de Comunidades](https://github.com/)
        * [Documentação](https://github.com/)
