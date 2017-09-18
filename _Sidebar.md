@@ -23,7 +23,7 @@
    * [Cenários](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Cenários-Revisão-de-Código)
        * [Gerência de Projetos](https://github.com/)
-       * [Gerênciamento de Comunidades](https://github.com/)
+       * [Gerênciamento de Comunidades](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Gerenciamento-de-Comunidade)
        * [Documentação](https://github.com/)
    * [Léxicos](https://github.com/github-requirements/docs/wiki/Léxicos)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Léxicos-Revisão-de-Código)
