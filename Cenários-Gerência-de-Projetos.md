@@ -1,0 +1,66 @@
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Título da Issue |
+| **Episódios** | O usuário acessa a página principal do repositório.
+| | O usuário clica em "Issues"
+| | O usuário digita um Título
+| | O usuário clica em "Submit new issue"
+| **Restrição** | Ter uma issue com um escopo bem definido. |
+| **Exceção** | A issue proposta já foi feita e não foi rastreada. |
+
+| **Título** | Adicionar uma Task list|
+| ------------- | ------------- |
+| **Objetivo** | Elaborar uma lista de tarefas, quebrando uma grande issue em tarefas menores|
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Ter uma issue |
+| **Episódios** | O usuário acessa a página principal do repositório
+| | O usuário clica em "Issues"
+| | O usuário clica no ícone " Add a task list "
+| | O usuário digita sua task
+| | O usuário clica em "Comment"
+| **Restrição** | Criar uma Task organizada e com bons nomes|
+| **Exceção** | A task proposta já foi feita e não foi rastreada |
+
+| **Título** | Adicionar uma Label|
+| ------------- | ------------- |
+| **Objetivo** |  Filtrar as issues por label para encontrar e referenciar todos as issues que fazem parte do projeto|
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Ter uma issue |
+| **Episódios** | O usuário acessa a página principal do repositório
+| | O usuário clica em "Issues"
+| | O usuário seleciona o checkbox da issues que desejar adicionar uma label
+| | O usuário clica em "Label"
+| | O usuário seleciona o tipo desejado da label
+| **Restrição** | Adicionar o tipo de label precisamente certo para o tipo de issue|
+| **Exceção** | Adicionar uma label não apropriada para o tipo de issue |
+
+| **Título** | Criar um milestone|
+| ------------- | ------------- |
+| **Objetivo** | Rastrear um projeto como parte de um objetivo maior |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Ter um título |
+| **Episódios** | O usuário acessa a página principal do repositório
+| | O usuário clica em "Issues"
+| | O usuário clica em "new Milestone
+| | O usuário clica em "Label"
+| | O usuário digita um título, descrição e seleciona uma data
+| | O usuário clica em "Create milestone"
+| **Restrição** | O usuário ter inserido um título claro para a equipe |
+| **Exceção** | O usuário adicionar um milestone não apropriado para o projeto |
+
+| **Título** | Adicionar um Assign|
+| ------------- | ------------- |
+| **Objetivo** | Atribuir até 10 companheiros de equipe um problema para garantir que a issue tem um ou vários proprietários |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Ter uma issue |
+| **Episódios** | O usuário acessa a página principal do repositório.
+| | O usuário clica em "Issues"
+| | O usuário seleciona o checkbox da issues que desejar adicionar uma label.
+| | O usuário clica em "Label"
+| | O usuário seleciona o tipo desejado da label.
+| **Restrição** | Atriuir precisamente os proprietários que devem assumir a issue|
+| **Exceção** | Atribuir um proprietário que não tem aptidão para a issue|
