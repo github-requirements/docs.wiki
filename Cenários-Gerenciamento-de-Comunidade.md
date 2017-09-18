@@ -149,7 +149,7 @@
 
 | **Titulo** | Mudando a visibilidade do time |
 | ------------- | ------------- |
-| **Objetivo** | Mudar a visibilidade do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) para visível ou secreto. |
+| **Objetivo** | Mudar a visibilidade do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) para [visível](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time-vis%C3%ADvel) ou [secreto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time-secreto). |
 | **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o).  Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
@@ -157,6 +157,6 @@
 | | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | | Usuário acessa a aba “Teams” e seleciona o(s) [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time)(s) que se deseja alterar a visibilidade. |
 | | Usuário seleciona “Change visibility” no menu de rolagem acima da lista de [times](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
-| | Usuário escolhe se o [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) será visível ou secreto. |
+| | Usuário escolhe se o [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) será [visível](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time-vis%C3%ADvel) ou [secreto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time-secreto). |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
