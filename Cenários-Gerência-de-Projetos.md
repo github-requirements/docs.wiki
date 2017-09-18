@@ -69,3 +69,17 @@
 | | O usuário seleciona o tipo desejado da label.
 | **Restrição** | Atriuir precisamente os proprietários que devem assumir a issue|
 | **Exceção** | Atribuir um proprietário que não tem aptidão para a issue|
+
+| **Título** | Criar uma Project Board|
+| ------------- | ------------- |
+| **Objetivo** | Visualizar todo o trabalho e priorizar problemas ao lado do seu código, ver quais as tarefas planejadas ou em andamento, seja em um repositório ou em toda a organização |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Um nome para a Project Board |
+| **Episódios** | O usuário acessa a página principal do repositório.
+| | O usuário clica em "Projects"
+| | O usuário clica em "New Project"
+| | O usuário digita um nome e se desejar descrição"
+| | O usuário clica em "Save project"
+| **Restrição** | A Project Board possuir um nome explicativo para o tipo de projeto e uma boa descrição |
+| **Exceção** | A Project Board ser criada e os usuários não serem diligentes em utiliza-la |
