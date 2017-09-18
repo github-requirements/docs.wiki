@@ -1,5 +1,6 @@
 ## Léxicos relaciodados à feature _**Comunity Management**_ do Github
 
+#### Organização
 | **Termo** | Organização |
 | ------------- | ------------- |
 | **Noção** | Conta compartilhada por empresas e projetos open-source. |
@@ -9,13 +10,14 @@
 | | Adicionar colaboradores aos repositórios. |
 | | Excluir a conta da organização. |
 
+#### Criar uma organização
 | **Termo** | Criar uma organização |
 | ------------- | ------------- |
 | **Noção** | Tarefa realizada pelo usuário. |
 | | É necessária apenas uma conta criada. |
 | **Impacto** | A organização é criada. |
 
-
+#### Time
 | **Termo** | Time |
 | ------------- | ------------- |
 | **Noção** | Grupos de membros de uma organização. |
@@ -24,19 +26,19 @@
 | | Renomear o time. |
 | | Excluir o time. |
 
-
+#### Criar um time
 | **Termo** | Criar um time |
 | ------------- | ------------- |
 | **Noção** | O usuário que possuir permissão suficiente na organização pode criar um time. |
 | **Impacto** | O time é criado. |
 
-
+#### Time visível
 | **Termo** | Time está visível |
 | ------------- | ------------- |
 | **Noção** | Um time visível pode ser visto e mencionado por todos os membros de uma organização. |
 | **Impacto** | Quando o usuário altera a visibilidade de um time: ESTADO – Time está secreto. |
 
-
+#### Time secreto
 | **Termo** | Time está secreto |
 | ------------- | ------------- |
 | **Noção** | Um time secreto só é visível para os membros do time e para os proprietários da organização. |
