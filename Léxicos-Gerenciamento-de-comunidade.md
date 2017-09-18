@@ -44,3 +44,14 @@
 | **Noção** | Um time secreto só é visível para os membros do time e para os proprietários da organização. |
 | **Impacto** | Quando o usuário altera a visibilidade de um time: ESTADO – Time está visível. |
 
+#### Time pai
+| **Termo** | Time pai |
+| ------------- | ------------- |
+| **Noção** | O time pai possui um ou mais time(s) filho(s). |
+| **Impacto** | Um time, quando adicionado à um time pai, passa a ser: ESTADO - Time filho. |
+
+#### Time filho
+| **Termo** | Time filho |
+| ------------- | ------------- |
+| **Noção** | O time filho pertence à um único time pai. |
+| **Impacto** | Quando se adiciona um time filho ao time, o time passa a ser: ESTADO - Time pai. |
