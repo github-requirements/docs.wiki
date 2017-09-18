@@ -1,0 +1,65 @@
+## Cenários relaciodados à Feature _**Code Review**_ do Github
+
+| **Titulo**  | Abrir um pull-request |
+| ------------- | ------------- |
+| **Objetivo** | Disponibilizar alterações realizadas para visualização de outros desenvolvedores e/ou gerentes |
+| **Contexto** | Após FINALIZAR alterações e realizar os PUSHs |
+| **Atores** | Desenvolvedores e Gerentes de Projeto |
+| **Recursos** | branches, commits, arquivos |
+| **Episódios** | Desenvolvedor realiza alterações no código ou implementa novo código em NOVA branch |
+| | Desenvolvedor realiza commit das alterações feitas |
+| | Desenvolvedor realiza push dos commits feitos na nova branch |
+| | Desenvolvedor abre pull-request para avaliação do código contido na branch |
+| **Restrição** | Código ter sido desenvolvido em uma branch separada da branch principal |
+
+
+| **Titulo**  | Aceitar um pull-request |
+| ------------- | ------------- |
+| **Objetivo** | Realizar merge das alterações realizadas numa branch à branch principal |
+| **Contexto** | Após um pull-request ter sido ABERTO |
+| **Atores** | Desenvolvedores e Gerentes de Projeto |
+| **Recursos** | branches, commits, arquivos, pull-request aberto |
+| **Episódios** | Desenvolvedores DISCUTEM o código contido no pull-request aberto |
+| | Desenvolvedores e/ou gerentes certificam-se de que o código está CORRETO |
+| | Desenvolvedor e/ou gerente aceita o pull-request aberto |
+| **Restrição** | Haver um pull-request aberto |
+| | O código contido no pull-request aberto estar correto |
+| **Exceção** | O código contido no pull-request aberto NÃO estar correto |
+
+
+| **Titulo**  | Fechar um pull-request |
+| ------------- | ------------- |
+| **Objetivo** | Fechar um pull-request aberto SEM REALIZAR MERGE das alteração realizadas à branch principal |
+| **Contexto** | Quando código não é necessário |
+| **Atores** | Desenvolvedores e Gerentes de Projeto |
+| **Recursos** | branches, commits, arquivos, pull-request aberto |
+| **Episódios** | Desenvolvedor ou gerente percebe que o código não é necessário ou que outra solução foi implementada em uma branch diferente |
+| | Desenvolvedor ou gerente fecha pull-request aberto |
+| **Restrição** | Haver um pull-request aberto |
+| **Exceção | Pull-request aberto ser aceito |
+
+
+| **Titulo**  | Utilizar o diff no pull-request aberto |
+| ------------- | ------------- |
+| **Objetivo** | Visualizar alterações realizadas no código contido no pull-request aberto  |
+| **Contexto** | ANTES de aceitar ou fechar pull-request aberto |
+| **Atores** | Desenvolvedores e Gerentes de Projeto |
+| **Recursos** | branches, commits, arquivos, pull-request aberto, código |
+| **Episódios** | Desenvolvedores e/ou gerentes verificam que há um pull-request aberto  |
+| | Desenvolvedores e/ou gerentes desejam visualizar as alterações realizadas pelo código contido no pull-request aberto em comparação à branch principal |
+| | Desenvolvedores e/ou gerentes clicam no link "Files changed" na página do pull-request aberto |
+| | Desenvolvedores e/ou gerentes visualizam as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
+| **Restrição** | Haver um pull-request aberto |
+
+| **Titulo**  | Discutir o código do pull-request aberto |
+| ------------- | ------------- |
+| **Objetivo** | Certificar-se de que o código contido no pull-request aberto está correto |
+| **Contexto** | ANTES de aceitar ou fechar pull-request aberto |
+| **Atores** | Desenvolvedores e Gerentes de Projeto |
+| **Recursos** | branches, commits, arquivos, pull-request aberto, código |
+| **Episódios** | Desenvolvedores e/ou gerentes verificam que há um pull-request aberto  |
+| | Desenvolvedores e/ou gerentes visualizam as alterações realizadas pelo código contido no pull-request aberto em comparação à branch principal |
+| | Desenvolvedores e/ou gerentes clicam no link "Files changed" na página do pull-request aberto |
+| | Desenvolvedores e/ou gerentes visualizam as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
+| | Desenvolvedores e/ou gerentes clicam no link para comentar a linha do código, todo o código ou requerir uma revisão |
+| **Restrição** | Haver um pull-request aberto |
