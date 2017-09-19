@@ -10,6 +10,7 @@
 
 ### Metodologia
 * [[Metodologia utilizada]]
+* [Brainstorming](https://github.com/github-requirements/docs/wiki/Brainstorming)
 * [[Questionários]]
    * [[Questionário de Abertura]]
 * [[Entrevistas]]
