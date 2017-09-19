@@ -1,9 +1,11 @@
 
-**-De 0 a 5, Quanto você qualifica a usabilidade do GitHub?** APROVADA
-**-Você considera a Wiki uma boa ferramenta para publicar a documentação de um projeto? **
-**Sim[ ] Não [ ]**
-_-Você como desenvolvedor precisa de uma plataforma de versionamento? Sim[ ] Não [ ]_
-_-Por quê alguém usaria o GitHub?_ REJEITADA
+**-De 0 a 5, Quanto você qualifica a usabilidade do GitHub? APROVADA** 
+
+**-Você considera a Wiki uma boa ferramenta para publicar a documentação de um projeto? Sim[ ] Não [ ]**
+
+_-Você como desenvolvedor precisa de uma plataforma de versionamento? Sim[ ] Não [ ] REJEITADA_
+
+_-Por quê alguém usaria o GitHub? REJEITADA_ 
 
 Que funcionalidades do GitHub você utiliza? (inserir opções para o cliente/respondedor) ENTREVISTA/QUESTIONARIA
 
