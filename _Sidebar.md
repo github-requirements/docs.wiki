@@ -11,6 +11,7 @@
 ### Metodologia
 * [[Metodologia utilizada]]
 * [Brainstorming](https://github.com/github-requirements/docs/wiki/Brainstorming)
+* [Cronograma-Elicitação de Requisitos](https://github.com/github-requirements/docs/wiki/Cronograma---Elicita%C3%A7%C3%A3o-de-Requisitos)
 * [[Questionários]]
    * [[Questionário de Abertura]]
 * [[Entrevistas]]
