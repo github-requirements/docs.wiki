@@ -13,7 +13,7 @@
 
 #### 2.2. Informações
 * Data: 04/09/2017
-* Autor: Luiz Guilherme
+* Autor: Varley Silva
 * Versão: 1.0
 
 ### 3. Integrações (Integrations)
