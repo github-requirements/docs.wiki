@@ -1,34 +1,15 @@
+Como planejado pela equipe foi feito um brainstorming para elaborar as perguntas que iriam conter tanto no questionário quanto na entrevista a ser realizada por cada membro do time. Como a equipe tem uma grade dificuldade para fazer encontros pessoais devido os horários não baterem, foi feito através de uma video-conferência esta brainstorming. E para se tornar algo produtivo foi estabelicido uma metologia para esta reunião de brainstoming que foi a seguinte:
 
-**-De 0 a 5, Quanto você qualifica a usabilidade do GitHub? APROVADA** 
+1 - Foi criado um documento no Google Docs, onde todos poderiam editar ao mesmo tempo;
 
-**-Você considera a Wiki uma boa ferramenta para publicar a documentação de um projeto? Sim[ ] Não [ ]**
+2 - Todos teriam 10 minutos para levantarem perguntas que fossem interessantes de conter tanto no questionário quanto na entrevista. E cada membro ficaria em uma parte do questionário para que não fosse influenciado pelo que já estava sendo escrito. E nesses 10 minutos só iriamos escrever as ideias, sem nenhum julgamento ou qualquer outro tipo de pergunta;
 
-_-Você como desenvolvedor precisa de uma plataforma de versionamento? Sim[ ] Não [ ] REJEITADA_
+3 - Encerrado esses 10 minutos, iriamos partir para votação de quais perguntas iriam para entrevista ou questionário. O autor da pergunta teria 1 minuto para explicar a sua pergunta e depois teríamos um minuto para discutir e depois votar;
 
-_-Por quê alguém usaria o GitHub? REJEITADA_ 
+4 - Feita a discussão, iriamos sinalizar a pergunta de VERDE (caso fosse aprovada), AMARELA (caso fosse aprovada, mas com ressalvas - ex.: colocar um adendo ou qualquer outra alteração), VERMELHA (caso fosse rejeitada);
 
-Que funcionalidades do GitHub você utiliza? (inserir opções para o cliente/respondedor) ENTREVISTA/QUESTIONARIA
+5 - No fim de cada pergunta iriamos colocar ENTREVISTA ou QUESTIONÁRIO para aquelas perguntas que fossem exclusivas para cada um.
 
-Você usa a wiki? De que maneira? ENTREVISTA
-De 0 a 5, o quanto você acha que conhece as funcionalidades do GitHub?
-O GitHub satisfaz todas as suas necessidades? O que falta? ENTREVISTA
+O resultado pode ser conferido acessando o link abaixo, e em cada parágrafo é um conjunto de perguntas feitas por um membro do time:
 
-
-
-
-Com que frequência você utiliza o Github? (opções)
-Você utiliza o Github através de uma aplicação de terceiros? (GitKraken) ENTREVISTA
-Você já teve dificuldades utilizando a plataforma do Github? *Entrevista
-Como você avalia o seu conhecimento em relação à plataforma? JA FOI LA EM CIMA
-Você acha que a utilização do Github (website) é suficientemente boa para ser utilizada sem um tutorial prévio?(sessão específica para usabilidade) ENTREVISTA 
-Você já teve alguma experiência com outras plataformas de versionamento? (GitLab, BitBucket) (com as opções de sistemas para o questionário)
-Você conhece os planos de assinatura ‘premium’ que o GitHub oferece? Se sim, te interessa ter uma assinatura premium?
-O que você gostaria de ter A MAIS em uma plataforma de versionamento? (para usuarios avançados) ENTREVISTA
-
-Quais funcionalidades você mais usa no GitHub? Cite no mínimo 5. (Com caixinhas para o quest, e dessa forma para a interview)iew)
-Com que frequência você utiliza algum plugin para o github? (Caixas com frequencias)
-O CEO e o CTO do GitHub estão do seu lado e você pode fazer um pedido para uma funcionalidade para a plataforma e duas críticas. Quais seriam? (SÓ ENTREVISTA)
-Jogo rápido: O maior beneficio do github? O que ainda tem a melhorar?
-
-Quais softwares de integração com o Github você mais utiliza?
-Como desenvolvedor, você acha que seu perfil do Github pode ser um diferencial na hora da contração para uma vaga de trabalho?
+https://docs.google.com/document/d/1nCmj6i7QEMLtOphWeO01Q445jBvovJJXrtGkH_L6ZC4/edit?usp=sharing
