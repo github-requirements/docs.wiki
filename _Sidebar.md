@@ -30,10 +30,7 @@
        * [Gerência de Projetos](https://github.com/)
        * [Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade)
        * [Documentação](https://github.com/)
-* [[RichPictures]]
-   * [[RichPicture 1]]
-   * [[RichPicture 2]]
-   * [[RichPicture 3]]
+* [RichPictures](https://github.com/github-requirements/docs/wiki/Rich-Pictures)
 * [[Argumentações]]
    * [[Argumentação 1]]
    * [[Argumentação 2]]
