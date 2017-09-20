@@ -8,6 +8,7 @@
 | **Recursos** | Título da Issue |
 | **Episódios** | O usuário acessa a página principal do repositório.
 | | O usuário clica em "Issues"
+| | O usuário clica em "New issue"
 | | O usuário digita um Título
 | | O usuário clica em "Submit new issue"
 | **Restrição** | Ter uma issue com um escopo bem definido. |
