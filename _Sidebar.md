@@ -29,7 +29,7 @@
        * [Documentação](https://github.com/)
    * [Léxicos](https://github.com/github-requirements/docs/wiki/Léxicos)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Léxicos-Revisão-de-Código)
-       * [Gerência de Projetos](https://github.com/)
+       * [Gerência de Projetos](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Ger%C3%AAncia-de-Projetos)
        * [Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade)
        * [Documentação](https://github.com/)
 * [RichPictures](https://github.com/github-requirements/docs/wiki/Rich-Pictures)
