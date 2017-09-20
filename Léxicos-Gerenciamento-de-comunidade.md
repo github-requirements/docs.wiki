@@ -55,3 +55,16 @@
 | ------------- | ------------- |
 | **Noção** | O time filho pertence à um único time pai. |
 | **Impacto** | Quando se adiciona um time filho ao time, o time passa a ser: ESTADO - Time pai. |
+
+#### Proprietário
+| **Termo** | Proprietário |
+| ------------- | ------------- |
+| **Noção** | Usuário que possui todas as permissões em uma organização. |
+| **Impacto** | Realiza as ações: criar uma organização, criar time, convidar membros para organização, |
+| | remover membros da organização, mudar permissões, renomear um time, remover time, mudar a visibilidade de um time. |
+
+#### Membro
+| **Termo** | Membro |
+| ------------- | ------------- |
+| **Noção** | Usuário que possui permissões reduzidas com relação ao proprietário de uma organização |
+| **Impacto** | Realiza as ações: criar um time, renomear time, remover time, mudar visibilidade do time. |
