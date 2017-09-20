@@ -1,6 +1,6 @@
 ## Léxicos relaciodados à feature _**Project management**_ do Github
 
-#### issue
+
 | Termo         | issue - Substantivo |
 | ------------- | ------------- |
 | **Noção**       |Um problema que foi registrado para ser resolvido, seja problemas já existentes ou novas funcionalidades. Sua ultilização também é relevante para rastrear o que tem sido feito no projeto|
