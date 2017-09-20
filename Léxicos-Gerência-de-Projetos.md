@@ -1,4 +1,4 @@
-## Léxicos relaciodados à feature _**Code Review**_ do Github
+## Léxicos relaciodados à feature _**Project management**_ do Github
 
 #### issue
 | Termo         | issue - Substantivo |
