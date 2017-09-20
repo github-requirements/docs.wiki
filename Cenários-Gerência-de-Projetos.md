@@ -64,10 +64,10 @@
 | **Recursos** | Ter uma issue |
 | **Episódios** | O usuário acessa a página principal do repositório.
 | | O usuário clica em "Issues"
-| | O usuário seleciona o checkbox da issues que desejar adicionar uma label.
-| | O usuário clica em "Label"
-| | O usuário seleciona o tipo desejado da label.
-| **Restrição** | Atriuir precisamente os proprietários que devem assumir a issue|
+| | O usuário seleciona o checkbox da issue que deseja atribuir um proprietário
+| | O usuário clica em "Assignee"
+| | O usuário seleciona o futuro proprietário da issue
+| **Restrição** | Atribuir precisamente os proprietários que devem assumir a issue|
 | **Exceção** | Atribuir um proprietário que não tem aptidão para a issue|
 
 | **Título** | Criar uma Project Board|
