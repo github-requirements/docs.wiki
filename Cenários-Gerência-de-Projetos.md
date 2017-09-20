@@ -29,7 +29,7 @@
 
 | **Título** | Adicionar uma Label|
 | ------------- | ------------- |
-| **Objetivo** |  Filtrar as issues por label para encontrar e referenciar todos as issues que fazem parte do projeto|
+| **Objetivo** |  Atribuir uma característica ou tipo para a issue, possibilitando posteriormente encontrar rapidamente as issues que estão relacionadas entre si|
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
 | **Recursos** | Ter uma issue |
