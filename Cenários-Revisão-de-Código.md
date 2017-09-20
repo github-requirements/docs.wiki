@@ -70,9 +70,23 @@
 | ------------- | ------------- |
 | **Objetivo** | Ver como estava um arquivo antes de uma mudança em particular   |
 | **Contexto** | Código está hospedado no GitHub e foi feito uma alteração |
-| **Atores** | Desenvolvedores |
+| **Atores** | Desenvolvedor |
 | **Recursos** | Commits |
 | **Episódios** | Desenvolvedor navega para a página principal do _repsitório_  |
 | | Desenvolvedor clica no arquivo que se quer checar história de mudanças  |
 | | Desenvolvedores clicam em _Blame_ para abrir o _blame view_ |
-| **Restrição** | Não ser o primeiro _commit_ |
+| **Restrição** | Ser o primeiro _commit_ |
+
+| **Titulo**  | Resolver um conflito de _merge_ no GitHub |
+| ------------- | ------------- |
+| **Objetivo** | _Merjar_ pull requests resolvendo simples conflitos no GitHub  |
+| **Contexto** | Foi aberto um Pull Request e o GitHub alertou que há conflitos |
+| **Atores** | Desenvolvedores |
+| **Recursos** | Commits, branchs, pull-request aberto |
+| **Episódios** | Desenvolvedor navega para a página principal do _repsitório_  |
+| | Desenvolvedor clica em Pull requests  |
+| | Desenvolvedor clica na lista dos Pull requests naquele que estiver com um "x em vermelho" |
+| | Desenvolvedor clica no botão "Resolve conflicts" |
+| | Desenvolvedor decide o que fica e o que irá sair do código em conflito |
+| | Desenvolvedor clica em "Mark as resolved" |
+| **Restrição** | Haver conflitos, Haver Pull Requests abertos |
