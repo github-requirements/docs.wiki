@@ -63,3 +63,16 @@
 | | Desenvolvedores e/ou gerentes visualizam as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
 | | Desenvolvedores e/ou gerentes clicam no link para comentar a linha do código, todo o código ou requerir uma revisão |
 | **Restrição** | Haver um pull-request aberto |
+
+---
+
+| **Titulo**  | Utilizar blame view |
+| ------------- | ------------- |
+| **Objetivo** | Ver como estava um arquivo antes de uma mudança em particular   |
+| **Contexto** | Código está hospedado no GitHub e foi feito uma alteração |
+| **Atores** | Desenvolvedores |
+| **Recursos** | Commits |
+| **Episódios** | Desenvolvedor navega para a página principal do _repsitório_  |
+| | Desenvolvedor clica no arquivo que se quer checar história de mudanças  |
+| | Desenvolvedores clicam em _Blame_ para abrir o _blame view_ |
+| **Restrição** | Não ser o primeiro _commit_ |
