@@ -72,7 +72,7 @@
 
 | **Título** | Criar uma Project Board|
 | ------------- | ------------- |
-| **Objetivo** | Visualizar todo o trabalho e priorizar problemas ao lado do seu código, ver quais as tarefas planejadas ou em andamento, seja em um repositório ou em toda a organização |
+| **Objetivo** | Visualizar todo o trabalho e priorizar issues ao lado do seu código, ver quais as tasks planejadas ou em andamento, seja em um repositório ou em toda a organização |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
 | **Recursos** | Um nome para a Project Board |
