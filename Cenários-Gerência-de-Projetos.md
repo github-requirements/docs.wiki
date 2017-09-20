@@ -49,8 +49,8 @@
 | **Recursos** | Ter um título |
 | **Episódios** | O usuário acessa a página principal do repositório
 | | O usuário clica em "Issues"
+| | O usuário clica em "Milestone"
 | | O usuário clica em "new Milestone
-| | O usuário clica em "Label"
 | | O usuário digita um título, descrição e seleciona uma data
 | | O usuário clica em "Create milestone"
 | **Restrição** | O usuário ter inserido um título claro para a equipe |
