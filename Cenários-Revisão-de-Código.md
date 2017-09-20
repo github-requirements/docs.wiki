@@ -36,7 +36,7 @@
 | **Episódios** | Desenvolvedor ou gerente percebe que o código não é necessário ou que outra solução foi implementada em uma branch diferente |
 | | Desenvolvedor ou gerente fecha pull-request aberto |
 | **Restrição** | Haver um pull-request aberto |
-| **Exceção | Pull-request aberto ser aceito |
+| **Exceção** | Pull-request aberto ser aceito |
 
 
 | **Titulo**  | Utilizar o diff no pull-request aberto |
@@ -63,6 +63,29 @@
 | | Desenvolvedores e/ou gerentes visualizam as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
 | | Desenvolvedores e/ou gerentes clicam no link para comentar a linha do código, todo o código ou requerir uma revisão |
 | **Restrição** | Haver um pull-request aberto |
+
+| **Titulo**  | Efetuar um rebase |
+| ------------- | ------------- |
+| **Objetivo** | Atualizar a branch corrente com uma nova versão da mesma ou de outra branch |
+| **Contexto** | ANTES/DEPOIS de efetuar um push/commit |
+| **Atores** | Desenvolvedores |
+| **Recursos** | branches, commits |
+| **Episódios** | Desenvolvedor realiza um commit e/ou deseja realizar um push |
+| | Desenvolvedor verifica que houve ou não mudanças |
+| | Desenvolvedor realiza o rebase para atualizar sua branch com a branch de destino |
+
+| **Titulo**  | Requerir review |
+| ------------- | ------------- |
+| **Objetivo** | Solicitar review de seu código no pull-request |
+| **Contexto** | APÓS abrir um pull-request |
+| **Atores** | Desenvolvedores e Gerentes de Projeto |
+| **Recursos** | branches, commits, pull-request aberto, código, arquivos |
+| **Episódios** | Desenvolvedor abre um pull-request |
+| | Desenvolvedor ou Gerente de projeto navega até a pagina do pull-request |
+| | Desenvolvedor ou Gerente clica no link _**Reviewers**_ |
+| | Desenvolvedor ou Gerente digita ou clica no nome da pessoa a quem a quem será solicitada a revisão do código |
+| **Restrição** | Haver um pull-request aberto |
+| | A pessoa a quem será solicitada a revisão do código do pull-request aberto deve estar incluída no repositório do projeto |
 
 ---
 
