@@ -1,35 +1,5 @@
 ## Cenários relaciodados à feature _**Comunity Management**_ do Github
 
-| **Titulo**  | Seguindo um usuário no GitHub |
-| ------------- | ------------- |
-| **Objetivo** | Seguir um usuário para ver o que ele está trabalhando. |
-| **Contexto** | Pré-condição: O usuário deve ter uma conta criada e o nome daquele que deseja seguir. |
-| **Atores** | Usuário e Sistema |
-| **Recursos** | Nome do usuário |
-| **Episódios** | Usuário pesquisa pelo nome. |
-| | Usuário abre a aba “Users”. |
-| | Usuário clica no nome daquele que deseja seguir. |
-| | Sistema leva-o a página principal do perfil do usuário. |
-| | Usuário aperta no botão “Follow”. |
-| **Restrição** | Ter o link do usuário que se deseja seguir. |
-| **Exceção** | Usuário não encontrado. |
-
-
-| **Titulo** | “Assistir” um projeto |
-| ------------- | ------------- |
-| **Objetivo** | Ver quando um projeto é atualizado. |
-| **Contexto** | Pré-condição: Ter uma conta criada e o nome do repositório. |
-| **Atores** | Usuário e Sistema. |
-| **Recursos** | Nome do repositório |
-| **Episódios** | Usuário pesquisa pelo repositório no GitHub. |
-| | Usuário acessa o repositório. |
-| | Sistema leva-o a página inicial do repositório. |
-| | Usuário clica em “Watch”. |
-| | Usuário seleciona o tipo que deseja. |
-| **Restrição** | Ter o link do repositório. |
-| **Exceção** | Projeto não encontrado. |
-
-
 | **Titulo** | Criando uma organização |
 | ------------- | ------------- |
 | **Objetivo** | [Criar uma organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-uma-organiza%C3%A7%C3%A3o) do GitHub. |
