@@ -100,7 +100,7 @@
 
 | **Titulo** | Mudança de permissões |
 | ------------- | ------------- |
-| **Objetivo** | Alterar o papel de um membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para proprietário/membro. |
+| **Objetivo** | Alterar o papel de um membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para [proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio)/[membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro). |
 | **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Ter permissão na organização para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Nome dos membros. |
