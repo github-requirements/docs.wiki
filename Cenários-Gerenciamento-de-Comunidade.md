@@ -13,23 +13,24 @@
 | | Usuário aceita os termos de serviço e política de privacidade. |
 | | Usuário adiciona o nome da empresa ao qual a [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) pertence. |
 | | Usuário confirma a criação da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| | Usuário torna-se [proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) da organização. |
 | **Restrição** | Ter o link para as configurações de seu perfil. |
 | **Exceção** | Nome da organização inválido. |
 
 
 | **Titulo** | Convidando membros para a organização |
 | ------------- | ------------- |
-| **Objetivo** | Convidar usuários para se tornarem membros de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Ter permissão para tal operação. |
-| **Atores** | Usuário e Sistema. |
+| **Objetivo** | Convidar usuários para se tornarem [membros](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Contexto** | Pré-condição: Ter status de [proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Atores** | Proprietário e Sistema. |
 | **Recursos** | Nome do usuário ou e-mail. |
 | **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
-| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| | Usuário seleciona a aba “People” e clica em “Invite member”. |
-| | Usuário insere o nome ou o e-mail da pessoa que se quer convidar. |
-| | Usuário escolhe os privilégios da pessoa na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| | Usuário confirma o envio do convite. |
-| | Sistema envia um e-mail com o convite para a pessoa. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona a aba “People” e clica em “Invite member”. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) insere o nome ou o e-mail do usuário que se deseja convidar. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) escolhe os privilégios do usuário na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) confirma o envio do convite. |
+| | Sistema envia um e-mail com o convite para o usuário. |
 | **Restrição** | Ter o link da página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Usuário não encontrado. |
 
@@ -54,40 +55,38 @@
 
 | **Titulo** | Removendo um membro da organização |
 | ------------- | ------------- |
-| **Objetivo** | Remover um membro de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Deve possuir permissão para a exclusão de membros. |
-| **Atores** | Usuário. |
-| **Recursos** | Nome da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o), nome dos membros. |
-| **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
-| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| | Usuário seleciona a aba “People”. |
-| | Usuário seleciona os membros no qual deseja remover. |
-| | Usuário seleciona “Remove from organization” no menu de rolagem em cima da lista de usuários. |
-| | Usuário confirma a remoção. |
+| **Objetivo** | Remover um [membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Contexto** | Pré-condição: Ter status de [proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| **Atores** | Proprietário. |
+| **Recursos** | Nome da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o), nome dos [membros](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro). |
+| **Episódios** | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) clica em sua foto de perfil e em “Your Profile”. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona a aba “People”. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona os [membros](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) no qual deseja remover. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona “Remove from organization” no menu de rolagem em cima da lista de usuários. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) confirma a remoção. |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Exceção** | Permissão negada. |
 
 
 | **Titulo** | Mudança de permissões |
 | ------------- | ------------- |
-| **Objetivo** | Alterar o papel de um membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para [proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio)/[membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro). |
+| **Objetivo** | Alterar o papel de um [membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para [proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio)/[membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro). |
 | **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Ter permissão na organização para realizar tal operação. |
-| **Atores** | Usuário. |
-| **Recursos** | Nome dos membros. |
-| **Episódios** | Usuário clica em sua foto de perfil e em “Your Profile”. |
-| | Usuário seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| | Usuário seleciona a aba “People”. |
-| | Usuário seleciona um ou mais membros para promover. |
-| | Usuário clica em “Change role” no menu de rolagem em cima da lista de membros. |
-| | Usuário seleciona qual papel os membros devem exercer e confirma a alteração. |
+| **Atores** | Proprietário. |
+| **Recursos** | Nome dos [membros](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro). |
+| **Episódios** | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) clica em sua foto de perfil e em “Your Profile”. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona a aba “People”. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona um ou mais [membros](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) para promover. |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) clica em “Change role” no menu de rolagem em cima da lista de [membros](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro). |
+| | [Proprietário](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#propriet%C3%A1rio) seleciona qual papel os [membros](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) devem exercer e confirma a alteração. |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Exceção** | Permissão negada. |
 
 
 | **Titulo** | Renomear um time |
 | ------------- | ------------- |
 | **Objetivo** | Alterar o nome de um [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time) em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Contexto** | Pré-condição: Estar em uma organização. Algum membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente [criar um time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time). |
+| **Contexto** | Pré-condição: Estar em uma organização. Algum [membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente [criar um time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time). |
 | | Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Novo nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
@@ -104,7 +103,7 @@
 | **Titulo** | Removendo um time |
 | ------------- | ------------- |
 | **Objetivo** | Excluir um time de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
-| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Algum membro da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente [criar um time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time). |
+| **Contexto** | Pré-condição: Estar em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). Algum [membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) deve previamente [criar um time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time). |
 | | Ter permissão na [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para realizar tal operação. |
 | **Atores** | Usuário. |
 | **Recursos** | Nome do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time). |
