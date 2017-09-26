@@ -1,5 +1,3 @@
-# Especificação Suplementar
-
 ## 1. Introdução
 Este documento captura os requisitos de sistema que não foram identificados imediatamente nos Casos de Uso do Modelo de Casos de Uso. Entre estes requisitos estão incluídos:
 
