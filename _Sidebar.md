@@ -45,7 +45,7 @@
 * [[Cronograma]]
 * [[Glossário do Projeto]]
 * [[Dicionário de Dados]]
-* [Especificação Suplementar](https://github.com/)
+* [Especificação Suplementar](https://github.com/github-requirements/docs/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 ### Análise de Funcionalidades
 * [Revisão de Código](https://github.com/features#code-review)
