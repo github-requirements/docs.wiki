@@ -37,6 +37,6 @@ Lorem ipsum
 4. O colaborador preenche, opcionalmente, o campo "Edit Message" para descrever o commit.
 5. O colaborador clica em "Save Page".
 
-**Fluxo Alternativo**
+**Fluxo Alternativo:**
 
-**Fluxo Excerção**
+**Fluxo Exceção:**
