@@ -31,6 +31,6 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 
 ## 5. Diagrama de Caso de Uso
 
+![Diagrama](https://imgur.com/a/hJv0N)
 
 ## 6. Detalhamento dos Casos de Uso
-![Diagrama de Caso de Uso](https://imgur.com/a/hJv0N)
