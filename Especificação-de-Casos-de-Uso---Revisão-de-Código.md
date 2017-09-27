@@ -31,6 +31,27 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 
 ## 5. Diagrama de Caso de Uso
 
-![Diagrama](https://imgur.com/a/hJv0N)
+<a href="https://ibb.co/mrbYuQ"><img src="https://preview.ibb.co/fRX6EQ/use_case_diagram.png" alt="use_case_diagram" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'> Diagrama de Caso de Uso </a><br />
 
 ## 6. Detalhamento dos Casos de Uso
+
+### 1. UC-01 Abrir Pull-Request
+
+**Atores**: Colaborador
+
+**Pré-Condições**:
+1. Colaborar deve estar logado em sua conta
+1. Colaborador deve ter enviado commits para o GitHub
+1. O projeto deve ter ao menos duas branchs
+
+**Fluxo Princicpal**:
+1. O colaborador entra no repositório do projeto e clica em "Pull Requests"
+2. O colaborador seleciona a branch de destino das mudanças propostas
+3. O colaborador preenche as informações de título e comentário do Pull Request.
+4. O colaborador clica em "Create Pull Request"
+5. O Pull Request é criado
+6. O colaborador pode adicionar revisores ao Pull Request
+
+**Fluxo Alternativo A**
+1. No passo 1 do **Fluxo Básico**
+
