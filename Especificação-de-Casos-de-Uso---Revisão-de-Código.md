@@ -17,7 +17,7 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 ## 3. Identificação dos Casos de Uso
 | #UC   |      Nome UC      |  Descrição UC |
 |--------|:----------------------:|:----------------:|
-| UC-01 |  Abrir Pull-Request | Insira aqui a descrição  |
+| UC-01 |  Abrir Pull-Request | Envio de commits de uma branch para outra com necessidade de verificações  |
 | UC-02 |  Disparar e-mails | Insira aqui a descrição  |
 | UC-03 |  Selecionar branch de destino | Insira aqui a descrição  |
 | UC-04 |  Requerer Review | Insira aqui a descrição  |
