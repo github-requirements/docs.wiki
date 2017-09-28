@@ -58,11 +58,11 @@ Colaborador
 3. A editada a ser apagada deve existir.
 
 **Fluxo Principal**:
-1. O colaborador entra no repositório do projeto e clica em "Wiki"
-2. O colaborador entra na página que deseja editar e clica em "Edit Page"
+1. O colaborador entra no repositório do projeto e clica em "Wiki".
+2. O colaborador entra na página que deseja editar e clica em "Edit Page".  **(FA.A)**
 3. O colaborador realiza as alterações desejadas na página:
-  * Título;
-  * Conteúdo da Página.
+  - Título;
+  - Conteúdo da Página.
 4. O colaborador preenche, opcionalmente, o campo "Edit Message" para descrever as alterações realizadas (_commit_).
 5. O colaborador clica em "Save Page".
 
@@ -70,7 +70,7 @@ Colaborador
 1. A partir **passo 2** do **Fluxo Principal**, o colaborador acessa diretamente a página de edição da página desejada. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
 
 **Fluxo Exceção B:**
-1. No **passo 4** do **Fluxo Principal** o sistema não permitirá salvar página caso o título da página já esteja em uso por outra página. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
+1. No **passo 5** do **Fluxo Principal** o sistema não permitirá salvar página caso o título da página já esteja em uso por outra página. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
 
 ### 3. Apagar Página da Wiki  
 
@@ -83,17 +83,17 @@ Colaborador
 3. A página a ser apagada deve existir.
 
 **Fluxo Principal**:
-1. O colaborador entra no repositório do projeto e clica em "Wiki"
-2. O colaborador entra na página que deseja apagar e clica em "Edit Page"
+1. O colaborador entra no repositório do projeto e clica em "Wiki".
+2. O colaborador entra na página que deseja apagar e clica em "Edit Page". **(FA.A)**
 3. O colaborador clica em "Delete Page".
 4. O sistema apresenta uma mensagem solicitando a confirmação e o colaborador clica em "Ok".
-5. A página é apagada e o colaborador é redirecionado para página principal da wiki.
+5. A página é apagada e o colaborador é redirecionado para página principal da wiki. **(FE.B)**
 
 **Fluxo Alternativo A:**
 1. A partir **passo 2** do **Fluxo Principal**, o colaborador acessa diretamente a página de edição da página desejada. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
 
 **Fluxo Exceção B:**
-1. No **passo 4** do **Fluxo Principal** o sistema não poderá apagar uma página se ela já foi apagada anteriormente, porém ainda apresentava a opção de apagá-la. O colaborador será redirecionado para a página de erro 404.
+1. No **passo 5** do **Fluxo Principal** o sistema não poderá apagar uma página se ela já foi apagada anteriormente, porém ainda apresentava a opção de apagá-la. O colaborador será redirecionado para a página de erro 404.
 
 ### 4. Ver Histórico de Alterações da Página  
 
@@ -106,8 +106,8 @@ Colaborador
 3. A página a qual se deseja ver o histórico de alterações deve existir.
 
 **Fluxo Principal**:
-1. O colaborador entra no repositório do projeto e clica em "Wiki"
-2. O colaborador entra na página que deseja apagar e clica em "Edit Page"
+1. O colaborador entra no repositório do projeto e clica em "Wiki".
+2. O colaborador entra na página que deseja apagar e clica em "Edit Page". **(FA.A)**
 3. O colaborador clica em "Page History".
 4. O colaborador visualiza em formato de tabela as alterações realizadas com as seguintes informações:
   - autor da alteração;
