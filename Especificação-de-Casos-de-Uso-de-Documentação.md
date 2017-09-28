@@ -46,7 +46,7 @@ Lorem ipsum
 **Fluxo Exceção:**
 1. No **passo 4** do **Fluxo Principal** o sistema não permitirá salvar página caso o título da página já esteja em uso por outra página. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
 
-### 2. UC-01 Editar Página
+### 2. Editar Página da Wiki  
 
 **Atores**: Colaborador
 
