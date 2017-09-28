@@ -13,8 +13,8 @@ Ações desempenhadas por um ator em específico o nome do ator é explicitado. 
 | Ator 02 |  Visitante | Qualquer pessoa com acesso à funcionalidade.  |
 
 ## 3. Diagrama de Casos de Uso
-
-<a href="https://ibb.co/mrbYuQ"><img src="https://preview.ibb.co/fRX6EQ/use_case_diagram.png" alt="use_case_diagram" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'> Diagrama de Caso de Uso </a><br />
+![images/uc/documentation.png](images/uc/documentation.png)
+<br /><a target='_blank' href='images/uc/documentation.png'> Diagrama de Caso de Uso </a><br />
 
 ## 4. Espeficicação dos Casos de Uso
 
