@@ -13,6 +13,10 @@ Lorem ipsum
 | #UC   |      Nome UC      |  Descrição UC |
 |--------|:----------------------:|:----------------:|
 | UC-01 |  Criar Página na Wiki | Permitir a criação de páginas na Wiki do repositório.  |
+| UC-02 |  Editar Página da Wiki | Permitir a edição de páginas existentes na wiki.  |
+| UC-03 |  Apagar Página da Wiki | Permitir a exclusão de páginas existentes na wiki.  |
+| UC-04 |  Ver Histórico de Alterações da Página | Permitir a visualização do histórico de alterações de páginas da wiki.  |
+| UC-05 |  Comparar Histórico de Alterações | Permitir a visualização de diferenças entre duas versões de uma página da wiki.  |
 
 ## 5. Diagrama de Casos de Uso
 
