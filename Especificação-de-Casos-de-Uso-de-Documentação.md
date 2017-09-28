@@ -44,3 +44,27 @@ Lorem ipsum
 **Fluxo Alternativo:**
 
 **Fluxo Exceção:**
+1. No **passo 4** do **Fluxo Principal** o sistema não permitirá salvar página caso o título da página já esteja em uso por outra página. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
+
+### 2. UC-01 Editar Página
+
+**Atores**: Colaborador
+
+**Pré-Condições**:
+1. Colaborar deve estar logado em sua conta
+2. A wiki do repositório deve estar habilitada.
+
+**Fluxo Principal**:
+1. O colaborador entra no repositório do projeto e clica em "Wiki"
+2. O colaborador entra na página que deseja editar e clica em "Edit Page"
+3. O colaborador realiza as alterações desejadas na página:
+  * Título;
+  * Conteúdo da Página.
+4. O colaborador preenche, opcionalmente, o campo "Edit Message" para descrever as alterações realizadas (_commit_).
+5. O colaborador clica em "Save Page".
+
+**Fluxo Alternativo A:**
+1. A partir **passo 2** do **Fluxo Principal**, o colaborador acessa diretamente a página de edição da página desejada. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
+
+**Fluxo Exceção B:**
+1. No **passo 4** do **Fluxo Principal** o sistema não permitirá salvar página caso o título da página já esteja em uso por outra página. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
