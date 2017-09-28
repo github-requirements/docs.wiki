@@ -26,10 +26,11 @@ Lorem ipsum
 
 ### 1. UC-01 Criar Página na Wiki
 
-**Atores**: Colaborador
+**Atores**:  
+Colaborador
 
 **Pré-Condições**:
-1. Colaborar deve estar logado em sua conta
+1. Colaborador deve estar logado em sua conta
 2. A wiki do repositório deve estar habilitada.
 
 **Fluxo Principal**:
@@ -48,11 +49,13 @@ Lorem ipsum
 
 ### 2. Editar Página da Wiki  
 
-**Atores**: Colaborador
+**Atores**:  
+Colaborador
 
 **Pré-Condições**:
-1. Colaborar deve estar logado em sua conta
+1. Colaborador deve estar logado em sua conta
 2. A wiki do repositório deve estar habilitada.
+3. A editada a ser apagada deve existir.
 
 **Fluxo Principal**:
 1. O colaborador entra no repositório do projeto e clica em "Wiki"
@@ -68,3 +71,26 @@ Lorem ipsum
 
 **Fluxo Exceção B:**
 1. No **passo 4** do **Fluxo Principal** o sistema não permitirá salvar página caso o título da página já esteja em uso por outra página. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
+
+### 3. Apagar Página da Wiki  
+
+**Atores**:  
+Colaborador
+
+**Pré-Condições**:
+1. Colaborador deve estar logado em sua conta
+2. A wiki do repositório deve estar habilitada.
+3. A página a ser apagada deve existir.
+
+**Fluxo Principal**:
+1. O colaborador entra no repositório do projeto e clica em "Wiki"
+2. O colaborador entra na página que deseja apagar e clica em "Edit Page"
+3. O colaborador clica em "Delete Page".
+4. O sistema apresenta uma mensagem solicitando a confirmação e o colaborador clica em "Ok".
+5. A página é apagada e o colaborador é redirecionado para página principal da wiki.
+
+**Fluxo Alternativo A:**
+1. A partir **passo 2** do **Fluxo Principal**, o colaborador acessa diretamente a página de edição da página desejada. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
+
+**Fluxo Exceção B:**
+1. No **passo 4** do **Fluxo Principal** o sistema não poderá apagar uma página se ela já foi apagada anteriormente, porém ainda apresentava a opção de apagá-la. O colaborador será redirecionado para a página de erro 404.
