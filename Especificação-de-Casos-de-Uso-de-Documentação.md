@@ -1,13 +1,13 @@
 ## 1. Introdução
 
-Lorem ipsum
+Este artefato apresenta as especificações dos casos de uso para a área de documentação de projetos repositórios no GitHub, por da funcionalidade wiki.
+
+A wiki é uma das funcionalidades apresentadas pelo GitHub para o gerenciamento de documentação de projetos. Possui um completo de opções que permite que os usuários do GitHub possam elaborar e gerenciar a documentação de seus projetos de maneira simples e prática, com ferramentas disponíveis diretamente na plataforma.
 
 ## 2. Identificação dos atores
 | Ator   |      Nome do Ator      |  Descrição Ator |
 |--------|:----------------------:|:----------------:|
 | Ator 01 |  Colaborador | Uma pessoa que está envolvida que esta na sua organização e que possa ler, escrever ou permissões de administrador para um ou mais repositórios na sua organização.  |
-| Ator 02 |    Contribuidor   |  Um colaborador é alguém que contribuiu para um projeto, que já fez um Pull-Request e foi aceito, mas não possui acesso ao colaborador. |
-| Ator 03 | Sistema | O próprio GitHub em si |
 
 ## 3. Identificação dos Casos de Uso
 | #UC   |      Nome UC      |  Descrição UC |
@@ -98,7 +98,8 @@ Colaborador
 ### 4. Ver Histórico de Alterações da Página  
 
 **Atores**:  
-Colaborador
+- Colaborador  
+- Público  
 
 **Pré-Condições**:
 1. Colaborador deve estar logado em sua conta
@@ -117,3 +118,28 @@ Colaborador
 
 **Fluxo Alternativo A:**
 1. A partir **passo 2** do **Fluxo Principal**, o colaborador acessa diretamente a página de edição da página desejada. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
+
+### 4. Comparar da Versões da Página  
+
+**Descrição**:
+Permitir a visualização das alterações presentes em duas ou mais versões de uma página da wiki.
+
+**Atores**:  
+- Colaborador  
+- Visitante  
+
+**Pré-Condições**:
+1. A wiki do repositório deve estar habilitada.
+2. A página a qual se deseja realizar a comparação de versões deve existir.
+
+**Fluxo Principal**:
+1. O ator entra no repositório do projeto e clica em "Wiki".
+2. O ator entra na página que deseja apagar e clica em "Edit Page". **(FA.A.1)**
+3. O ator clica em "Page History".
+4. O ator visualiza em formato de tabela as versões disponíveis da página.
+5. O ator escolhe, através de _checkbox_ das versões as quais deseja comparar.
+6. O ator visualiza as diferenças entre as versões.
+
+**Fluxo Alternativo A:**
+1. A partir do **passo 2** do **Fluxo Principal**, o ator acessa diretamente a página de edição da página desejada. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
+2. A partir do **passo 4** do **Fluxo Principal**, o ator acessa diretamente a página de versões da página. O caso de uso retorna ao **passo 5** do **Fluxo Principal**.
