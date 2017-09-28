@@ -94,3 +94,26 @@ Colaborador
 
 **Fluxo Exceção B:**
 1. No **passo 4** do **Fluxo Principal** o sistema não poderá apagar uma página se ela já foi apagada anteriormente, porém ainda apresentava a opção de apagá-la. O colaborador será redirecionado para a página de erro 404.
+
+### 4. Ver Histórico de Alterações da Página  
+
+**Atores**:  
+Colaborador
+
+**Pré-Condições**:
+1. Colaborador deve estar logado em sua conta
+2. A wiki do repositório deve estar habilitada.
+3. A página a qual se deseja ver o histórico de alterações deve existir.
+
+**Fluxo Principal**:
+1. O colaborador entra no repositório do projeto e clica em "Wiki"
+2. O colaborador entra na página que deseja apagar e clica em "Edit Page"
+3. O colaborador clica em "Page History".
+4. O colaborador visualiza em formato de tabela as alterações realizadas com as seguintes informações:
+  - autor da alteração;
+  - mensagem de alteração;
+  - data da alteração;
+  - código identificador do _commit_ da alteração.
+
+**Fluxo Alternativo A:**
+1. A partir **passo 2** do **Fluxo Principal**, o colaborador acessa diretamente a página de edição da página desejada. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
