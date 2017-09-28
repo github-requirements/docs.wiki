@@ -70,3 +70,61 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 
 **Pós-condições**:
 * **Pull Request criado**: O Pull Request é criado e passa ser listado na página de Pull Requests do repositório. E o colaborador pode adicionar revisores (contribuidores) para revisar as alterações feitas.
+
+
+### UC-08 Aceitar Pull-Request
+
+#### Descrição
+<p align="justify">
+Este caso de uso é destinado ao usuário contribuidor que deseja aceitar um pull request aberto. Permite ao usuário contribuidor integrar realizar o merge dos commits contidos no pull request aberto à branch de destino, geralmente a branch principal do projeto.  
+</p>
+
+#### Atores
+Contribuidor, Sistema.
+
+#### Condições
+
+##### _Pré-condições_
+<p align="justify">
+Caso o usuário contribuidor queira aceitar um pull request aberto, é necessário que o mesmo esteja logado no sistema e tenha as devidas permissões no repositório, além de existir um pull request aberto.
+</p>
+
+##### _Pós-condições_
+
+Ao final desse caso de uso, os commits do pull request devem estar contidos na branch destino.
+
+#### Fluxo de Eventos
+
+#### Fluxo Principal
+<p align="justify">
+O fluxo principal inicia quando o usuário contribuidor clica no link _Pull requests_, que o redirecionará para a página de listagem de pull requests do projeto. 
+</p>
+
+1. O sistema lista os pull requests abertos, se houver. [FE01]
+2. O contribuidor clica no _nome_ do pull request a ser aceito.
+3. O sistema redireciona o contribuidor para a página de detalhamento do pull request aberto.
+4. O sistema lista os commits contidos no pull request para o contribuidor. [FA01] [FA02]
+5. O sistema indica ao contribuidor se existe conflitos ao comparar a branch origem com a branch destino.
+6. O contribuidor clica no botão _Merge pull request_.
+7. Os commits da branch origem são adicionados à branch destino.
+8. O sistema cria um commit de merge.
+9. O caso de uso é encerrado.
+
+#### Fluxos Alternativos
+
+##### [FA01] - Ver commits.
+1. O contribuidor clica no link _Commits_, no menu da página de detalhamento do pull request aberto.
+2. O sistema redireciona o contribuidor para a página de listagem dos commits do pull request aberto.
+3. O sistema lista todos os commits contido no pull request aberto.
+
+##### [FA02] - Visualizar commit específico.
+1. O contribuidor clica em um dos commits listados.
+2. O sistema redireciona o contribuidor para a página de visualização do commit selecionado.
+3. O sistema mostra todas as adições, edições e/ou deleções daquele commit em comparação à branch destino.
+
+#### Fluxo de Exceção
+
+##### [FE01] - Campo em branco
+<p aling="justify">
+No episódio 1 do fluxo principal, não existe nenhum pull request aberto. O sistema retorna a mensagem "There aren’t any open pull requests.".
+</p>
