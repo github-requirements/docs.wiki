@@ -17,6 +17,7 @@ A wiki é uma das funcionalidades apresentadas pelo GitHub para o gerenciamento 
 | UC-03 |  Apagar Página da Wiki | Permitir a exclusão de páginas existentes na wiki.  |
 | UC-04 |  Ver Histórico de Alterações da Página | Permitir a visualização do histórico de alterações de páginas da wiki.  |
 | UC-05 |  Comparar Histórico de Alterações | Permitir a visualização de diferenças entre duas versões de uma página da wiki.  |
+| UC-06 |  Ver Página da Wiki |  |
 
 ## 5. Diagrama de Casos de Uso
 
@@ -108,7 +109,7 @@ Colaborador
 
 **Fluxo Principal**:
 1. O colaborador entra no repositório do projeto e clica em "Wiki".
-2. O colaborador entra na página que deseja apagar e clica em "Edit Page". **(FA.A)**
+2. O colaborador entra na página que deseja apagar e clica em "Edit Page". **(FA.A.1)**
 3. O colaborador clica em "Page History".
 4. O colaborador visualiza em formato de tabela as alterações realizadas com as seguintes informações:
   - autor da alteração;
@@ -119,7 +120,7 @@ Colaborador
 **Fluxo Alternativo A:**
 1. A partir **passo 2** do **Fluxo Principal**, o colaborador acessa diretamente a página de edição da página desejada. O caso de uso retorna ao **passo 3** do **Fluxo Principal**.
 
-### 4. Comparar da Versões da Página  
+### 5. UC-05 Comparar da Versões da Página  
 
 **Descrição**:
 Permitir a visualização das alterações presentes em duas ou mais versões de uma página da wiki.
@@ -137,7 +138,7 @@ Permitir a visualização das alterações presentes em duas ou mais versões de
 2. O ator entra na página que deseja apagar e clica em "Edit Page". **(FA.A.1)**
 3. O ator clica em "Page History".
 4. O ator visualiza em formato de tabela as versões disponíveis da página.
-5. O ator escolhe, através de _checkbox_ das versões as quais deseja comparar.
+5. O ator escolhe, através de _checkbox_ das versões as quais deseja comparar e clica em "Compare Revisions".
 6. O ator visualiza as diferenças entre as versões.
 
 **Fluxo Alternativo A:**
