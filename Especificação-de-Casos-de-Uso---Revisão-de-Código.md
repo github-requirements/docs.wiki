@@ -24,7 +24,7 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 | UC-05 |  Discutir Código | Insira aqui a descrição  |
 | UC-06 |  Iniciar Integração Contínua | Insira aqui a descrição  |
 | UC-07 |  Fechar Pull-Request | Insira aqui a descrição  |
-| UC-08 |  Aceitar Pull-Request | Insira aqui a descrição  |
+| UC-08 |  Aceitar Pull-Request | Merge dos commits de um pull request aberto à branch destino  |
 | UC-09 |  Utilizar Diff | Insira aqui a descrição  |
 | UC-10 |  Revisar Código | Insira aqui a descrição  |
 | UC-11 |  Comentar | Insira aqui a descrição  |
