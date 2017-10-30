@@ -53,3 +53,10 @@ Cada etapa foi realizada e temos como objetivo analisar e inspecionar cada artef
 * Corrigir diagramas NFR
 * Corrigir diagramas i*
 * Mesclar documentos de léxicos
+
+## Referências
+* Breitman, K.; Sayão, M. Gerência de Requisitos. Simpósio Brasileiro de Engenharia de Software - SBES, 2005.
+* BERTINI, Lilian A. et al. Técnicas de Inspeção de Documentos de Requisitos de Software: um Estudo Comparativo. In: WER. 2006. p. 67-74.
+* [A importância da verificação e validação](http://www.devmedia.com.br/a-importancia-da-validacao-e-da-verificacao/24559)
+* [Aula sobre validação de software](http://www2.ic.uff.br/~esteban/files/aula_6.pdf)
+* [Aula UFMG sobre verificação e validação de software](http://homepages.dcc.ufmg.br/~figueiredo/disciplinas/aulas/verificacao-validacao_v01.pdf)
