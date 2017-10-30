@@ -34,12 +34,12 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) altera as informações de título e/ou conteúdo da página
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) fornece uma mensagem de alteração (opcional)
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em Save Page |
-### Ver Conteúdo de Páginas da Wiki
+### Acessar Conteúdo de Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Visualizar o conteúdo de páginas existentes na _[WIki](https://github.com/github-requirements/docs/wiki) do [repositório](https://github.com/github-requirements/docs/wiki/)_ |
 | **Contexto** | Gerenciamento de documentação do projeto |
-| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/) |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/), [Visitante](https://github.com/github-requirements/docs/wiki/) |
 | **Recursos** | Página |
 | **Exceções** | Tentar acessar uma página existente |
 | **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa o repositório do projeto.
@@ -63,7 +63,7 @@ Autor: Kairon Velozo
 | ------------- | ------------- |
 | **Objetivo** | Rastrear alterações de uma página da _[WIki](https://github.com/github-requirements/docs/wiki) do [repositório](https://github.com/github-requirements/docs/wiki/)_ |
 | **Contexto** | Gerenciamento de documentação do projeto |
-| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/) |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/), [Visitante](https://github.com/github-requirements/docs/wiki/) |
 | **Recursos** | Página |
 | **Exceções** | Inexistência de múltiplas versões da página |
 | **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa o repositório do projeto.
@@ -72,3 +72,15 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _revisions_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) seleciona, através dos checkboxes, as versões desejadas da página
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Compare Revisions_
+### Buscar Páginas da Wiki
+| | |
+| ------------- | ------------- |
+| **Objetivo** | Localização especifica de páginas da _[WIki](https://github.com/github-requirements/docs/wiki) do [repositório](https://github.com/github-requirements/docs/wiki/)_ |
+| **Contexto** | Gerenciamento de documentação do projeto |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/), [Visitante](https://github.com/github-requirements/docs/wiki/) |
+| **Recursos** | Título da página |
+| **Exceções** | Inexistência de páginas para o termo buscado |
+| **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa o repositório do projeto.
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Wiki_
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Pages_ no menu lateral
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) preenche informa o título da página (termo de busca) na caixa de texto
