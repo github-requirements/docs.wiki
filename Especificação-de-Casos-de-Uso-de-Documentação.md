@@ -1,3 +1,7 @@
+Autor: Kairon Velozo
+
+***
+
 ## 1. Introdução
 
 Este artefato apresenta as especificações dos casos de uso para a área de documentação nos repositórios no GitHub (wiki).
