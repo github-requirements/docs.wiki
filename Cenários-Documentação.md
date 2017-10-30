@@ -46,4 +46,4 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Wiki_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa a página desejada através do menu lateral
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Edit Page_
-| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Delete Page_ e confirma a ação no _pop up_
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Delete Page_ e confirma a ação no _popup_
