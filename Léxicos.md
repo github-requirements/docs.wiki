@@ -76,7 +76,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Pull Request (verbo)
 | Termo         | Pull Request - Verbo|
 | ------------- | ------------- |
-| **Noção**       | Ação de realizar um [[pull request (substantivo)]] |
+| **Noção**       | Ação de realizar um [[pull request (suzbstantivo)]] |
 | **Impacto**     | O pull request (verbo) é realizado |
 
 #### Pull Request Aberto
@@ -101,7 +101,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Impacto**   | Objeto nos qual ações como [[push]] , [[pull]] e [[commit]] são realizadas e abriga as alterações anteriores à um [[push]]  |
 
 #### Repositório Remoto
-| Termo         | Repositório Remoto - Objeto |
+| Termo         | Objeto |
 | ------------- | ------------- |
 | **Noção**     | Repositório [[Git]] que é hospedado no Github, que o foco é abrigar um repositório previamente [[local]] e agora pode ser compartilhado e utilizado por diversos [[colaboradores]]. |
 | **Impacto**   | Objeto nos qual ações como [[push]], [[pull]] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
@@ -117,10 +117,16 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**     | Refere-se a uma [[branch]] ou [[fork]], a [[branch primária]], no [[repositório]] original é referenciada como *upstream*. |
 | **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras branches são chamadas de *downstream*.  |
 
-<!-- ## V
+<!-- ## V -->
 
 ## W
+#### Wiki
+| Termo         | Objeto |
+| ------------- | ------------- |
+| **Noção**     | Recurso do [[repositório]] onde é possível compartilhar documentação do projeto. |
+| **Impacto**   | Páginas são criadas para compartilhamento de diversos artefatos do projeto, rais como o desenho, manifestos e princípios. |
 
+<!--
 ## X
 
 ## Y
