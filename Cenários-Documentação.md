@@ -7,12 +7,30 @@ Autor: Kairon Velozo
 | **Objetivo** | Criação de páginas na _[WIki](https://github.com/github-requirements/docs/wiki) do [repositório](https://github.com/github-requirements/docs/wiki/)_ |
 | **Contexto** | Gerenciamento de documentação do projeto |
 | **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/) |
-| **Recursos** | Título da página, e  |
+| **Recursos** | Título da página  |
 || Conteúdo da página  |
 || Mensagem de alteração (opcional)
 | **Exceções** | Existência prévia de uma página com o mesmo título |
 | **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa o repositório do projeto.
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Wiki_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _New Page_
-| | O [colaborador](https://github.com/github-requirements/docs/wiki/) preenche as informações de título, conteúdo da página e uma mensagem de alteração (opcional).
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) preenche as informações de título e conteúdo da página
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) fornece uma mensagem de alteração (opcional)
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em Save Page |
+### Editar Páginas na Wiki
+| | |
+| ------------- | ------------- |
+| **Objetivo** | Alteração de informações e conteúdo de páginas existentes na _[WIki](https://github.com/github-requirements/docs/wiki) do [repositório](https://github.com/github-requirements/docs/wiki/)_ |
+| **Contexto** | Gerenciamento de documentação do projeto |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/) |
+| **Recursos** | Título da página |
+|| Conteúdo da página  |
+|| Mensagem de alteração (opcional)
+| **Exceções** | Alteração para um título de página já utilizado por outra página |
+| **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa o repositório do projeto.
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Wiki_
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa a página desejada através do menu lateral
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Edit Page_
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) altera as informações de título e/ou conteúdo da página
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) fornece uma mensagem de alteração (opcional)
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em Save Page |
