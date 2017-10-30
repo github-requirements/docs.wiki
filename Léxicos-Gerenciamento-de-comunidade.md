@@ -56,8 +56,8 @@
 | **Noção** | O time filho pertence à um único time pai. |
 | **Impacto** | Quando se adiciona um time filho ao time, o time passa a ser: ESTADO - Time pai. |
 
-#### Proprietário
-| **Termo** | Proprietário |
+#### Colaborador
+| **Termo** | Colaborador |
 | ------------- | ------------- |
 | **Noção** | Usuário que possui todas as permissões em uma organização. |
 | **Impacto** | Realiza as ações: criar uma organização, criar time, convidar membros para organização, |
