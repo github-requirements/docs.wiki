@@ -17,7 +17,7 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) preenche as informações de título e conteúdo da página
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) fornece uma mensagem de alteração (opcional)
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em Save Page |
-### Editar Páginas na Wiki
+### Editar Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Alteração de informações e conteúdo de páginas existentes na _[WIki](https://github.com/github-requirements/docs/wiki) do [repositório](https://github.com/github-requirements/docs/wiki/)_ |
@@ -34,7 +34,7 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) altera as informações de título e/ou conteúdo da página
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) fornece uma mensagem de alteração (opcional)
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em Save Page |
-### Exclusão Páginas na Wiki
+### Exclusão Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Excluir páginas existentes na _[WIki](https://github.com/github-requirements/docs/wiki) do [repositório](https://github.com/github-requirements/docs/wiki/)_ |
@@ -47,3 +47,17 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa a página desejada através do menu lateral
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Edit Page_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Delete Page_ e confirma a ação no _popup_
+### Comparar Versões de uma Páginas da Wiki
+| | |
+| ------------- | ------------- |
+| **Objetivo** | Rastrear alterações de uma página da _[WIki](https://github.com/github-requirements/docs/wiki) do [repositório](https://github.com/github-requirements/docs/wiki/)_ |
+| **Contexto** | Gerenciamento de documentação do projeto |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/) |
+| **Recursos** | Página |
+| **Exceções** | Inexistência de múltiplas versões da página |
+| **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa o repositório do projeto.
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Wiki_
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) acessa a página desejada através do menu lateral
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _revisions_
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) seleciona, através dos checkboxes, as versões desejadas da página
+| | O [colaborador](https://github.com/github-requirements/docs/wiki/) clica em _Compare Revisions_
