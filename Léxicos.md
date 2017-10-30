@@ -20,6 +20,12 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É o nome dado ao ato de encapsular e submeter um grupo de código ao [[repositório local]], coloquialmente a ação pode ser referenciada como *commitar*.  |
 | **Impacto**     | O grupo de arquivos selecionados são reservados e preparados para serem enviados como commit ao [[repositório remoto]], gerando uma nova submissão ao [[registro de commits (log)]] |
 
+#### Colaborador
+| Termo         | Objeto |
+| ------------- | ------------- |
+| **Noção**       | É um tipo de usuário que possui total controle do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)  |
+| **Impacto**     | Pode realizar todas as ações de gerenciamento em um repositório, com exceção das ações de administração.  |
+
 #### Contribuidor
 | Termo         | Contribuidor - Objeto |
 | ------------- | ------------- |
@@ -123,8 +129,8 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Wiki
 | Termo         | Objeto |
 | ------------- | ------------- |
-| **Noção**     | Recurso do [[repositório]] onde é possível compartilhar documentação do projeto. |
-| **Impacto**   | Páginas são criadas para compartilhamento de diversos artefatos do projeto, rais como o desenho, manifestos e princípios. |
+| **Noção**     | Recurso do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto) onde é possível compartilhar documentação do projeto. |
+| **Impacto**   | Páginas são criadas para compartilhamento de diversos artefatos do projeto, tais como o desenho, manifestos e princípios. |
 
 <!--
 ## X
