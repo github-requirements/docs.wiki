@@ -38,7 +38,6 @@ Cada etapa foi realizada e temos como objetivo analisar e inspecionar cada artef
 * [Criados novos cenários de documentação](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
 * [Corrigidas histórias de usuário de documentação](https://app.zenhub.com/workspace/o/github-requirements/docs/boards?repos=103071949)
 * [Realizado a comparação de cenários, casos de uso e histórias de usuário de documentação](https://app.zenhub.com/workspace/o/github-requirements/docs/boards?repos=103071949)
-* [Corrigidos especificação de casos de uso - Comunidade](https://github.com/github-requirements/docs/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-Gerenciamento-de-Comunidade)
 * [Corrigidos especificação de casos de uso - Geral](https://app.zenhub.com/workspace/o/github-requirements/docs/boards?repos=103071949)
 * [Adicionado mais léxicos de documentação](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos)
 * [Corrigidos alguns links nos léxicos](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos)
