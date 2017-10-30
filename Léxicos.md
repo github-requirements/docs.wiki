@@ -9,11 +9,37 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É o arquivo criado automaticamente ou manualmente para definir quais arquivos não serão levados ao [[repositório remoto]]  |
 | **Impacto**     | Caso utilizado o .gitignore, evita-se uma sobrecarga ou a publicação de arquivos indevidos no [[repositório remoto]] |
 
-<!-- ## A
+## A
 
-## B -->
+## B
+#### Branch
+| **Termo** | Objeto|
+| ------------- | ------------- |
+| **Noção** | Ramo paralelo de desenvolvimento |
+| | É utilizado para implementar um código paralelamente à outro |
+| **Impacto** | Desenvolvedor cria uma branch |
+| | Desenvolvedor realizar merge (integra) de duas branches |
+| **Sinônimos** | Ramo, thread |
 
 ## C
+#### Code
+| **Termo** | Código - Objeto |
+| ------------- | ------------- |
+| **Noção** | Comandos ou textos em liguagem de programação implementados pelo desenvolvedor |
+| **Impacto** | Desenvolvedor implementa o código para a funcionalidade de pesquisa do sistema |
+| | Desenvolvedor abre um pull-request com o código desenvolvido |
+| | Desenvolvedor ou gerente revisa o código |
+| **Sinônimos** | Comandos, texto em liguagem de programação, code |
+
+#### Code Review
+| **Termo** | Objeto |
+| ------------- | ------------- |
+| **Noção** | Efetuado por um ou mais desenvolvedores e/ou gerentes |
+| | Ação de revisar o código contido (ou não) em um pull-request |
+| **Impacto** | Desenvolvedor solicita code review para seu pull-request |
+| | Um desenvolvedor ou gerente realiza o code review do código |
+| **Sinônimos** | Revisar, avaliar [código] |
+
 #### Commit
 | Termo         | Commit - Verbo/Substantivo |
 | ------------- | ------------- |
@@ -25,12 +51,14 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | ------------- | ------------- |
 | **Noção**       | É um tipo de usuário que possui total controle do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)  |
 | **Impacto**     | Pode realizar todas as ações de gerenciamento em um repositório, com exceção das ações de administração.  |
+| **Sinônimos** | Desenvolvedor |
 
 #### Contribuidor
 | Termo         | Contribuidor - Objeto |
 | ------------- | ------------- |
 | **Noção**       | É um tipo de usuário que teve um [pull request mesclado](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#mesclar-um-pull-request---verbo) ao projeto. É diferente de [[colaborador]].  |
 | **Impacto**     | O seu nome é incluído no projeto como contribuidor. |
+| **Sinônimos** | Desenvolvedor |
 
 
 <!-- ## D
@@ -73,6 +101,14 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 ## O -->
 
 ## P
+#### Pull
+| **Termo** | Pull - Objeto|
+| ------------- | ------------- |
+| **Noção** | Efetuado pelo desenvolvedor |
+| | É efetuado quando deseja-se _importar_ (pull) o código de uma [[branch]] remota para uma [[branch]] local |
+| **Impacto** | Desenvolvedor realiza um pull da branch master |
+| **Sinônimos** | Importar, puxar |
+
 #### Pull Request (substantivo)
 | Termo         | Pull Request - Substantitivo |
 | ------------- | ------------- |
