@@ -41,7 +41,7 @@
 #### Time secreto
 | **Termo** | Time está secreto |
 | ------------- | ------------- |
-| **Noção** | Um time secreto só é visível para os membros do time e para os proprietários da organização. |
+| **Noção** | Um time secreto só é visível para os membros do time e para os colaboradores da organização. |
 | **Impacto** | Quando o usuário altera a visibilidade de um time: ESTADO – Time está visível. |
 
 #### Time pai
@@ -66,5 +66,5 @@
 #### Membro
 | **Termo** | Membro |
 | ------------- | ------------- |
-| **Noção** | Usuário que possui permissões reduzidas com relação ao proprietário de uma organização |
+| **Noção** | Usuário que possui permissões reduzidas com relação ao colaborador de uma organização |
 | **Impacto** | Realiza as ações: criar um time, renomear time, remover time, mudar visibilidade do time. |
