@@ -31,25 +31,25 @@ para assegurar-se de que todas as correções
 necessárias foram realizadas e que nenhum defeito
 novo foi introduzido.
 
-Cada etapa foi realizada e temos como objetivo analisar e inspecionar cada artefato já criado até então. E para isso, aplicamos cada uma das etapas em o máximo de artigos já realizados. 
+Cada etapa foi realizada e temos como objetivo analisar e inspecionar cada artefato já criado até então. E para isso, aplicamos cada uma das etapas em o máximo de artigos já realizados.
 
 ## Tarefas Realizadas de inspeção
-* [Foram corrigidos cenários de documentação](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
-* [Foram criados novos cenários de documentação](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
+* [Corrigidos cenários de documentação](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
+* [Criados novos cenários de documentação](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
+* [Corrigidas histórias de usuário de documentação](https://app.zenhub.com/workspace/o/github-requirements/docs/boards?repos=103071949)
 * [Realizado a comparação de cenários, casos de uso e histórias de usuário de documentação](https://app.zenhub.com/workspace/o/github-requirements/docs/boards?repos=103071949)
 * [Corrigidos especificação de casos de uso - Comunidade](https://github.com/github-requirements/docs/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-Gerenciamento-de-Comunidade)
 * [Corrigidos especificação de casos de uso - Geral](https://app.zenhub.com/workspace/o/github-requirements/docs/boards?repos=103071949)
-* [Corrigidas histórias de usuário de documentação](https://app.zenhub.com/workspace/o/github-requirements/docs/boards?repos=103071949)
 * [Adicionado mais léxicos de documentação](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos)
-* [Corrigidos links nos léxicos](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos)
+* [Corrigidos alguns links nos léxicos](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos)
 
 ## Problemas encontrados
 * A especificação suplementar não está de acordo com os diagramas NFR
-* Não há ligação dos diagramas NFR.
-* Não há ligação dos diagramas i*
+* Não há ligação dos diagramas NFR das funcionalidades abordadas
+* Não há ligação dos diagramas i* das funcionalidades abordadas
 
 ## Próximos Passos
-* Corrigir links nos léxicos (não concluído)
+* Corrigir todos os links nos léxicos
 * Corrigir diagramas NFR
 * Corrigir diagramas i*
 * Mesclar documentos de léxicos
@@ -57,6 +57,9 @@ Cada etapa foi realizada e temos como objetivo analisar e inspecionar cada artef
 ## Referências
 * Breitman, K.; Sayão, M. Gerência de Requisitos. Simpósio Brasileiro de Engenharia de Software - SBES, 2005.
 * BERTINI, Lilian A. et al. Técnicas de Inspeção de Documentos de Requisitos de Software: um Estudo Comparativo. In: WER. 2006. p. 67-74.
+
+<!--
 * [A importância da verificação e validação](http://www.devmedia.com.br/a-importancia-da-validacao-e-da-verificacao/24559)
 * [Aula sobre validação de software](http://www2.ic.uff.br/~esteban/files/aula_6.pdf)
 * [Aula UFMG sobre verificação e validação de software](http://homepages.dcc.ufmg.br/~figueiredo/disciplinas/aulas/verificacao-validacao_v01.pdf)
+-->
