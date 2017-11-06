@@ -45,7 +45,7 @@ Autor: Kairon Velozo
 | **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa o repositório do projeto.
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki)_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa a página desejada através do menu lateral
-### Exclusão Páginas da Wiki
+### C4 - Exclusão Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Excluir páginas existentes na _[WIki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
@@ -58,7 +58,7 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa a página desejada através do menu lateral
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _Edit Page_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _Delete Page_ e confirma a ação no _popup_
-### C4 - Comparar Versões de uma Páginas da Wiki
+### C5 - Comparar Versões de uma Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Rastrear alterações de uma página da _[WIki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
@@ -72,7 +72,7 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _revisions_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) seleciona, através dos checkboxes, as versões desejadas da página
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _Compare Revisions_
-### C5 - Buscar Páginas da Wiki
+### C6 - Buscar Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Localização especifica de páginas da _[WIki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
