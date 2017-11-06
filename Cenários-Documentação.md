@@ -1,7 +1,7 @@
 Autor: Kairon Velozo
 
 ***
-### Criar Páginas na Wiki
+### C1 - Criar Páginas na Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Criação de páginas na _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto]()_ |
@@ -17,7 +17,7 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) preenche as informações de título e conteúdo da página
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) fornece uma mensagem de alteração (opcional)
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em Save Page |
-### Editar Páginas da Wiki
+### C2 - Editar Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Alteração de informações e conteúdo de páginas existentes na _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
@@ -34,7 +34,7 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) altera as informações de título e/ou conteúdo da página
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) fornece uma mensagem de alteração (opcional)
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em Save Page |
-### Acessar Conteúdo de Páginas da Wiki
+### C3 - Acessar Conteúdo de Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Visualizar o conteúdo de páginas existentes na _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
@@ -58,7 +58,7 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa a página desejada através do menu lateral
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _Edit Page_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _Delete Page_ e confirma a ação no _popup_
-### Comparar Versões de uma Páginas da Wiki
+### C4 - Comparar Versões de uma Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Rastrear alterações de uma página da _[WIki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
@@ -72,7 +72,7 @@ Autor: Kairon Velozo
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _revisions_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) seleciona, através dos checkboxes, as versões desejadas da página
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _Compare Revisions_
-### Buscar Páginas da Wiki
+### C5 - Buscar Páginas da Wiki
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Localização especifica de páginas da _[WIki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
