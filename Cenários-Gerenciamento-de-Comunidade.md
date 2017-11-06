@@ -36,7 +36,7 @@
 | **Restrição** | Ter o link da página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Usuário não encontrado. |
 
-
+### C3 - Criando um time
 | **Titulo** | Criando um time |
 | ------------- | ------------- |
 | **Objetivo** | [Criar um time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time) dentro de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
