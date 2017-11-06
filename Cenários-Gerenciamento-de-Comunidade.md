@@ -54,7 +54,7 @@
 | | Time pai não encontrado. |
 | | Permissão negada. |
 
-
+### C4 - Removendo um membro da organização
 | **Titulo** | Removendo um membro da organização |
 | ------------- | ------------- |
 | **Objetivo** | Remover um [membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
@@ -69,7 +69,7 @@
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#colaborador) confirma a remoção. |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 
-
+C5 - Alterar o papel de um membro na organização
 | **Titulo** | Mudança de permissões |
 | ------------- | ------------- |
 | **Objetivo** | Alterar o papel de um [membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#colaborador)/[membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro). |
@@ -84,7 +84,7 @@
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#colaborador) seleciona qual papel os [membros](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) devem exercer e confirma a alteração. |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 
-
+# C6 - Renomear um time
 | **Titulo** | Renomear um time |
 | ------------- | ------------- |
 | **Objetivo** | Alterar o nome de um [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#criar-um-time) em uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
@@ -101,7 +101,7 @@
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
 
-
+### C7 - Removendo um time
 | **Titulo** | Removendo um time |
 | ------------- | ------------- |
 | **Objetivo** | Excluir um time de uma [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
@@ -117,7 +117,7 @@
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 | **Exceção** | Permissão negada. |
 
-
+### C8 - Mudando a visibilidade do time
 | **Titulo** | Mudando a visibilidade do time |
 | ------------- | ------------- |
 | **Objetivo** | Mudar a visibilidade do [time](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time) para [visível](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time-vis%C3%ADvel) ou [secreto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#time-secreto). |
