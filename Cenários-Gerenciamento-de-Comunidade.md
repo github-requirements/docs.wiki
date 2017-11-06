@@ -69,7 +69,7 @@
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#colaborador) confirma a remoção. |
 | **Restrição** | Ter o link para a página principal de sua [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o). |
 
-C5 - Alterar o papel de um membro na organização
+### C5 - Alterar o papel de um membro na organização
 | **Titulo** | Mudança de permissões |
 | ------------- | ------------- |
 | **Objetivo** | Alterar o papel de um [membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro) da [organização](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#organiza%C3%A7%C3%A3o) para [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#colaborador)/[membro](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade#membro). |
