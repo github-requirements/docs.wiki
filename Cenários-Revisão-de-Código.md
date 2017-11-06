@@ -1,5 +1,5 @@
 ## Cenários relaciodados à feature _**Code Review**_ do Github
-
+### C1 - Abrir um pull-request
 | **Titulo**  | Abrir um pull-request |
 | ------------- | ------------- |
 | **Objetivo** | Disponibilizar alterações realizadas para visualização de outros desenvolvedores e/ou gerentes |
@@ -12,7 +12,7 @@
 | | Desenvolvedor abre pull-request para avaliação do código contido na branch |
 | **Restrição** | Código ter sido desenvolvido em uma branch separada da branch principal |
 
-
+### C2 - Aceitar um pull-request
 | **Titulo**  | Aceitar um pull-request |
 | ------------- | ------------- |
 | **Objetivo** | Realizar merge das alterações realizadas numa branch à branch principal |
@@ -26,7 +26,7 @@
 | | O código contido no pull-request aberto estar correto |
 | **Exceção** | O código contido no pull-request aberto NÃO estar correto |
 
-
+### C3 - Fechar um pull-request
 | **Titulo**  | Fechar um pull-request |
 | ------------- | ------------- |
 | **Objetivo** | Fechar um pull-request aberto SEM REALIZAR MERGE das alteração realizadas à branch principal |
@@ -38,7 +38,7 @@
 | **Restrição** | Haver um pull-request aberto |
 | **Exceção** | Pull-request aberto ser aceito |
 
-
+### C4 - Utilizar o diff no pull-request aberto
 | **Titulo**  | Utilizar o diff no pull-request aberto |
 | ------------- | ------------- |
 | **Objetivo** | Visualizar alterações realizadas no código contido no pull-request aberto  |
@@ -51,6 +51,7 @@
 | | Desenvolvedores e/ou gerentes visualizam as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
 | **Restrição** | Haver um pull-request aberto |
 
+### C5 - Discutir o código do pull-request aberto
 | **Titulo**  | Discutir o código do pull-request aberto |
 | ------------- | ------------- |
 | **Objetivo** | Certificar-se de que o código contido no pull-request aberto está correto |
