@@ -1,4 +1,3 @@
-## Cenários relacionados à feature _**Project management**_ do Github
 ### C1 - Criar uma issue
 | **Título** | Criar uma Issue|
 | ------------- | ------------- |
