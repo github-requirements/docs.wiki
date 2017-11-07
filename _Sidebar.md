@@ -15,10 +15,10 @@
 
 ## **IV. Modelagem**
 * [[Cenários]]
-* [[Cenários - Documentação]]
+* [Cenários - Documentação](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Documenta%C3%A7%C3%A3o)
 * [Cenários - Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Gerenciamento-de-Comunidade)
-* [[Cenários - Gerenciamento de Projetos]](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Ger%C3%AAncia-de-Projetos)
-* [[Cenários - Gerenciamento de Comunidade]]
+* [Cenários - Gerenciamento de Projetos](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Ger%C3%AAncia-de-Projetos)
+* [Cenários - Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios-Gerenciamento-de-Comunidade)
 
 * [[Léxicos]]
 ### Tradicional
