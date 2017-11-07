@@ -15,6 +15,11 @@
    * [[Argumentação 3]]
 * [Brainstorming](https://github.com/github-requirements/docs/wiki/Brainstorming)
 * [Cronograma-Elicitação de Requisitos](https://github.com/github-requirements/docs/wiki/Cronograma---Elicita%C3%A7%C3%A3o-de-Requisitos)
+* [[Casos de Uso]]
+   * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso---Revis%C3%A3o-de-C%C3%B3digo)
+   * [[Gerência de Projetos]]
+   * [Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-Gerenciamento-de-Comunidade)
+   * [Documentação](https://github.com/github-requirements/docs/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso-de-Documenta%C3%A7%C3%A3o)
 * [[Cenários e Léxicos]]
    * [Cenários](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Cenários-Revisão-de-Código)
