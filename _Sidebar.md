@@ -4,8 +4,6 @@
 
 ## **Sobre**
 * [Github](https://github.com/about)
-* [[Projeto]]
-    * [Home Page (WIP)](http://github-requirements.github.io/docs/)
 * [Equipe](https://github.com/github-requirements/docs/wiki#integrantes-do-grupo)
 
 ## **II. Pré-Rastreabilidade**
@@ -33,10 +31,10 @@
 * [[iStar]]
 * [[NFR Framework]]
 
-### V - Análise
+## V - Análise
 * [[Inspeção]]
 
-### IV - Pós-Rastrebilidade
+## IV - Pós-Rastrebilidade
 * [[Matriz de Rastreabilidade]]
 
 ***
