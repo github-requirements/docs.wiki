@@ -34,7 +34,7 @@
 * [[NFR Framework]]
 
 ### V - Análise
-* [[Inspeções]]
+* [[Inspeção]]
 
 ### IV - Pós-Rastrebilidade
 * [[Matriz de Rastreabilidade]]
