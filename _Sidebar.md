@@ -75,11 +75,3 @@
 * Questionários
    * [[Questionário de Abertura]]
 * [RichPictures](https://github.com/github-requirements/docs/wiki/Rich-Pictures)
-
-### Gerência do Projeto
-* [[Plano de Gerência]]
-* [[Plano de Riscos]]
-* [[Cronograma]]
-* [[Glossário do Projeto]]
-* [[Dicionário de Dados]]
-* [Especificação Suplementar](https://github.com/github-requirements/docs/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
