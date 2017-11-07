@@ -8,6 +8,21 @@
     * [Home Page (WIP)](http://github-requirements.github.io/docs/)
 * [Equipe](https://github.com/github-requirements/docs/wiki#integrantes-do-grupo)
 
+## **II. Pré-Rastreabilidade**
+* [[RichPictures]]
+* [[Argumentações]]
+
+## **III. Elicitação**
+
+## **IV. Modelagem**
+### ** Tradicional **
+* [[Cenários]]
+* [[Léxicos]]
+
+
+***
+
+
 ### Metodologia
 * [Análise Questionário](https://github.com/github-requirements/docs/wiki/An%C3%A1lise-Question%C3%A1rio)
 * [Argumentações de Features](https://github.com/github-requirements/docs/wiki/Argumenta%C3%A7%C3%B5es-de-Features#sobre)
