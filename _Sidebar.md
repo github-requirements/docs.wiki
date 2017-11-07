@@ -11,6 +11,7 @@
 * [Cronograma de Elicitação](https://github.com/github-requirements/docs/wiki/Cronograma-de-Elicita%C3%A7%C3%A3o-de-Requisitos)
 * [[Brainstorming]]
 * [[Entrevistas]]
+* [[Análise Questionário]]
 
 ## **IV. Modelagem**
 * [[Cenários]]
@@ -36,11 +37,9 @@
 ***
 
 ### Metodologia
-* [Análise Questionário](https://github.com/github-requirements/docs/wiki/An%C3%A1lise-Question%C3%A1rio)
 * [Argumentações de Features](https://github.com/github-requirements/docs/wiki/Argumenta%C3%A7%C3%B5es-de-Features#sobre)
 * [Argumentações de Features Propostas](https://github.com/github-requirements/docs/wiki/Argumenta%C3%A7%C3%B5es-de-Features-Propostas)
 * [Brainstorming](https://github.com/github-requirements/docs/wiki/Brainstorming)
-* [Cronograma-Elicitação de Requisitos](https://github.com/github-requirements/docs/wiki/Cronograma---Elicita%C3%A7%C3%A3o-de-Requisitos)
 * Cenários e Léxicos
    * [Cenários](https://github.com/github-requirements/docs/wiki/Cen%C3%A1rios)
        * [Revisão de Código](https://github.com/github-requirements/docs/wiki/Cenários-Revisão-de-Código)
