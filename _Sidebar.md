@@ -3,7 +3,7 @@
 * [Equipe](https://github.com/github-requirements/docs/wiki#integrantes-do-grupo)
 
 ## **II. Pré-Rastreabilidade**
-* [[RichPictures]]
+* [RichPictures](https://github.com/github-requirements/docs/wiki/Rich-Pictures)
 * [[Argumentações]]
 
 ## **III. Elicitação**
