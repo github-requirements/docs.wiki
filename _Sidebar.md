@@ -73,38 +73,3 @@
 * [[Glossário do Projeto]]
 * [[Dicionário de Dados]]
 * [Especificação Suplementar](https://github.com/github-requirements/docs/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
-
-### Análise de Funcionalidades
-* [Revisão de Código](https://github.com/features#code-review)
-    * [[Análise 1]]
-* [Gerência de Projetos](https://github.com/features#project-management)
-    * [[Análise 1]]
-* [Integrações](https://github.com/features#integrations)
-    * [[Análise 1]]
-* [Gerenciamento de Comunidade](https://github.com/features#community-management)
-    * [[Análise 1]]
-* [Documentação](https://github.com/features#documentation)
-    * [[Análise 1]]
-* [Hospedagem de Código](https://github.com/features#code-hosting)
-    * [[Análise 1]]
-
-### Quadros
-* [[Zenhub]]
-* [Trello](https://trello.com/b/ersX0MwK/requisitos)
-* [[Quadro de Requisitos]]
-
-### Monitoramento de Sprints
-* [[Sprint 1]]
-* [[Sprint 2]]
-* [[Sprint 3]]
-* [[Sprint 4]]
-* [[Sprint 5]]
-* [[Sprint 6]]
-* [[Sprint 7]]
-
-### **Ferramentas Utilizadas**
-* [GitHub Pages](https://pages.github.com/)
-* [Google Drive](https://drive.google.com/)
-
-### **Referências Bibliográficas**
-* [[Referências]]
