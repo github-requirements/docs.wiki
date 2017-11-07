@@ -1,5 +1,3 @@
-## Cenários relaciodados à feature _**Comunity Management**_ do Github
-
 ### C1 - Criando uma organização
 | **Titulo** | Criando uma organização |
 | ------------- | ------------- |
