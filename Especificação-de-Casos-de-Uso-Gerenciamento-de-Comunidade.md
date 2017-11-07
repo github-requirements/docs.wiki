@@ -35,12 +35,13 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 
 ### 1. UC-01 Criar Organização
 
-**Atores**: Usuário, Sistema
+#### Atores:
+Usuário, Sistema
 
-**Pré-Condições**:
+#### Pré-Condições:
 1. O usuário deve estar logado em sua conta.
 
-**Fluxo Princicpal**:
+#### Fluxo Principal:
 
 1. Usuário abre a aba de seu perfil e entra em configurações.
 2. Usuário acessa a parte de organizações e clica em “New organization”.
@@ -52,15 +53,16 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 8. Sistema leva o usuário até a página principal de sua organização.
 9. Usuário torna-se colaborador da organização.
 
+#### Fluxo Alternativo:
 
-**Acesso alternativo à página de criação da organização**
+##### [FA01] - Acesso alternativo à página de criação da organização
 
 1. Usuário acessa a barra de rolagem com o seu nome na página principal de seu perfil.
 2. Usuário clica em “Create organization”.
 3. Caso de uso retorna ao FP3.
 
 
-**Planos não gratuitos de pagamento**
+##### [FA02] - Planos não gratuitos de pagamento
 
 1. Usuário escolhe entre o plano TEAM e o plano BUSINESS.
 2. Sistema acrescenta campos de informações que o usuário deve preencher.
@@ -69,27 +71,28 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 5. Usuário informa os dados do cartão ou efetua o pagamento pelo serviço PayPal. – FE3
 6. Caso de uso retorna ao FP5.
 
-**Organização pertence a uma empresa**
+##### [FA03] - Organização pertence a uma empresa
 
 1. Usuário seleciona a opção em que a organização pertence a uma empresa.
 2. Sistema acrescenta um campo para a inserção do nome da empresa.
 3. Usuário insere o nome da empresa.
 4. Caso retorna ao FP6.
 
+#### Fluxo de Exceção:
 
-**Nome da organização inválido**
+##### [FE01] - Nome da organização inválido
 
 1. Usuário digita um nome já utilizado por outra organização.
 2. Sistema notifica o usuário com uma mensagem de erro.
 3. Sistema aguarda alteração do nome.
 
-**E-mail inválido**
+##### [FE02] - E-mail inválido
 
 1. Usuário insere um e-mail inválido na página de criação da organização.
 2. Sistema notifica o usuário com uma mensagem de erro.
 3. Sistema aguarda alteração do e-mail.
 
-**Erro no processo de pagamento**
+##### [FE03] - Erro no processo de pagamento
 
 1. Usuário insere informações inválidas na sessão de pagamento.
 2. Usuário confirma a criação da organização.
@@ -97,30 +100,22 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 4. Sistema notifica o usuário com uma mensagem de erro.
 
 
-**Pós-condições**:
+#### Pós-condições:
 A organização é criada e passa a ser listada na página de organizações do perfil do usuário. O usuário pode adicionar/remover membros, mudar permissões de membros, criar times, etc.
 
 
 ### UC-02 Convidar membros da organização
 
-#### Atores
+#### Atores:
 Contribuidor, Sistema.
 
-#### Condições
-
-##### _Pré-condições_
+#### Pré-condições:
 <p align="justify">
-Caso o usuário contribuidor queira aceitar um pull request aberto, é necessário que o mesmo esteja logado no sistema e tenha as devidas permissões no repositório, além de existir um pull request aberto.
-</p>
-
-##### _Pós-condições_
-
 O colaborador deve estar logado em sua conta.
 O colaborador deve ter criado uma organização ou ter status de administrador em uma organização que foi convidado.
+</p>
 
-#### Fluxo de Eventos
-
-#### Fluxo Principal
+#### Fluxo Principal:
 
 1. Colaborador clica em sua foto de perfil e em “Your Profile”.
 2. Colaborador seleciona usa organização.
@@ -142,5 +137,5 @@ O colaborador deve ter criado uma organização ou ter status de administrador e
 2. Sistema notifica o usuário com uma mensagem de aviso.
 3. Sistema aguarda a alteração.
 
-##### _Pós-condições_
+#### Pós-condições:
 Convite enviado: Após a finalização do caso de uso, um e-mail é enviado para o usuário que está sendo convidado.
