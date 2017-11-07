@@ -25,9 +25,17 @@
 * [[Especificação Suplementar]]
 ### Ágil
 * [[Histórias de Usuário]]
+### Orientada à Meta
+* [[iStar]]
+* [[NFR Framework]]
+
+### V - Análise
+* [[Inspeções]]
+
+### IV - Pós-Rastrebilidade
+* [[Matriz de Rastreabilidade]]
 
 ***
-
 
 ### Metodologia
 * [Análise Questionário](https://github.com/github-requirements/docs/wiki/An%C3%A1lise-Question%C3%A1rio)
