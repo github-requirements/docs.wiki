@@ -15,6 +15,9 @@
 ## **III. Elicitação**
 * [[Plano de Elicitação]]
 * [Cronograma de Elicitação](https://github.com/github-requirements/docs/wiki/Cronograma-de-Elicita%C3%A7%C3%A3o-de-Requisitos)
+* [[Brainstorming]]
+* [[Entrevistas]]
+
 ## **IV. Modelagem**
 * [[Cenários]]
 * [[Léxicos]]
