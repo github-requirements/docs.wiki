@@ -6,7 +6,6 @@
 ## 1. Introdução
 Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em funcionalidades principais (onde o próprio GitHub define essas funcionalidades principais) e cada integrante(es) da equipe ficou responsável em elaborar o Diagrama de Casos de Uso e a Especificação de Casos de Uso. Logo a funcionalidade Gerenciamento de Comunidade ficou de responsabilidade do aluno Weyler Almeida.
 
-
 ## 2. Identificação dos atores
 | Ator   |      Nome do Ator      |  Descrição Ator |
 |--------|:----------------------:|:----------------:|
@@ -107,12 +106,11 @@ A organização é criada e passa a ser listada na página de organizações do 
 ### UC-02 Convidar membros da organização
 
 #### Atores:
-Contribuidor, Sistema.
+Colaborador, Sistema.
 
 #### Pré-condições:
 <p align="justify">
 O colaborador deve estar logado em sua conta.
-O colaborador deve ter criado uma organização ou ter status de administrador em uma organização que foi convidado.
 </p>
 
 #### Fluxo Principal:
