@@ -11,7 +11,7 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 |--------|:----------------------:|:----------------:|
 | Ator 01 | Usuário | Pessoa comum que tenha acesso ao site. |
 | Ator 02 |  Colaborador | Uma pessoa que está envolvida em uma organização e que possa ler, escrever ou possuir permissões de administrador para um ou mais repositórios na sua organização.  |
-| Ator 03 | Membro | Usuário que possui permissões reduzidas com relação ao colaborador de uma organização. |
+| Ator 03 | Membro | Usuário que possui permissões reduzidas com relação ao colaborador de uma organização. Sendo membro uma especialização de Colaborador. |
 | Ator 04 | Sistema | O próprio GitHub em si. |
 
 ## 3. Identificação dos Casos de Uso
