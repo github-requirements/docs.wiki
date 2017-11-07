@@ -100,6 +100,7 @@ Usuário, Sistema
 
 
 #### Pós-condições:
+##### Organização criada:
 A organização é criada e passa a ser listada na página de organizações do perfil do usuário. O usuário pode adicionar/remover membros, mudar permissões de membros, criar times, etc.
 
 
@@ -136,4 +137,197 @@ O colaborador deve estar logado em sua conta.
 3. Sistema aguarda a alteração.
 
 #### Pós-condições:
-Convite enviado: Após a finalização do caso de uso, um e-mail é enviado para o usuário que está sendo convidado.
+##### Convite enviado:
+Após a finalização do caso de uso, um e-mail é enviado para o usuário que está sendo convidado.
+
+### UC-03 Remover membros da organização
+
+#### Atores:
+Colaborador.
+
+#### Pré-condições:
+<p align="justify">
+O colaborador deve estar logado em sua conta.
+</p>
+
+#### Fluxo Principal:
+
+1. Colaborador clica em sua foto de perfil e em “Your Profile”.
+2. Colaborador seleciona sua organização.
+3. Colaborador seleciona a aba “People”.
+4. Colaborador seleciona os membros no qual deseja remover.
+5. Colaborador seleciona “Remove from organization” no menu de rolagem em cima da lista de usuários.
+6. Colaborador confirma a remoção.
+
+#### Fluxos Alternativos
+
+##### Não se aplica
+
+#### Fluxo de Exceção
+
+##### Não se aplica
+
+#### Pós-condições:
+
+##### Membro removido:
+Após a finalização do caso de uso, o(s) membros selecionado(s) é(são) removido(s) da organização.
+
+
+### UC-04 Mudar permissão de membros
+
+#### Atores:
+Colaborador.
+
+#### Pré-condições:
+<p align="justify">
+O colaborador deve estar logado em sua conta.
+</p>
+
+#### Fluxo Principal:
+
+1. Colaborador clica em sua foto de perfil e em “Your Profile”.
+2. Colaborador seleciona sua organização.
+3. Colaborador seleciona a aba “People”.
+4. Colaborador seleciona um ou mais membros para promover.
+5. Colaborador clica em “Change role” no menu de rolagem em cima da lista de membros.
+6. Colaborador seleciona qual papel os membros devem exercer e confirma a alteração.
+
+#### Fluxos Alternativos
+
+##### Não se aplica
+
+#### Fluxo de Exceção
+
+##### Não se aplica
+
+#### Pós-condições:
+
+##### Permissão de membro mudada:
+Após a finalização do caso de uso, o(s) membros selecionado(s) é(são) promovidos\rebaixados para a permissão selecionada pelo colaborador.
+
+
+### UC-05 Criar time
+
+#### Atores:
+Membro.
+
+#### Pré-condições:
+<p align="justify">
+O membro deve estar logado em sua conta.
+</p>
+
+#### Fluxo Principal:
+
+1. Membro clica em sua foto de perfil e em “Your profile”.
+2. Membro seleciona sua organização.
+3. Membro acessa a aba “Teams” e clica em “New team”.
+4. Membro insere o nome do time, a descrição (opcional) e o time pai.
+5. Membro escolhe a visibilidade do time.
+6. Membro confirma a criação do time.
+
+#### Fluxos Alternativos
+
+##### Não se aplica
+
+#### Fluxo de Exceção
+
+##### Não se aplica
+
+#### Pós-condições:
+
+##### Time criado:
+Após a finalização do caso de uso, o time é criado tendo como “presidente” do time o membro que o criou.
+
+### UC-06 Renomear time
+
+#### Atores:
+Colaborador ou membro que tenha criado o time.
+
+#### Pré-condições:
+<p align="justify">
+O colaborador/membro deve estar logado em sua conta.
+</p>
+
+#### Fluxo Principal:
+
+1. Membro clica em sua foto de perfil e em “Your profile”.
+2. Membro seleciona sua organização.
+3. Membro acessa a aba “Teams” e seleciona o time que se deseja renomear.
+4. Membro acessa a parte de configuração.
+5. Membro altera o nome do time.
+6. Membro confirma a alteração.
+
+#### Fluxos Alternativos
+
+##### Não se aplica
+
+#### Fluxo de Exceção
+
+##### Não se aplica
+
+#### Pós-condições:
+
+##### Time renomeado:
+Após a finalização do caso de uso, o time é renomeado.
+
+### UC-07 Remover time
+
+#### Atores:
+Colaborador ou membro que tenha criado o time.
+
+#### Pré-condições:
+<p align="justify">
+O colaborador/membro deve estar logado em sua conta.
+</p>
+
+#### Fluxo Principal:
+
+1. Membro clica em sua foto de perfil e em “Your profile”.
+2. Membro seleciona sua organização.
+3. Membro acessa a aba “Teams” e seleciona o(s) time(s) que se deseja excluir.
+4. Membro seleciona “Delete” no menu de rolagem acima da lista de times.
+5. Membro confirma a exclusão do time.
+
+#### Fluxos Alternativos
+
+##### Não se aplica
+
+#### Fluxo de Exceção
+
+##### Não se aplica
+
+#### Pós-condições:
+
+##### Time excluído:
+Após a finalização do caso de uso, o time é removido.
+
+### UC-08 Mudar visibilidade do time
+
+#### Atores:
+Colaborador ou membro que tenha criado o time.
+
+#### Pré-condições:
+<p align="justify">
+O colaborador/membro deve estar logado em sua conta.
+</p>
+
+#### Fluxo Principal:
+
+1. Membro clica em sua foto de perfil e em “Your profile”.
+2. Membro seleciona sua organização.
+3. Membro acessa a aba “Teams” e seleciona o(s) time(s) que se deseja alterar a visibilidade.
+4. Membro seleciona “Change visibility” no menu de rolagem acima da lista de times.
+5. Membro escolhe o time de visibilidade do time e confirma a alteração.
+
+#### Fluxos Alternativos
+
+##### Não se aplica
+
+#### Fluxo de Exceção
+
+##### Não se aplica
+
+#### Pós-condições:
+
+##### Visibilidade do time alterada:
+Após a finalização do caso de uso, a visibilidade do time é alterada.
