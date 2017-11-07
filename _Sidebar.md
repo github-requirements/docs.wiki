@@ -6,14 +6,15 @@
 * [Github](https://github.com/about)
 * [[Projeto]]
     * [Home Page (WIP)](http://github-requirements.github.io/docs/)
-* [[Equipe]]
+* [Equipe](https://github.com/github-requirements/docs/wiki#integrantes-do-grupo)
 
 ### Metodologia
-* [[Metodologia utilizada]]
+* [[Argumentações]]
+   * [[Argumentação 1]]
+   * [[Argumentação 2]]
+   * [[Argumentação 3]]
 * [Brainstorming](https://github.com/github-requirements/docs/wiki/Brainstorming)
 * [Cronograma-Elicitação de Requisitos](https://github.com/github-requirements/docs/wiki/Cronograma---Elicita%C3%A7%C3%A3o-de-Requisitos)
-* [[Questionários]]
-   * [[Questionário de Abertura]]
 * [[Entrevistas]]
    * [[Entrevista de Abertura]]
        * [Entrevista 1 - Kairon](https://www.evernote.com/shard/s501/sh/649bd428-0af1-45a1-baa4-b205df0979f0/1319f5d76e848d46db45c9c7ae19cb8a)
@@ -32,12 +33,11 @@
        * [Gerência de Projetos](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Ger%C3%AAncia-de-Projetos)
        * [Gerenciamento de Comunidade](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos-Gerenciamento-de-comunidade)
        * [Documentação](https://github.com/)
-* [RichPictures](https://github.com/github-requirements/docs/wiki/Rich-Pictures)
-* [[Argumentações]]
-   * [[Argumentação 1]]
-   * [[Argumentação 2]]
-   * [[Argumentação 3]]
 * [[Método de Elicitação e Priorização (F.A.R.P.A.S)]]
+* [[Metodologia utilizada]]
+* [[Questionários]]
+   * [[Questionário de Abertura]]
+* [RichPictures](https://github.com/github-requirements/docs/wiki/Rich-Pictures)
 
 ### Gerência do Projeto
 * [[Plano de Gerência]]
