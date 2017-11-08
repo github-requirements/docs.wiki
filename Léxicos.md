@@ -201,7 +201,12 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Impacto**   | Objeto nos qual ações como [[push]], [[pull]] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
 
 ## S
-
+#### Star
+| Termo         | star - verbo |
+| ------------- | ------------- |
+| **Noção**       | É o ato de favoritar um repositório do [GitHub](#github). Assim o usuário consegue rastrear (repositórios)[#reposit%C3%B3rio-remoto] que ele julgue interessantes. |
+| **Impacto**     | O repositório favoritado passa a ser mostrado no perfil do usuário, na aba "Stars"|
+| **Sinônimos**     |Favoritar|
 ## T
 
 #### Task
