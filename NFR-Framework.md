@@ -1,1 +1,9 @@
-Insert diagrams links.
+### Desempenho
+
+### Escalabilidade
+
+### Interface
+
+### Segurança
+
+### Usabilidade
