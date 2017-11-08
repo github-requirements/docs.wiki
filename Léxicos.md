@@ -200,7 +200,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**     | Repositório [[Git]] que é hospedado no Github, que o foco é abrigar um repositório previamente [[local]] e agora pode ser compartilhado e utilizado por diversos [[colaboradores]]. |
 | **Impacto**   | Objeto nos qual ações como [[push]], [[pull]] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
 
-<!-- ## S
+## S
 
 ## T
 
@@ -250,7 +250,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**     | Refere-se a uma [[branch]] ou [[fork]], a [[branch primária]], no [[repositório]] original é referenciada como *upstream*. |
 | **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras branches são chamadas de *downstream*.  |
 
-<!-- ## V -->
+## V
 
 ## W
 #### Wiki
