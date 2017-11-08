@@ -158,3 +158,33 @@ Colaborador
 #### Pós-condições
 *  Um milestone é criado e fica disponível para ser ultilizado na lista de milestones.
 
+### UC-05 Criar Assign
+
+#### Atores  
+Colaborador
+
+#### Pré-Condições
+1. Colaborador deve estar logado em sua conta
+1. Colaborador deve estar em um projeto e ter permissão para alterar o projeto. 
+
+#### Fluxo Principal (FP)
+
+1. O usuário acessa a página principal do repositório.
+1. O usuário clica em “Issues”.
+1. O usuário seleciona a checkbox da issue que deseja atribuir um responsável.
+1. O usuário clica em "Assign".
+1. O usuário seleciona o responsável.
+1. O caso de uso é encerrado.
+
+#### Fluxo Alternativo (FA)
+
+1. O usuário acessa a página principal do repositório.
+1. O usuário clica em “Pull requests”.
+1. O usuário seleciona a checkbox do item que deseja atribuir um responsável.
+1. O usuário clica em "Assign".
+1. O usuário seleciona o responsável.
+1. O caso de uso é encerrado.
+
+#### Pós-condições
+*  Um item conterá um responsável.
+
