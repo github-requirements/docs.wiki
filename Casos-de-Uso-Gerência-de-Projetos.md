@@ -119,3 +119,42 @@ Colaborador
 #### Pós-condições
 *  Uma label é criada e fica disponível para ser ultilizada na lista de Labels 
 
+### UC-04 Criar Milestone
+
+#### Atores  
+Colaborador
+
+#### Pré-Condições
+1. Colaborador deve estar logado em sua conta
+1. Colaborador deve estar em um projeto e ter permissão para alterar o projeto. 
+
+#### Fluxo Principal (FP)
+
+1. O usuário acessa a página principal do repositório.
+1. O usuário clica em “Issues”.
+1. O usuário clica em "Milestones".
+1. O usuário digita um nome e uma descrição.
+1. O usuário clica em "Create milestone".
+1. O caso de uso é encerrado.
+
+#### Fluxo Alternativo (FA)
+
+1. O usuário acessa a página principal do repositório.
+1. O usuário clica em “Pull requests”.
+1. O usuário clica em "Milestones".
+1. O usuário digita um nome e uma descrição.
+1. O usuário clica em "Create milestone".
+1. O caso de uso é encerrado.
+
+#### Fluxos de Exceção (FE)
+
+**Campo titulo obrigatório em branco na criação de uma Project Board**
+1. Esse fluxo é chamado no passo 3 do FP.    
+1. O usuário clica em “Create milestone”.
+1. O sistema apresenta uma mensagem de erro : “Title can't be blank”.
+1. O caso de uso retorna ao fluxo de origem.
+
+
+#### Pós-condições
+*  Um milestone é criado e fica disponível para ser ultilizado na lista de milestones.
+
