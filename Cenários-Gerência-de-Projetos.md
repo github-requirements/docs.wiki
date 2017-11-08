@@ -26,7 +26,7 @@ Nesse documento é exibido as principais funcionalidades relacionadas a gerênci
 
 ## 4. Diagrama de Caso de Uso
 
-<a href="https://ibb.co/mrbYuQ"><img src=" GerênciadeProjetosVD.jpg" alt="use_case_diagram" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'> Diagrama de Caso de Uso </a><br />
+<a href="http://pt-br.tinypic.com?ref=2a9nsyo" target="_blank"><img src="http://i67.tinypic.com/2a9nsyo.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ## 5. Especificação dos Casos de Uso
 
