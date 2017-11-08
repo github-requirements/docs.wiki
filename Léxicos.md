@@ -25,8 +25,8 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Clone
 | **Termo** | Clone - Verbo |
 | ------------- | ------------- |
-| **Noção** | É o ato de copiar um repositório remoto para uma máquina |
-| **Impacto** | O repositório é copiado inteiramente para a máquina desejada e não fica atrelado a uma possível conta do usuário/visitante que o clonou |
+| **Noção** | É o ato de copiar um [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto) para uma máquina |
+| **Impacto** | O [repositório](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto) é copiado inteiramente para a máquina desejada e não fica atrelado a uma possível conta do usuário/visitante que o clonou |
 | **Sinônimos** | copiar, download do repositório |
 #### Code
 | **Termo** | Código - Objeto |
