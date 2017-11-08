@@ -82,10 +82,14 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 <!-- ## D
 
-## E
+## E -->
 
-## F -->
-
+## F 
+#### Fetch
+| Termo         | Fetch - Verbo |
+| ------------- | ------------- |
+| **Noção**       | É o procedimento de verificação de alterações disponíveis no [repositório remoto](#reposit%C3%B3rio-remoto), porém sem a realização do pull e é realizado pelo usuário. |
+| **Impacto**     | As mudanças são disponibilizadas na máquina local do usuário. O usuário pode consultar as alterações realizadas antes de realizar um [merge]().  |
 ## G
 #### Git (plataforma)
 | Termo         | Git (plataforma) - Substantivo |
