@@ -92,15 +92,27 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É a plataforma web que permite a interação entre usuários e a plataforma e infraestrutura do Github, é o principal site de acesso ao Github |
 | **Impacto**     | É o centralizador da plataforma de versionamento que utiliza o [[Git]] como base para o gerenciamento de versões  |
 
-<!-- ## H
+<!-- ## H -->
 
 ## I
+#### Issue
+| Termo         | issue - Substantivo |
+| ------------- | ------------- |
+| **Noção**       |Um problema que foi registrado para ser resolvido, seja problemas já existentes ou novas funcionalidades. Sua ultilização também é relevante para rastrear o que tem sido feito no projeto|
+| **Impacto**     | A existência de uma issue possibilita haver uma gerência efetiva no desenvolvimento do projeto |
 
+
+<!--
 ## J
 
-## K
+## K -->
 
-## L  -->
+## L
+#### label
+| Termo         | label - Substantivo |
+| ------------- | ------------- |
+| **Noção**       |Uma etiqueta que  define uma caracterítica em especial de uma issue, uma lebel revela o tipo da issue|
+| **Impacto**     |Atribuir uma label a uma issue habilita ser feito posteriormente um filtro para o tipo de issue desejada ajudando a gerência do projeto|
 
 ## M
 #### Mesclar um pull request - Verbo
@@ -179,6 +191,13 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 <!-- ## S
 
 ## T
+
+#### Task
+| Termo         | task - Substantivo |
+| ------------- | ------------- |
+| **Noção**       |È uma tarefa dentro de uma lista de tarefas definidas apartir da repartição de uma issue |
+| **Impacto**     |A existência de uma task permite tratar uma issue como um processo , no qual cada task concluída mais próximo está de toda issue ser resolvida|
+
 #### Time
 | **Termo** | Time |
 | ------------- | ------------- |
