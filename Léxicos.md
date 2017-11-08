@@ -137,7 +137,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção** | Usuário que possui permissões reduzidas com relação ao colaborador de uma organização |
 | **Impacto** | Realiza as ações: criar um time, renomear time, remover time, mudar visibilidade do time. |
 
-<!-- ## N
+<!-- ## N -->
 
 ## O
 #### Organização
