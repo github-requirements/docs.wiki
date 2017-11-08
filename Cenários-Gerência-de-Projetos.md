@@ -30,6 +30,35 @@ Nesse documento é exibido as principais funcionalidades relacionadas a gerênci
 
 ## 5. Especificação dos Casos de Uso
 
+### UC-01 Criar Issue
+
+#### Atores  
+Colaborador
+
+#### Pré-Condições
+1. Colaborar deve estar logado em sua conta
+
+#### Fluxo Principal (FP)
+
+1. O usuário acessa a página principal do repositório.
+1. O usuário clica em “Issues”.
+1. O usuário clica em "New issue"
+1. O usuário digita um Título.
+1. O usuário clica em "Submit new issue"
+1. O caso de uso é encerrado.
+
+#### Fluxos de Exceção (FE)
+
+**Botão "Submit new issue" bloqueado porque campo Titulo esta em branco na criação de uma issue**
+
+1. Esse fluxo é chamado no passo 5 do FP.
+1. O caso de uso retorna ao fluxo de origem.
+
+
+#### Pós-condições
+*  Uma issue é criada e fica disponível para ser ultilizada .
+
+
 ### UC-04 Criar Label
 
 #### Atores  
@@ -59,5 +88,5 @@ Colaborador
 
 
 #### Pós-condições
-*  Uma label é criada e fica dispoível para ser ultilizada na lista de Labels 
+*  Uma label é criada e fica disponível para ser ultilizada na lista de Labels 
 
