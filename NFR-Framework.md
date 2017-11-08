@@ -1,5 +1,8 @@
 ### Desempenho
-Insert diagram
+#### Diagrama
+![nfr performance diagram](images/nfr/performance.png)
+#### Fontes
+* **How we keep GitHub fast** - The GitHub Blog - <[[https://github.com/blog/1252-how-we-keep-github-fast]]>
 
 ### Escalabilidade
 #### Diagrama
@@ -10,10 +13,18 @@ Insert diagram
 
 
 ### Interface
-Insert diagram
+#### Diagrama
+![nfr interface diagram](images/nfr/interface.png)
+#### Fontes
+
 
 ### Segurança
-Insert diagram
+#### Diagrama
+![nfr security diagram](images/nfr/security.png)
+#### Fontes
+* **GitHub Security** - GitHub Help - <[[https://help.github.com/articles/github-security/]]>
 
 ### Usabilidade
-Insert diagram
+#### Diagrama
+![nfr usability diagram](images/nfr/usability.png)
+#### Fontes
