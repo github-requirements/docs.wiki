@@ -17,8 +17,8 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | ------------- | ------------- |
 | **Noção** | Ramo paralelo de desenvolvimento |
 | | É utilizado para implementar um código paralelamente à outro |
-| **Impacto** | Desenvolvedor cria uma branch |
-| | Desenvolvedor realizar merge (integra) de duas branches |
+| **Impacto** | Colaborador cria uma branch |
+| | Colaborador realizar merge (integra) de duas branches |
 | **Sinônimos** | Ramo, thread |
 
 ## C
@@ -111,7 +111,6 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       |Um problema que foi registrado para ser resolvido, seja problemas já existentes ou novas funcionalidades. Sua ultilização também é relevante para rastrear o que tem sido feito no projeto|
 | **Impacto**     | A existência de uma issue possibilita haver uma gerência efetiva no desenvolvimento do projeto |
 
-
 <!--
 ## J
 
@@ -154,30 +153,30 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Pull
 | **Termo** | Pull - Objeto|
 | ------------- | ------------- |
-| **Noção** | Efetuado pelo desenvolvedor |
+| **Noção** | Efetuado pelo colaborador |
 | | É efetuado quando deseja-se _importar_ (pull) o código de uma [[branch]] remota para uma [[branch]] local |
-| **Impacto** | Desenvolvedor realiza um pull da branch master |
+| **Impacto** | colaborador realiza um pull da branch master |
 | **Sinônimos** | Importar, puxar |
 
 #### Pull Request (substantivo)
 | Termo         | Pull Request - Substantitivo |
 | ------------- | ------------- |
-| **Noção**       | Tarefa realizada pelo desenvolvedor envolvido com a funcionalidade, acontece quando um conjunto de [[commits]] é realizado e outro [[colaborador]] verifica se o pedido cumpre os critérios definidos previamente. Ao aceito, a funcionalidade é transferida para outra [[branch]] |
+| **Noção**       | Tarefa realizada pelo contribuidor envolvido com a funcionalidade, acontece quando um conjunto de [[commits]] é realizado e outro [[colaborador]] verifica se o pedido cumpre os critérios definidos previamente. Ao aceito, a funcionalidade é transferida para outra [[branch]] |
 | **Impacto**     | O projeto recebe uma nova [[funcionalidade]] ou [[correção]] |
 
 #### Pull
 | **Termo** | Push - Objeto |
 | ------------- | ------------- |
-| **Noção** | Efetuado pelo desenvolvedor |
+| **Noção** | Efetuado pelo colaborador |
 | | É efetuado quando deseja-se _enviar_ (push) o código de uma branch local para uma branch remota |
-| **Impacto** | Desenvolvedor realiza um push dos commits locais para branch master |
+| **Impacto** | colaborador realiza um push dos commits locais para branch master |
 | **Sinônimos** | Empurrar, enviar, mandar |
 
 #### Pull Request Aberto
 | Termo         | Pull Request Aberto - Objeto |
 | ------------- | ------------- |
-| **Noção**     | Um [[colaborador]] abre a requisição de envio de um [[conjunto de commits]] para outra [[branch]], alterando o estado do mesmo para *aberto* |
-| **Impacto**   | Quando um segundo desenvolvedor aceita o [[pull request]], o mesmo é fechado, tornando um [[pull request fechado]] |
+| **Noção**     | Um [[contribuidor]] abre a requisição de envio de um [[conjunto de commits]] para outra [[branch]], alterando o estado do mesmo para *aberto* |
+| **Impacto**   | Quando um colaborador aceita o [[pull request]], o mesmo é fechado, tornando um [[pull request fechado]] |
 
 #### Pull Request Fechado
 | Termo         | Pull Request Fechado - Objeto |
@@ -207,6 +206,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | É o ato de favoritar um repositório do [GitHub](#github). Assim o usuário consegue rastrear [repositórios](#reposit%C3%B3rio-remoto) que ele julgue interessantes. |
 | **Impacto**     | O repositório favoritado passa a ser mostrado no perfil do usuário, na aba "Stars"|
 | **Sinônimos**     |Favoritar|
+
 ## T
 
 #### Task
@@ -257,6 +257,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## V
 
+## W
 ## W
 #### Wiki
 | Termo         | Objeto |
