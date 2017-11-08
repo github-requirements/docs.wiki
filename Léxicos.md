@@ -204,7 +204,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Star
 | Termo         | star - verbo |
 | ------------- | ------------- |
-| **Noção**       | É o ato de favoritar um repositório do [GitHub](#github). Assim o usuário consegue rastrear (repositórios)[#reposit%C3%B3rio-remoto] que ele julgue interessantes. |
+| **Noção**       | É o ato de favoritar um repositório do [GitHub](#github). Assim o usuário consegue rastrear [repositórios](#reposit%C3%B3rio-remoto) que ele julgue interessantes. |
 | **Impacto**     | O repositório favoritado passa a ser mostrado no perfil do usuário, na aba "Stars"|
 | **Sinônimos**     |Favoritar|
 ## T
