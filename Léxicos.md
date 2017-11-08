@@ -155,11 +155,13 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**       | Tarefa realizada pelo desenvolvedor envolvido com a funcionalidade, acontece quando um conjunto de [[commits]] é realizado e outro [[colaborador]] verifica se o pedido cumpre os critérios definidos previamente. Ao aceito, a funcionalidade é transferida para outra [[branch]] |
 | **Impacto**     | O projeto recebe uma nova [[funcionalidade]] ou [[correção]] |
 
-#### Pull Request (verbo)
-| Termo         | Pull Request - Verbo|
+#### Pull
+| **Termo** | Push - Objeto |
 | ------------- | ------------- |
-| **Noção**       | Ação de realizar um [[pull request (suzbstantivo)]] |
-| **Impacto**     | O pull request (verbo) é realizado |
+| **Noção** | Efetuado pelo desenvolvedor |
+| | É efetuado quando deseja-se _enviar_ (push) o código de uma branch local para uma branch remota |
+| **Impacto** | Desenvolvedor realiza um push dos commits locais para branch master |
+| **Sinônimos** | Empurrar, enviar, mandar |
 
 #### Pull Request Aberto
 | Termo         | Pull Request Aberto - Objeto |
