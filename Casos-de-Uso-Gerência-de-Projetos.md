@@ -188,3 +188,35 @@ Colaborador
 #### Pós-condições
 *  Um item conterá um responsável.
 
+### UC-06 Criar Coluna
+
+#### Atores  
+Colaborador
+
+#### Pré-Condições
+1. Colaborador deve estar logado em sua conta
+1. Colaborador deve estar em um projeto e ter permissão para alterar o projeto. 
+
+#### Fluxo Principal (FP)
+
+1. O usuário acessa a página principal do repositório.
+1. O usuário clica em “Projects”.
+1. O usuário seleciona o project que deseja criar uma coluna.
+1. O usuário clica em "Add column".
+1. O usuário digita um nome para a coluna.
+1. O usuário clica em "Create column".
+1. O caso de uso é encerrado.
+
+#### Fluxos de Exceção (FE)
+
+**Botão "Create milestone" bloqueado porque campo nome está em branco na criação de uma coluna**
+
+1. Esse fluxo é chamado no passo 4 do FP.
+1. Botão fica bloqueado.
+1. O usuário digita um nome para a coluna
+1. O caso de uso retorna ao fluxo de origem.
+
+#### Pós-condições
+*  Uma coluna será adicionada para ser ultilizada em um project.
+
+
