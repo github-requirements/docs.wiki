@@ -188,7 +188,7 @@ Habilitar acessos à wiki em um repositório.
 **Fluxo Alternativo**
 _Não aplicável_
 
-### UC-07 Desabilitar wiki  
+### UC-08 Desabilitar wiki  
 
 **Descrição**   
 Desabilitar acessos à wiki em um repositório.
