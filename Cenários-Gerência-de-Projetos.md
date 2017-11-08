@@ -58,6 +58,36 @@ Colaborador
 #### Pós-condições
 *  Uma issue é criada e fica disponível para ser ultilizada .
 
+### UC-02 Criar Project Board
+
+#### Atores  
+Colaborador
+
+#### Pré-Condições
+1. Colaborador deve estar logado em sua conta
+1. Colaborador deve estar em um projeto e ter permissão para alterar o projeto. 
+
+#### Fluxo Principal (FP)
+
+1. O usuário acessa a página principal do repositório.
+1. O usuário clica em “Projects”.
+1. O usuário clica em "New Project".
+1. O usuário digita um nome e uma descrição.
+1. O usuário clica em "Save project".
+1. O caso de uso é encerrado.
+
+#### Fluxos de Exceção (FE)
+
+**Campo nome obrigatório em branco na criação de uma Project Board**
+1. Esse fluxo é chamado no passo 3 do FP.    
+1. O usuário clica em “Save Label”.
+1. O sistema apresenta uma mensagem de erro : “can't be blank”.
+1. O caso de uso retorna ao fluxo de origem.
+
+
+#### Pós-condições
+*  Uma Project Board é criada e fica disponível para ser ultilizada na lista de Projects.
+
 
 ### UC-04 Criar Label
 
