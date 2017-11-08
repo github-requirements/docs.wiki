@@ -18,16 +18,15 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 | #UC   |      Nome UC      |  Descrição UC |
 |--------|:----------------------:|:----------------:|
 | UC-01 |  Abrir Pull-Request | Envio de commits de uma branch para outra com necessidade de verificações  |
-| UC-02 |  Disparar e-mails | Insira aqui a descrição  |
-| UC-03 |  Selecionar branch de destino | Insira aqui a descrição  |
-| UC-04 |  Requerer Review | Insira aqui a descrição  |
-| UC-05 |  Discutir Código | Insira aqui a descrição  |
-| UC-06 |  Iniciar Integração Contínua | Insira aqui a descrição  |
-| UC-07 |  Fechar Pull-Request | Insira aqui a descrição  |
-| UC-08 |  Aceitar Pull-Request | Merge dos commits de um pull request aberto à branch destino  |
-| UC-09 |  Utilizar Diff | Insira aqui a descrição  |
-| UC-10 |  Revisar Código | Insira aqui a descrição  |
-| UC-11 |  Comentar | Insira aqui a descrição  |
+| UC-02 |  Disparar e-mails | Envio de e-mails de alterações feitas no repositório  |
+| UC-03 |  Requerer Review | Revisão de Pull Request por um segundo ator  |
+| UC-04 |  Discutir Código | Comentar em Pull Request ou em Issues  |
+| UC-05 |  Iniciar Integração Contínua | Verificação automatizada de código  |
+| UC-06 |  Fechar Pull-Request | Insira aqui a descrição  |
+| UC-07 |  Aceitar Pull-Request | Merge dos commits de um pull request aberto à branch destino  |
+| UC-08 |  Utilizar Diff | Insira aqui a descrição  |
+| UC-09 |  Revisar Código | Insira aqui a descrição  |
+| UC-10 |  Comentar | Insira aqui a descrição  |
 
 ## 5. Diagrama de Caso de Uso
 
@@ -71,8 +70,137 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 **Pós-condições**:
 * **Pull Request criado**: O Pull Request é criado e passa ser listado na página de Pull Requests do repositório. E o colaborador pode adicionar revisores (contribuidores) para revisar as alterações feitas.
 
+### 2. UC-02 Disparar e-mails
 
-### UC-08 Aceitar Pull-Request
+**Atores**: Colaborador, Sistema
+
+**Pré-Condições**:
+1. Colaborador deve estar logado em sua conta
+1. Colaborador deve ter clicado no botão de *Watching*
+
+**Fluxo Princicpal**:
+1. O colaborador entra no repositório do projeto e clica em "Pull Requests"
+2. O colaborador seleciona a branch de destino das mudanças propostas
+3. O colaborador preenche as informações de título e comentário do Pull Request.
+4. O colaborador clica em "Create Pull Request"
+1. O colaborador assina um contribuidor a esse Pull Request
+5. O Pull Request é criado
+6. O sistema envia e-mail para o contribuidor
+
+**Fluxo Alternativo A**
+1. Antes do passo 1 do **Fluxo Básico** o colaborador clica em "Issues"
+2. O colaborador assina um contribuidor a essa Issue
+3. O fluxo retorna para o passo 6 do fluxo básico
+
+
+**Pós-condições**:
+* **E-mail enviado**: Um e-mail é enviado para o contribuidor e é indicado ao contribuidor na plataforma GitHub que há uma nova notificação.
+
+### 3. UC-03 Requerer Review
+
+**Atores**: Colaborador, Contribuidor
+
+**Pré-Condições**:
+1. Colaborar deve estar logado em sua conta
+1. Colaborador deve ter enviado commits para o GitHub
+1. O projeto deve ter ao menos duas branchs
+
+**Fluxo Princicpal**:
+1. O colaborador entra no repositório do projeto e clica em "Pull Requests"
+2. O colaborador seleciona a branch de destino das mudanças propostas
+3. O colaborador preenche as informações de título e comentário do Pull Request.
+1. O colaborador clica em Reviewrs
+1. Seleciona um contribuidor
+4. O colaborador clica em "Create Pull Request"
+5. O Pull Request é criado
+6. O contribuidor é notificado que é um revisor
+
+**Fluxo Alternativo A**
+1. Antes do passo 1 do **Fluxo Básico** se o já houver um Pull Request aberto sem revisor:
+2. Seleciona o Pull Request
+3. O fluxo retorna para o passo 4 do fluxo básico
+
+
+**Pós-condições**:
+* **Revisor é adicionado ao Pull Request**: O Pull Request é criado com um revisor e será só merjado a branch de destino após a revisão.
+
+### 3. UC-04 Comentar Código
+
+**Atores**: Contribuidor
+
+**Pré-Condições**:
+1. Colaborar deve estar logado em sua conta
+1. Colaborador deve ter enviado commits para o GitHub
+1. O projeto deve ter ao menos duas branchs
+1. Deve ter Pull Request aberto 
+
+**Fluxo Princicpal**:
+1. O cotribuidor entra no repositório do projeto e clica em "Pull Requests" 
+1. Contribuidor seleciona um Pull Request aberto
+1. Contribuidor clica no campo de comentário
+1. Contribuidor inseri no campo o comentário 
+1. Colaborador é notificado sobre o comentário
+
+
+**Pós-condições**:
+* **Adicionado comentário no Pull Request**: O Pull Request recebe um comentário e os envolvidos são notificados.
+
+### 4. UC-04 Comentar Código
+
+**Atores**: Contribuidor
+
+**Pré-Condições**:
+1. Colaborar deve estar logado em sua conta
+1. Colaborador deve ter enviado commits para o GitHub
+1. O projeto deve ter ao menos duas branchs
+1. Deve ter Pull Request aberto 
+
+**Fluxo Princicpal**:
+1. O cotribuidor entra no repositório do projeto e clica em "Pull Requests" 
+1. Contribuidor seleciona um Pull Request aberto
+1. Contribuidor clica no campo de comentário
+1. Contribuidor inseri no campo o comentário 
+1. Colaborador é notificado sobre o comentário
+
+
+**Pós-condições**:
+* **Adicionado comentário no Pull Request**: O Pull Request recebe um comentário e os envolvidos são notificados.
+
+### 5. UC-05 Iniciar Integração Contínua
+
+**Atores**: Colaborador
+
+**Pré-Condições**:
+1. Colaborar deve estar logado em sua conta
+1. Colaborador deve ter enviado commits para o GitHub
+1. O projeto deve ter ao menos duas branchs
+1. Configurar o aplicativo de terceiro no repositório
+
+**Fluxo Princicpal**:
+1. O colaborador entra no repositório do projeto e clica em "Pull Requests"
+2. O colaborador seleciona a branch de destino das mudanças propostas
+3. O colaborador preenche as informações de título e comentário do Pull Request.
+4. O colaborador clica em "Create Pull Request"
+5. O Pull Request é criado
+6. A ferramenta analisa o Pull Request aberto
+1. A ferramenta diz que o Pull Request está integro.
+
+**Fluxo Alternativo A**
+1. Após do passo 7 do **Fluxo Básico** se o Pull Request não estiver integro:
+2. A ferramenta emitirá uma mensagem que esse Pull Request não deve ser aceito
+3. O fluxo retorna para após passo 7 do fluxo básico
+
+**Fluxo de Exceção A**
+1. No passo 7 do **Fluxo Básico**  o colaborador pode receber um aviso de incompabilidade da ferramenta 
+1. A ferramenta retorna uma mensagem de que não funciona com a linguagem em específica
+3. O fluxo retorna para a passo 5 do fluxo básico sem checar o Pull Request
+
+**Pós-condições**:
+* **Pull Request é analisado**: O Pull Request é analisado e retornado a métrica que a ferramenta mediu.
+
+
+
+### UC-07 Aceitar Pull-Request
 
 #### Descrição
 <p align="justify">
