@@ -205,3 +205,25 @@ Desabilitar acessos à wiki em um repositório.
 
 **Fluxo Alternativo**
 _Não aplicável_
+
+### UC-09 Buscar páginas da wiki  
+
+**Descrição**   
+Filtrar páginas da wiki por termo de busca.
+
+**Atores**  
+- Colaborador  
+- Visitante  
+
+**Pré-Condições**  
+1. A wiki do repositório deve estar habilitada.
+
+**Fluxo Principal**  
+1. O ator entra no repositório do projeto e clica em "Wiki". **(FA.1)**
+2. O ator informa o termo de busca na sidebar.**(FE.01)**
+
+**Fluxo Alternativo**
+1. A partir do **passo 2** do **Fluxo Principal**, o ator acessa diretamente a wiki, através de sua url única. O caso de uso retorna ao **passo 2** do **Fluxo Principal**.
+
+**Fluxo Exceção:**
+1. No **passo 2** do **Fluxo Principal** sistema não poderá encontrar uma página com o título diferente do termo de busca (não é necessário o título completo _substring_). Nenhum resultado será apresentado.
