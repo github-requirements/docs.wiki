@@ -18,11 +18,10 @@ Nesse documento é exibido as principais funcionalidades relacionadas a gerênci
 |--------|:----------------------:|:----------------:|
 | UC-01 |  Criar Issue | Uma ferramenta que armazena componentes que auxilia a rastrear idéias, aprimoramentos, tarefa ou erros para o projeto Github. |
 | UC-02 |  Criar Project Board | Uma plataforma que exibe todo o trabalho da equipe. |
-| UC-03 |  Criar Task List | Uma lista de tarefas.  |
-| UC-04 |  Criar Label | Uma característica ou tipo de uma Issue  |
-| UC-05 | Criar Milestone | Componente que informará sobre o projeto como um todo  |
-| UC-06 | Criar Assign | A atribuição de responsabilidades. |
-| UC-07 | Criar Coluna | Um componentes que armazena outros componentes em uma Project Board  |
+| UC-03 |  Criar Label | Uma característica ou tipo de uma Issue  |
+| UC-04 | Criar Milestone | Componente que informará sobre o projeto como um todo  |
+| UC-05 | Criar Assign | A atribuição de responsabilidades. |
+| UC-06 | Criar Coluna | Um componentes que armazena outros componentes em uma Project Board  |
 
 ## 4. Diagrama de Caso de Uso
 
@@ -89,7 +88,7 @@ Colaborador
 *  Uma Project Board é criada e fica disponível para ser ultilizada na lista de Projects.
 
 
-### UC-04 Criar Label
+### UC-03 Criar Label
 
 #### Atores  
 Colaborador
