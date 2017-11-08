@@ -169,3 +169,39 @@ Permitir a visualização de uma página da wiki.
 
 **Fluxo Alternativo**
 1. A partir do **passo 2** do **Fluxo Principal**, o ator acessa diretamente a página desejada, através de sua url única. O caso de uso retorna ao **passo 2** do **Fluxo Principal**.
+
+### UC-07 Habilitar wiki  
+
+**Descrição**   
+Habilitar acessos à wiki em um repositório.
+
+**Atores**  
+- Colaborador  
+
+**Pré-Condições**  
+1. A wiki do repositório deve estar desabilitada.
+
+**Fluxo Principal**  
+1. O ator entra no repositório do projeto e clica em "Settings".
+2. O ator marca o checkbox "Wiki" na seção de "Features".
+
+**Fluxo Alternativo**
+_Não aplicável_
+
+### UC-07 Desabilitar wiki  
+
+**Descrição**   
+Desabilitar acessos à wiki em um repositório.
+
+**Atores**  
+- Colaborador  
+
+**Pré-Condições**  
+1. A wiki do repositório deve estar habilitada.
+
+**Fluxo Principal**  
+1. O ator entra no repositório do projeto e clica em "Settings".
+2. O ator desmarca o checkbox "Wiki" na seção de "Features".
+
+**Fluxo Alternativo**
+_Não aplicável_
