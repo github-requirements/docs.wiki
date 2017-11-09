@@ -51,12 +51,12 @@ Autor: Thiago Ribeiro
 | **Recursos** | Ter um título |
 | **Episódios** | O usuário acessa a página principal do repositório
 | | O usuário clica em "Issues"
-| | O usuário clica em "Milestone"
-| | O usuário clica em "new Milestone
+| | O usuário clica em "[Milestone](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#milestone)"
+| | O usuário clica em "new [Milestone](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#milestone)"
 | | O usuário digita um título, descrição e seleciona uma data
-| | O usuário clica em "Create milestone"
+| | O usuário clica em "Create [milestone](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#milestone)"
 | **Restrição** | O usuário ter inserido um título claro para a equipe |
-| **Exceção** | O usuário adicionar um milestone não apropriado para o projeto |
+| **Exceção** | O usuário adicionar um [milestone](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#milestone) não apropriado para o projeto |
 
 | **Título** | Adicionar um Assign|
 | ------------- | ------------- |
