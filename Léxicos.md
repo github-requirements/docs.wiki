@@ -136,6 +136,12 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção** | Usuário que possui permissões reduzidas com relação ao colaborador de uma organização |
 | **Impacto** | Realiza as ações: criar um time, renomear time, remover time, mudar visibilidade do time. |
 
+#### Milestone
+| **Termo** | Milestone - Substantivo |
+| ------------- | ------------- |
+| **Noção** | Uma ferramenta que rastreia o progresso do grupo através de issues ou pull requests no repositório|
+| **Impacto** | A existência de uma issue possibilita haver uma gerência efetiva do projeto como um todo durante o desenvolvimento |
+
 <!-- ## N -->
 
 ## O
