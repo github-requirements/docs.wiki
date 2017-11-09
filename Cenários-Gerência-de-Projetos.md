@@ -1,11 +1,12 @@
-## Cenários relacionados à feature _**Project management**_ do Github
+Autor: Thiago Ribeiro 
+
 
 | **Título** | Criar uma Issue|
 | ------------- | ------------- |
 | **Objetivo** | Rastrear idéias, aprimoramentos, tarefa ou erros para o projeto Github |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
-| **Recursos** | Título da Issue |
+| **Recursos** | Título da [Issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 | **Episódios** | O usuário acessa a página principal do repositório.
 | | O usuário clica em "Issues"
 | | O usuário clica em "New issue"
