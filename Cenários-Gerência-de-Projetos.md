@@ -17,10 +17,10 @@ Autor: Thiago Ribeiro
 
 | **Título** | Adicionar uma Task list|
 | ------------- | ------------- |
-| **Objetivo** | Elaborar uma lista de tarefas, quebrando uma grande issue em tarefas menores|
+| **Objetivo** | Elaborar uma lista de tarefas, quebrando uma grande [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) em tarefas menores|
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
-| **Recursos** | Ter uma issue |
+| **Recursos** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 | **Episódios** | O usuário acessa a página principal do repositório
 | | O usuário clica em "Issues"
 | | O usuário clica no ícone " Add a [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) list "
@@ -37,7 +37,7 @@ Autor: Thiago Ribeiro
 | **Recursos** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 | **Episódios** | O usuário acessa a página principal do repositório
 | | O usuário clica em "Issues"
-| | O usuário seleciona o checkbox da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que desejar adicionar uma label
+| | O usuário seleciona o checkbox da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que desejar adicionar uma [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
 | | O usuário clica em ["Label"](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
 | | O usuário seleciona o tipo desejado da [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
 | **Restrição** | Adicionar o tipo de [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label) precisamente certo para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
