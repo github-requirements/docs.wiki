@@ -31,7 +31,7 @@ Autor: Thiago Ribeiro
 
 | **Título** | Adicionar uma Label|
 | ------------- | ------------- |
-| **Objetivo** |  Atribuir uma característica ou tipo para a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue), possibilitando posteriormente encontrar rapidamente as issues que estão relacionadas entre si|
+| **Objetivo** |  Atribuir uma característica ou tipo para a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue), possibilitando posteriormente encontrar rapidamente as [issues](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que estão relacionadas entre si|
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
 | **Recursos** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
