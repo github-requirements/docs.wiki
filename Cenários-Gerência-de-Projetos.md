@@ -77,25 +77,25 @@ Autor: Thiago Ribeiro
 | **Objetivo** | Visualizar todo o trabalho e priorizar [issues](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) ao lado do seu código, ver quais as [tasks](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) planejadas ou em andamento, seja em um repositório ou em toda a organização |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
-| **Recursos** | Um nome para a Project Board |
+| **Recursos** | Um nome para a [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board) |
 | **Episódios** | O usuário acessa a página principal do repositório.
 | | O usuário clica em "Projects"
 | | O usuário clica em "New Project"
 | | O usuário digita um nome e se desejar descrição"
 | | O usuário clica em "Save project"
-| **Restrição** | A Project Board possuir um nome explicativo para o tipo de projeto e uma boa descrição |
-| **Exceção** | A Project Board ser criada e os usuários não serem diligentes em utiliza-la |
+| **Restrição** | A [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board) possuir um nome explicativo para o tipo de projeto e uma boa descrição |
+| **Exceção** | A [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board) ser criada e os usuários não serem diligentes em utiliza-la |
 
 | **Título** | Adicionar coluna em uma Project Board |
 | ------------- | ------------- |
 | **Objetivo** | Adicionar características de um modelo de controle de desenvolvimento, como o kanban |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
-| **Recursos** | Um nome para a coluna |
+| **Recursos** | Um nome para a coluna e uma [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board)|
 | **Episódios** | O usuário acessa a página principal do repositório.
 | | O usuário clica em "Projects"
 | | O usuário clica em "Add column"
 | | O usuário digita um nome para a coluna"
 | | O usuário clica em "Create column"
-| **Restrição** | A coluna possuir um nome explicativo para a etapa apropriada do projeto |
+| **Restrição** | A coluna possuir um nome explicativo para a etapa apropriada do projeto e estar na [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board) apropriada |
 | **Exceção** | A coluna ser criada e os usuários não serem diligentes em utiliza-la |
