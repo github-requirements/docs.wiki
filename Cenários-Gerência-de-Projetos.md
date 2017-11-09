@@ -31,17 +31,17 @@ Autor: Thiago Ribeiro
 
 | **Título** | Adicionar uma Label|
 | ------------- | ------------- |
-| **Objetivo** |  Atribuir uma característica ou tipo para a issue, possibilitando posteriormente encontrar rapidamente as issues que estão relacionadas entre si|
+| **Objetivo** |  Atribuir uma característica ou tipo para a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue), possibilitando posteriormente encontrar rapidamente as issues que estão relacionadas entre si|
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
-| **Recursos** | Ter uma issue |
+| **Recursos** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 | **Episódios** | O usuário acessa a página principal do repositório
 | | O usuário clica em "Issues"
-| | O usuário seleciona o checkbox da issues que desejar adicionar uma label
+| | O usuário seleciona o checkbox da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que desejar adicionar uma label
 | | O usuário clica em "Label"
 | | O usuário seleciona o tipo desejado da label
-| **Restrição** | Adicionar o tipo de label precisamente certo para o tipo de issue|
-| **Exceção** | Adicionar uma label não apropriada para o tipo de issue |
+| **Restrição** | Adicionar o tipo de label precisamente certo para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
+| **Exceção** | Adicionar uma label não apropriada para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 
 | **Título** | Criar um milestone|
 | ------------- | ------------- |
@@ -60,21 +60,21 @@ Autor: Thiago Ribeiro
 
 | **Título** | Adicionar um Assign|
 | ------------- | ------------- |
-| **Objetivo** | Atribuir até 10 companheiros de equipe um problema para garantir que a issue tem um ou vários proprietários |
+| **Objetivo** | Atribuir até 10 companheiros de equipe um problema para garantir que a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) tem um ou vários proprietários |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
-| **Recursos** | Ter uma issue |
+| **Recursos** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 | **Episódios** | O usuário acessa a página principal do repositório.
 | | O usuário clica em "Issues"
-| | O usuário seleciona o checkbox da issue que deseja atribuir um proprietário
+| | O usuário seleciona o checkbox da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que deseja atribuir um proprietário
 | | O usuário clica em "Assignee"
-| | O usuário seleciona o futuro proprietário da issue
-| **Restrição** | Atribuir precisamente os proprietários que devem assumir a issue|
-| **Exceção** | Atribuir um proprietário que não tem aptidão para a issue|
+| | O usuário seleciona o futuro proprietário da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)
+| **Restrição** | Atribuir precisamente os proprietários que devem assumir a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
+| **Exceção** | Atribuir um proprietário que não tem aptidão para a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
 
 | **Título** | Criar uma Project Board|
 | ------------- | ------------- |
-| **Objetivo** | Visualizar todo o trabalho e priorizar issues ao lado do seu código, ver quais as tasks planejadas ou em andamento, seja em um repositório ou em toda a organização |
+| **Objetivo** | Visualizar todo o trabalho e priorizar [issues](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)ao lado do seu código, ver quais as [tasks](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) planejadas ou em andamento, seja em um repositório ou em toda a organização |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
 | **Recursos** | Um nome para a Project Board |
@@ -88,7 +88,7 @@ Autor: Thiago Ribeiro
 
 | **Título** | Adicionar coluna em uma Project Board |
 | ------------- | ------------- |
-| **Objetivo** | Adicionar caracteristicas de um modelo de controle de desenvolvimento, como o kanban |
+| **Objetivo** | Adicionar características de um modelo de controle de desenvolvimento, como o kanban |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
 | **Recursos** | Um nome para a coluna |
