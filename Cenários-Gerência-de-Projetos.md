@@ -41,7 +41,7 @@ Autor: Thiago Ribeiro
 | | O usuário clica em ["Label"](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
 | | O usuário seleciona o tipo desejado da [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
 | **Restrição** | Adicionar o tipo de [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label) precisamente certo para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
-| **Exceção** | Adicionar uma label não apropriada para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
+| **Exceção** | Adicionar uma [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label) não apropriada para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 
 | **Título** | Criar um milestone|
 | ------------- | ------------- |
