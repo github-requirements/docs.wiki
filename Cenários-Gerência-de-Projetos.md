@@ -38,9 +38,9 @@ Autor: Thiago Ribeiro
 | **Episódios** | O usuário acessa a página principal do repositório
 | | O usuário clica em "Issues"
 | | O usuário seleciona o checkbox da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que desejar adicionar uma label
-| | O usuário clica em "Label"
-| | O usuário seleciona o tipo desejado da label
-| **Restrição** | Adicionar o tipo de label precisamente certo para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
+| | O usuário clica em ["Label"](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
+| | O usuário seleciona o tipo desejado da [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
+| **Restrição** | Adicionar o tipo de [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label) precisamente certo para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
 | **Exceção** | Adicionar uma label não apropriada para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 
 | **Título** | Criar um milestone|
