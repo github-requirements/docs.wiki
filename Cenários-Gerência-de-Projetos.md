@@ -74,7 +74,7 @@ Autor: Thiago Ribeiro
 
 | **Título** | Criar uma Project Board|
 | ------------- | ------------- |
-| **Objetivo** | Visualizar todo o trabalho e priorizar [issues](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)ao lado do seu código, ver quais as [tasks](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) planejadas ou em andamento, seja em um repositório ou em toda a organização |
+| **Objetivo** | Visualizar todo o trabalho e priorizar [issues](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) ao lado do seu código, ver quais as [tasks](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) planejadas ou em andamento, seja em um repositório ou em toda a organização |
 | **Contexto** | Gerenciamento de Projeto |
 | **Atores** | Usuário |
 | **Recursos** | Um nome para a Project Board |
