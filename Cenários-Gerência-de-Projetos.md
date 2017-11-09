@@ -9,11 +9,11 @@ Autor: Thiago Ribeiro
 | **Recursos** | Título da [Issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 | **Episódios** | O usuário acessa a página principal do repositório.
 | | O usuário clica em "Issues"
-| | O usuário clica em "New issue"
+| | O usuário clica em "New [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)"
 | | O usuário digita um Título
-| | O usuário clica em "Submit new issue"
-| **Restrição** | Ter uma issue com um escopo bem definido. |
-| **Exceção** | A issue proposta já foi feita e não foi rastreada. |
+| | O usuário clica em "Submit new [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)"
+| **Restrição** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) com um escopo bem definido. |
+| **Exceção** | A [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) proposta já foi feita e não foi rastreada. |
 
 | **Título** | Adicionar uma Task list|
 | ------------- | ------------- |
@@ -23,11 +23,11 @@ Autor: Thiago Ribeiro
 | **Recursos** | Ter uma issue |
 | **Episódios** | O usuário acessa a página principal do repositório
 | | O usuário clica em "Issues"
-| | O usuário clica no ícone " Add a task list "
-| | O usuário digita sua task
+| | O usuário clica no ícone " Add a [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) list "
+| | O usuário digita sua [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) 
 | | O usuário clica em "Comment"
-| **Restrição** | Criar uma Task organizada e com bons nomes|
-| **Exceção** | A task proposta já foi feita e não foi rastreada |
+| **Restrição** | Criar uma [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task)  organizada e com bons nomes|
+| **Exceção** | A [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task)  proposta já foi feita e não foi rastreada |
 
 | **Título** | Adicionar uma Label|
 | ------------- | ------------- |
