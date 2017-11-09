@@ -190,6 +190,13 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção**     | Um [[colaborador]] aceita um [[pull request aberto]] e o estado do mesmo é alterado para *fechado* |
 | **Impacto**   | Um [[pull request]] é considerado resolvido e é fechado |
 
+
+#### Project Board
+| Termo         | Project Board - Substantivo |
+| ------------- | ------------- |
+| **Noção**     | São constituídas por issues, pull requests e notas que são classificados como cards em colunas de sua escolha. |
+| **Impacto**   | Um ambiente de gerenciamento é criado |
+
 <!-- ## Q -->
 
 ## R
