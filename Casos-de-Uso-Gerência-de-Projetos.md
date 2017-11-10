@@ -22,6 +22,8 @@ Nesse documento é exibido as principais funcionalidades relacionadas a gerênci
 | UC-04 | Criar Milestone | Componente que informará sobre o projeto como um todo  |
 | UC-05 | Criar Assign | A atribuição de responsabilidades. |
 | UC-06 | Criar Coluna | Um componentes que armazena outros componentes em uma Project Board  |
+| UC-07 | Adicionar Card | Um cartão que conterá informações de atividades feitas ou a ser feitas|
+| UC-08 | Filtrar Card | Uma opção de selecionar o tipo de card que o usuário deseja visualizar|
 
 ## 4. Diagrama de Caso de Uso
 
@@ -156,7 +158,7 @@ Colaborador
 
 
 #### Pós-condições
-*  Um milestone é criado e fica disponível para ser ultilizado na lista de milestones.
+*  Um milestone é criado e fica disponível para ser utilizado na lista de milestones.
 
 ### UC-05 Criar Assign
 
@@ -217,6 +219,6 @@ Colaborador
 1. O caso de uso retorna ao fluxo de origem.
 
 #### Pós-condições
-*  Uma coluna será adicionada para ser ultilizada em um project.
+*  Uma coluna será adicionada para ser utilizada em um project.
 
 
