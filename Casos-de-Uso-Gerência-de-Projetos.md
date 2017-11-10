@@ -283,7 +283,7 @@ Colaborador
 
 #### Fluxos de Exceção (FE)
 
-** O filtro inserido incorretamente**
+**Um filtro incorreto inserido**
 
 1. Esse fluxo é chamado no passo 4 do FA.
 1. O dropdown não abrirá com os cards desejado ou nenhum card.
