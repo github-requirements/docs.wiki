@@ -23,7 +23,7 @@
 #### Diagrama
 ![nfr interface diagram](images/nfr/interface.png)
 #### Informações
-* **Autor** - 
+* **Autor** - Thiago Ribeiro
 * **Versão** - 1.0
 #### Fontes
 
