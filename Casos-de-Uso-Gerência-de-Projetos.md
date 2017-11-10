@@ -27,7 +27,7 @@ Nesse documento é exibido as principais funcionalidades relacionadas a gerênci
 
 ## 4. Diagrama de Caso de Uso
 
-<a href="http://pt-br.tinypic.com?ref=15i2fjd" target="_blank"><img src="http://i67.tinypic.com/15i2fjd.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://pt-br.tinypic.com?ref=2lw55qd" target="_blank"><img src="http://i64.tinypic.com/2lw55qd.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ## 5. Especificação dos Casos de Uso
 
