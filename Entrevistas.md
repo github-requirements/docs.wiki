@@ -6,5 +6,4 @@
 | 4 | Kairon Velozo  | 08/09/2017 | [Acessar](https://www.evernote.com/shard/s501/sh/649bd428-0af1-45a1-baa4-b205df0979f0/1319f5d76e848d46db45c9c7ae19cb8a) |
 | 5 | Kairon Velozo  | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s501/sh/d0c74176-bcbc-4f41-b4e9-a9a61efea196/91fcb2a2c78ae0153baf9cf286e3c332) |
 | 6 | Varley Silva  | 11/09/2017 | [Acessar](https://docs.google.com/document/d/1Fb43wsHm5UOz3e8hurGEltg45oznILyh0pgr36-X4iY/edit?usp=sharing) |
-| 7 | Thiago Ribeiro | 11/09/2017 | [Acessar]
-(https://www.evernote.com/shard/s446/nl/176237778/9d6736b0-026d-4267-8912-61303bac4cf8?title=Entrevista%201) |
+| 7 | Thiago Ribeiro | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s446/nl/176237778/9d6736b0-026d-4267-8912-61303bac4cf8?title=Entrevista%201) |
