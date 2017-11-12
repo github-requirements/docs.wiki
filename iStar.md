@@ -1,1 +1,28 @@
-Insert diagrams links.
+### Dependência
+![dependency diagram](images/istar/dependency.png)  
+**Versão:** 2.0
+###### Versões Anteriores
+* [**Versão 1.0**](images/istar/dependency-v1.png)
+
+### Rationales
+#### GitHub
+![github diagram](images/istar/rationale-github.png)  
+**Versão:** 1.0
+
+#### Colaborador
+![colaborador diagram](images/istar/rationale-colaborador.png)  
+**Versão:** 2.0
+###### Versões Anteriores
+* [**Versão 1.0**](images/istar/rationale-colaborador-v1.png)
+
+#### Usuário
+![Usuário diagram](images/istar/rationale-user.png)  
+**Versão:** 1.0
+###### Versões Anteriores
+* [**Versão 1.0**](images/istar/rationale-colaborador-v1.png)
+
+#### Contribuidor
+![Contribuidor diagram](images/istar/rationale-contribuidor.png)  
+**Versão:** 2.0
+###### Versões Anteriores
+* [**Versão 1.0**](images/istar/rationale-contribuidor-v1.png)
