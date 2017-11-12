@@ -32,10 +32,10 @@ Ao final do processo, obteve-se o diagrama de argumentação de cada funcionalid
 
 ### 2. Revisão de Código
 #### 2.1. Diagrama
- *Inserir*
+![code-review-v1](images/argumentation/code-review-v1.png)
 #### 2.2. Informações
 * Data: 04/09/2017
-* Autor: *inserir*
+* Autor: Thiago Ribeiro
 * Versão: 1.0
 
 #### 2.3. Argumentações
@@ -51,11 +51,11 @@ i(p4): Essa demora para ser aprovado não é algo negativo pois o dono do reposi
 ### 3. Documentação
 #### 3.1. Diagrama
 
- *Inserir*  
+![documentation-v1](images/argumentation/documentation-v1.png)
 
 #### 3.2. Informações
 * Data: 04/09/2017
-* Autor: *inserir*
+* Autor: Varley Silva
 * Versão: 1.0
 
 #### 3.2. Argumentações
@@ -68,11 +68,12 @@ i(p4): Essa demora para ser aprovado não é algo negativo pois o dono do reposi
 
 ### 4. Hospedagem de Código no GitHub (Code Hosting)
 #### 4.1. Diagrama
-*Inserir*
+
+![code-hosting-v1](images/argumentation/code-hosting-v1.png)
 
 #### 4.2. Informações
 * Data: 04/09/2017
-* Autor: *Inserir*
+* Autor: Luiz Guilherme
 * Versão: 1.0
 
 #### 4.3. Argumentações
@@ -104,12 +105,17 @@ gerenciamento mais horizontal, contribuindo para o aumento de riscos e não cump
 
 ### 6. Gerenciamento de Comunidade (Community Management)
 #### 6.1. Diagrama
-*Inserir*
+![community-management-v1](images/argumentation/community-management-v1.png)
 
 #### 6.2. Informações
-* Data: *Inserir*  
-* Autor: *Inserir*
+* Data: 05/09/2017  
+* Autor: Victor Leite
 * Versão: 1.0
 
 #### 6.3. Argumentações
-*Inserir*
+* i(p1): Criação de ferramentas para gerenciamento de projetos de tecnologia
+* i(p2): Perde-se hierarquia dos diferentes papeis do ciclo de desenvolvimento de software. Deixando o
+gerenciamento mais horizontal, contribuindo para o aumento de riscos e não cumprimento de prazos. 
+* i(p3): Promove a integração contínua e a transparência sobre o andamento do projeto
+* i(p4): Proporciona uma gerencia remota.
+* P1: A horizontalidade criada é positiva
