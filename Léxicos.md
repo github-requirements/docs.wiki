@@ -62,7 +62,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Contribuidor
 | Termo         | Contribuidor - Objeto |
 | ------------- | ------------- |
-| **Noção**       | É um tipo de usuário que teve um [pull request mesclado](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#mesclar-um-pull-request---verbo) ao projeto. É diferente de [[colaborador]].  |
+| **Noção**       | É um tipo de usuário que teve um [pull request mesclado](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#mesclar-um-pull-request---verbo) ao projeto. É diferente de [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicoS#colaborador).  |
 | **Impacto**     | O seu nome é incluído no projeto como contribuidor. |
 | **Sinônimos** | Desenvolvedor |
 
