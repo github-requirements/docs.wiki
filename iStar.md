@@ -1,3 +1,10 @@
+### Diagrama Completo
+O diagrama completo contém todas as ligações
+![dependency diagram](images/istar/full.png)  
+**Versão:** 2.0
+###### Versões Anteriores
+* [**Versão 1.0**](images/istar/full-v1.png)
+
 ### Dependência
 ![dependency diagram](images/istar/dependency.png)  
 **Versão:** 2.0
