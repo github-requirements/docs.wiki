@@ -102,20 +102,3 @@ gerenciamento mais horizontal, contribuindo para o aumento de riscos e não cump
 * i(p3): Promove a integração contínua e a transparência sobre o andamento do projeto.  
 * i(p4): Proporciona uma gerencia remota.
 * P1: A horizontalidade criada é positiva.  
-
-### 6. Gerenciamento de Comunidade (Community Management)
-#### 6.1. Diagrama
-![community-management-v1](images/argumentation/community-management-v1.png)
-
-#### 6.2. Informações
-* Data: 05/09/2017  
-* Autor: Victor Leite
-* Versão: 1.0
-
-#### 6.3. Argumentações
-* i(p1): Criação de ferramentas para gerenciamento de projetos de tecnologia
-* i(p2): Perde-se hierarquia dos diferentes papeis do ciclo de desenvolvimento de software. Deixando o
-gerenciamento mais horizontal, contribuindo para o aumento de riscos e não cumprimento de prazos. 
-* i(p3): Promove a integração contínua e a transparência sobre o andamento do projeto
-* i(p4): Proporciona uma gerencia remota.
-* P1: A horizontalidade criada é positiva
