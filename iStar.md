@@ -1,5 +1,5 @@
 ### Diagrama Completo
-O diagrama completo contém todas as ligações
+O diagrama completo contém todas as associações.
 ![dependency diagram](images/istar/full.png)  
 **Versão:** 2.0
 ###### Versões Anteriores
