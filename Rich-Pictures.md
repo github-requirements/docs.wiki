@@ -23,3 +23,12 @@
 * Data: 04/09/2017
 * Autor: Kairon Velozo
 * Versão: 1.1
+
+### 4. Financeiro
+#### 3.1. Imagem
+![financial-v1.png](images/rich-picture/financial-v1.png)
+#### 3.2. Informações
+* Data: 04/09/2017
+* Autor: Luiz Guilherme
+* Versão: 1.0
+
