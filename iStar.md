@@ -18,8 +18,6 @@
 #### Usuário
 ![Usuário diagram](images/istar/rationale-user.png)  
 **Versão:** 1.0
-###### Versões Anteriores
-* [**Versão 1.0**](images/istar/rationale-colaborador-v1.png)
 
 #### Contribuidor
 ![Contribuidor diagram](images/istar/rationale-contribuidor.png)  
