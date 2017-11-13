@@ -5,12 +5,12 @@ Autores: Varley e Victor
 | ------------- | ------------- |
 | **Objetivo** | Disponibilizar alterações realizadas para visualização de outros desenvolvedores e/ou gerentes |
 | **Contexto** | Após FINALIZAR alterações e realizar os PUSHs |
-| **Atores** | Contribuidor |
+| **Atores** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) |
 | **Recursos** | branches, commits, arquivos |
-| **Episódios** | Contribuidor realiza alterações no código ou implementa novo código em NOVA branch |
-| | Contribuidor realiza commit das alterações feitas |
-| | Contribuidor realiza push dos commits feitos na nova branch |
-| | Contribuidor abre pull-request para avaliação do código contido na branch |
+| **Episódios** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) realiza alterações no código ou implementa novo código em NOVA branch |
+| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) realiza commit das alterações feitas |
+| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) realiza push dos commits feitos na nova branch |
+| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) abre pull-request para avaliação do código contido na branch |
 | **Restrição** | Código ter sido desenvolvido em uma branch separada da branch principal |
 
 ### C2 - Aceitar um pull-request
@@ -18,11 +18,11 @@ Autores: Varley e Victor
 | ------------- | ------------- |
 | **Objetivo** | Realizar merge das alterações realizadas numa branch à branch principal |
 | **Contexto** | Após um pull-request ter sido ABERTO |
-| **Atores** | Colaborador |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador), [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) |
 | **Recursos** | branches, commits, arquivos, pull-request aberto |
-| **Episódios** | Contribuidor e Colaborador DISCUTEM o código contido no pull-request aberto |
-| | Contribuidor e Colaborador e/ou gerentes certificam-se de que o código está CORRETO |
-| | Colaborador aceita o pull-request aberto |
+| **Episódios** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) e [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) DISCUTEM o código contido no pull-request aberto |
+| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) e [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) e/ou gerentes certificam-se de que o código está CORRETO |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) aceita o pull-request aberto |
 | **Restrição** | Haver um pull-request aberto |
 | | O código contido no pull-request aberto estar correto |
 | **Exceção** | O código contido no pull-request aberto NÃO estar correto |
@@ -32,10 +32,10 @@ Autores: Varley e Victor
 | ------------- | ------------- |
 | **Objetivo** | Fechar um pull-request aberto SEM REALIZAR MERGE das alteração realizadas à branch principal |
 | **Contexto** | Quando código não é necessário |
-| **Atores** | Colaborador |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) |
 | **Recursos** | branches, commits, arquivos, pull-request aberto |
-| **Episódios** | Colaborador percebe que o código não é necessário ou que outra solução foi implementada em uma branch diferente |
-| | Colaborador ou gerente fecha pull-request aberto |
+| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) percebe que o código não é necessário ou que outra solução foi implementada em uma branch diferente |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) ou gerente fecha pull-request aberto |
 | **Restrição** | Haver um pull-request aberto |
 | **Exceção** | Pull-request aberto ser aceito |
 
@@ -44,12 +44,12 @@ Autores: Varley e Victor
 | ------------- | ------------- |
 | **Objetivo** | Visualizar alterações realizadas no código contido no pull-request aberto  |
 | **Contexto** | ANTES de aceitar ou fechar pull-request aberto |
-| **Atores** | Colaborador  |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador)  |
 | **Recursos** | branches, commits, arquivos, pull-request aberto, código |
-| **Episódios** | Colaborador verifica que há um pull-request aberto  |
-| | Colaborador desejam visualiza as alterações realizadas pelo código contido no pull-request aberto em comparação à branch principal |
-| | Colaborador clica no link "Files changed" na página do pull-request aberto |
-| | Colaborador visualiza as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
+| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) verifica que há um pull-request aberto  |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) desejam visualiza as alterações realizadas pelo código contido no pull-request aberto em comparação à branch principal |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica no link "Files changed" na página do pull-request aberto |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) visualiza as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
 | **Restrição** | Haver um pull-request aberto |
 
 ### C5 - Discutir o código do pull-request aberto
@@ -57,13 +57,13 @@ Autores: Varley e Victor
 | ------------- | ------------- |
 | **Objetivo** | Certificar-se de que o código contido no pull-request aberto está correto |
 | **Contexto** | ANTES de aceitar ou fechar pull-request aberto |
-| **Atores** | Colaborador |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) |
 | **Recursos** | branches, commits, arquivos, pull-request aberto, código |
-| **Episódios** | Colaborador verificam que há um pull-request aberto  |
-| | Colaborador visualizam as alterações realizadas pelo código contido no pull-request aberto em comparação à branch principal |
-| | Colaborador clicam no link "Files changed" na página do pull-request aberto |
-| | Colaborador visualizam as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
-| | Colaborador clicam no link para comentar a linha do código, todo o código ou requerir uma revisão |
+| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) verificam que há um pull-request aberto  |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) visualizam as alterações realizadas pelo código contido no pull-request aberto em comparação à branch principal |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clicam no link "Files changed" na página do pull-request aberto |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) visualizam as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clicam no link para comentar a linha do código, todo o código ou requerir uma revisão |
 | **Restrição** | Haver um pull-request aberto |
 
 | **Titulo**  | Efetuar um rebase |
@@ -72,20 +72,20 @@ Autores: Varley e Victor
 | **Contexto** | ANTES/DEPOIS de efetuar um push/commit |
 | **Atores** | Desenvolvedores |
 | **Recursos** | branches, commits |
-| **Episódios** | Colaborador realiza um commit e/ou deseja realizar um push |
-| | Colaborador verifica que houve ou não mudanças |
-| | Colaborador realiza o rebase para atualizar sua branch com a branch de destino |
+| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) realiza um commit e/ou deseja realizar um push |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) verifica que houve ou não mudanças |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) realiza o rebase para atualizar sua branch com a branch de destino |
 
 | **Titulo**  | Requerir review |
 | ------------- | ------------- |
 | **Objetivo** | Solicitar review de seu código no pull-request |
 | **Contexto** | APÓS abrir um pull-request |
-| **Atores** | Contribuidor |
+| **Atores** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) |
 | **Recursos** | branches, commits, pull-request aberto, código, arquivos |
-| **Episódios** | Contribuidor abre um pull-request |
-| | Contribuidor  navega até a pagina do pull-request |
-| | Contribuidor ou Gerente clica no link _**Reviewers**_ |
-| | Contribuidor ou Gerente digita ou clica no nome da pessoa a quem a quem será solicitada a revisão do código |
+| **Episódios** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) abre um pull-request |
+| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor)  navega até a pagina do pull-request |
+| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) ou Gerente clica no link _**Reviewers**_ |
+| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) ou Gerente digita ou clica no nome da pessoa a quem a quem será solicitada a revisão do código |
 | **Restrição** | Haver um pull-request aberto |
 | | A pessoa a quem será solicitada a revisão do código do pull-request aberto deve estar incluída no repositório do projeto |
 
@@ -95,11 +95,11 @@ Autores: Varley e Victor
 | ------------- | ------------- |
 | **Objetivo** | Ver como estava um arquivo antes de uma mudança em particular   |
 | **Contexto** | Código está hospedado no GitHub e foi feito uma alteração |
-| **Atores** | Colaborador |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) |
 | **Recursos** | Commits |
-| **Episódios** | Colaborador navega para a página principal do _repsitório_  |
-| | Colaborador clica no arquivo que se quer checar história de mudanças  |
-| | Colaborador clicam em _Blame_ para abrir o _blame view_ |
+| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) navega para a página principal do _repsitório_  |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica no arquivo que se quer checar história de mudanças  |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clicam em _Blame_ para abrir o _blame view_ |
 | **Restrição** | Ser o primeiro _commit_ |
 
 | **Titulo**  | Resolver um conflito de _merge_ no GitHub |
