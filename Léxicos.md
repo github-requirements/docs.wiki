@@ -4,7 +4,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## Símbolos
 #### .gitignore
-| Termo         | .gitignore - Objeto |
+| Termo         | Objeto |
 | ------------- | ------------- |
 | **Noção**       | É o arquivo criado automaticamente ou manualmente para definir quais arquivos não serão levados ao [repositório remoto](#reposit%C3%B3rio-remoto)  |
 | **Impacto**     | Caso utilizado o .gitignore, evita-se uma sobrecarga ou a publicação de arquivos indevidos no [repositório remoto](#reposit%C3%B3rio-remoto) |
@@ -17,8 +17,8 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | ------------- | ------------- |
 | **Noção** | Ramo paralelo de desenvolvimento |
 | | É utilizado para implementar um código paralelamente à outro |
-| **Impacto** | Desenvolvedor cria uma branch |
-| | Desenvolvedor realizar [merge](#merge) de duas branches |
+| **Impacto** | [Desenvolvedor](#usuário) cria uma branch |
+| | [Desenvolvedor](#usuário) realizar [merge](#merge) de duas branches |
 | **Sinônimos** | Ramo, thread |
 
 #### Branch Primária
@@ -29,6 +29,32 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Sinônimos** | branch estável, branch principal, branch master, master |
 
 ## C
+#### Checkout
+| Termo         | Verrbo |
+| ------------- | ------------- |
+| **Noção**       | Troca de [branch](#branch) ou restaura arquivos da árvore de trabalho  |
+| **Impacto**     | Atualiza arquivos na árvore de trabalho para coincidir com a versão no índice ou um [commit](#commit) específico. Se nenhum caminho é fornecido, também atualizará [HEAD](#head) para configurar [commit](#commit) especificado como o [commit](#commit) atual. |
+| **Sinônimos** | Desenvolvedor, usuário |
+
+#### Code
+| **Termo** | Objeto |
+| ------------- | ------------- |
+| **Noção** | Comandos ou textos em liguagem de programação implementados pelo [desenvolvedor](#usuário) |
+| **Impacto** | [Desenvolvedor](#usuário) implementa o código para a funcionalidade de pesquisa do sistema |
+| | [Desenvolvedor](#usuário) abre um pull-request com o código desenvolvido |
+| | [Desenvolvedor](#usuário) revisa o código |
+| **Sinônimos** | Comandos, texto em liguagem de programação, código |
+
+
+#### Code Review
+| **Termo** | Objeto |
+| ------------- | ------------- |
+| **Noção** | Efetuado por um ou mais [desenvolvedores](#colaborador) |
+| | Ação de revisar o [código](#code) contido (ou não) em um [pull-request](#pull-request) |
+| **Impacto** | [Desenvolvedor](#contribuidor) solicita code review para seu [pull-request](#pull-request) |
+| | Um [desenvolvedor](#colaborador) realiza o code review do [código](#code) |
+| **Sinônimos** | Revisar, avaliar [código](#code) |
+
 #### Clone
 | **Termo** | Verbo |
 | ------------- | ------------- |
@@ -36,88 +62,78 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Impacto** | O [repositório](#reposit%C3%B3rio-remoto) é copiado inteiramente para a máquina desejada e não fica atrelado a uma conta do [usuário](#usuário) que o clonou |
 | **Sinônimos** | copiar, download do repositório |
 
-#### Code
-| **Termo** | Código - Objeto |
-| ------------- | ------------- |
-| **Noção** | Comandos ou textos em liguagem de programação implementados pelo [desenvolvedor](#usuário) |
-| **Impacto** | Desenvolvedor implementa o código para a funcionalidade de pesquisa do sistema |
-| | Desenvolvedor abre um pull-request com o código desenvolvido |
-| | Desenvolvedor ou gerente revisa o código |
-| **Sinônimos** | Comandos, texto em liguagem de programação, code |
-
-#### Code Review
-| **Termo** | Objeto |
-| ------------- | ------------- |
-| **Noção** | Efetuado por um ou mais desenvolvedores e/ou gerentes |
-| | Ação de revisar o código contido (ou não) em um pull-request |
-| **Impacto** | Desenvolvedor solicita code review para seu pull-request |
-| | Um desenvolvedor ou gerente realiza o code review do código |
-| **Sinônimos** | Revisar, avaliar [código] |
 
 #### Commit
 | Termo         | Verbo/Substantivo |
 | ------------- | ------------- |
-| **Noção**       | É o nome dado ao ato de encapsular e submeter um grupo de código ao [[repositório local]], coloquialmente a ação pode ser referenciada como *commitar*.  |
-| **Impacto**     | O grupo de arquivos selecionados são reservados e preparados para serem enviados como commit ao [[repositório remoto]], gerando uma nova submissão ao [[registro de commits (log)]] |
+| **Noção**       | É o nome dado ao ato de encapsular e submeter um grupo de código ao [repositório](#repositório), coloquialmente a ação pode ser referenciada como *commitar*.  |
+| **Impacto**     | O grupo de arquivos selecionados são reservados e preparados para serem enviados como commit ao [repositório remoto](#repositório-remoto). |
+
+#### Contribuidor
+| Termo         | Objeto |
+| ------------- | ------------- |
+| **Noção**       | É um tipo de [usuário](#usuário) que teve um [pull request mesclado](#mesclar-um-pull-request---verbo) ao projeto. É diferente de [colaborador](#colaborador).  |
+| **Impacto**     | O seu nome é incluído no projeto como contribuidor. |
+| **Sinônimos** | Desenvolvedor, usuário |
+
 
 #### Colaborador
 | Termo         | Objeto |
 | ------------- | ------------- |
 | **Noção**       | É um tipo de usuário que possui total controle do [repositório remoto](#reposit%C3%B3rio-remoto)  |
-| **Impacto**     | Pode realizar todas as ações de gerenciamento em um repositório, com exceção das ações de administração.  |
-| **Sinônimos** | Desenvolvedor, usuário |
-
-#### Contribuidor
-| Termo         | Contribuidor - Objeto |
-| ------------- | ------------- |
-| **Noção**       | É um tipo de usuário que teve um [pull request mesclado](#mesclar-um-pull-request---verbo) ao projeto. É diferente de [colaborador](#colaborador).  |
-| **Impacto**     | O seu nome é incluído no projeto como contribuidor. |
+| **Impacto**     | Pode realizar todas as ações de gerenciamento em um [repositório](#repositório-remoto), inclusive alterações de configuração.  |
 | **Sinônimos** | Desenvolvedor, usuário |
 
 #### Criar um time
 | **Termo** | Verbo |
 | ------------- | ------------- |
-| **Noção** | O usuário que possuir permissão suficiente na organização pode criar um time. |
-| **Impacto** | O time é criado. |
+| **Noção** | O [usuário](#usuário) que possuir permissão suficiente na organização pode criar um time. |
+| **Impacto** | O [time](#time) é criado. |
 
 #### Criar uma organização
 | **Termo** | Verbo |
 | ------------- | ------------- |
-| **Noção** | Tarefa realizada pelo usuário. |
+| **Noção** | Tarefa realizada pelo [usuário](#usuário). |
 | | É necessária apenas uma conta criada. |
 | **Impacto** | A organização é criada. |
 
 
 ## D
 #### Downstream
-| **Termo** | O |
+| **Termo** | Estado |
 | ------------- | ------------- |
-| **Noção** | São [branches](#branch) e/ou [repositórios](#reposit%C3%B3rio-remoto), criados a partir da [branch primária](), por meio de um [clone](#clone) ou [checkout](#checkout). |
-| **Impacto** |  |
-| **Sinônimos** | Desenvolvedor |
+| **Noção** | São [branches](#branch) e/ou [repositórios](#repositório-remoto), criados a partir da [branch primária](#branch-primária), por meio de um [clone](#clone) ou [checkout](#checkout). |
+| **Impacto** | A branch ou repositório toma sempre como referência a [upstream](#upstream)  |
 
 <!-- ## E -->
 
 ## F
 #### Fetch
-| Termo         | Fetch - Verbo |
+| Termo         | Verbo |
 | ------------- | ------------- |
-| **Noção**       | É o procedimento de verificação de alterações disponíveis no [repositório remoto](#reposit%C3%B3rio-remoto), porém sem a realização do pull e é realizado pelo usuário. |
-| **Impacto**     | As mudanças são disponibilizadas na máquina local do usuário. O usuário pode consultar as alterações realizadas antes de realizar um [merge]().  |
+| **Noção**       | É o procedimento de verificação de alterações disponíveis no [repositório remoto](#reposit%C3%B3rio-remoto), porém sem a realização do [pull](#pull) e é realizado pelo [usuário](#usuário). |
+  | **Impacto**     | As mudanças são disponibilizadas na máquina local do [usuário](#usuário). O [usuário](#usuário) pode consultar as alterações realizadas antes de realizar um [merge](#merge).  |
 | **Sinônimos** | Pegar, consultar |
+
 ## G
-#### Git (plataforma)
-| Termo         | Git (plataforma) - Substantivo |
+#### Git
+| Termo         | Substantivo |
 | ------------- | ------------- |
-| **Noção**       | É a plataforma de versionamento de código, utilizada em sua versão para usuários comuns, por meio de terminal, porém também utilizada por alguns clientes gráficos. É a base do [[Github]] |
-| **Impacto**     | A existência do Git é o que possibilita qualquer funcionamento do Github, do versionamento de código e da comunidade mundial de códigos abertos  |
-#### Github (website)
-| Termo         | Github (website) - Substantivo |
+| **Noção**       | É um software de versionamento de código, utilizada em sua versão para usuários comuns, por meio de terminal, porém também utilizada por alguns clientes gráficos. É a base do [Github](#github) |
+| **Impacto**     | A existência do Git é o que possibilita qualquer funcionamento do [Github](#github), do [versionamento](#versionamento) de [código](#código) e da comunidade mundial de [códigos abertos](open-source)  |
+#### Githuh
+| Termo         | Substantivo |
 | ------------- | ------------- |
 | **Noção**       | É a plataforma web que permite a interação entre usuários e a plataforma e infraestrutura do Github, é o principal site de acesso ao Github |
 | **Impacto**     | É o centralizador da plataforma de versionamento que utiliza o [[Git]] como base para o gerenciamento de versões  |
 
-<!-- ## H -->
+## H
+#### HEAD
+| Termo         | Github (website) - Substantivo |
+| ------------- | ------------- |
+| **Noção**       | É o nome dado ao [commit](#commit) o qual, a árvore de trabalho atual, foi instanciada. Cada [branch](#branch) possui uma HEAD. |
+| **Impacto**     | Novos [commits](#commit) são adicionados a HEAD. |
+
 
 ## I
 #### Issue
@@ -170,31 +186,32 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | | Adicionar colaboradores aos repositórios. |
 | | Excluir a conta da organização. |
 
+## O
+#### open-source
+| **Termo** | Objeto |
+| ------------- | ------------- |
+| **Noção** | Denotação para softwares cujo [código-fonte](#code) é livremente distribuído e pode ser redistribuído ou modificado. |
+| **Impacto** | [Código-fonte](#code) é distribuído livremente. |
+| **Sinônimos** | código-aberto |
+
 ## P
 #### Pull
-| **Termo** | Pull - Objeto|
+| **Termo** | Objeto |
 | ------------- | ------------- |
-| **Noção** | Efetuado pelo colaborador |
+| **Noção** | [Mesclagem] de alterações no repositório remoto ao repositório local. |
 | | É efetuado quando deseja-se _importar_ (pull) o código de uma [[branch]] remota para uma [[branch]] local |
 | **Impacto** | colaborador realiza um pull da branch master |
 | **Sinônimos** | Importar, puxar |
 
 #### Pull Request (substantivo)
-| Termo         | Pull Request - Substantitivo |
+| Termo         | Substantitivo |
 | ------------- | ------------- |
 | **Noção**       | Tarefa realizada pelo contribuidor envolvido com a funcionalidade, acontece quando um conjunto de [[commits]] é realizado e outro [[colaborador]] verifica se o pedido cumpre os critérios definidos previamente. Ao aceito, a funcionalidade é transferida para outra [[branch]] |
 | **Impacto**     | O projeto recebe uma nova [[funcionalidade]] ou [[correção]] |
 
-#### Pull
-| **Termo** | Push - Objeto |
-| ------------- | ------------- |
-| **Noção** | Efetuado pelo colaborador |
-| | É efetuado quando deseja-se _enviar_ (push) o código de uma branch local para uma branch remota |
-| **Impacto** | colaborador realiza um push dos commits locais para branch master |
-| **Sinônimos** | Empurrar, enviar, mandar |
 
 #### Pull Request Aberto
-| Termo         | Pull Request Aberto - Objeto |
+| Termo         | Objeto |
 | ------------- | ------------- |
 | **Noção**     | Um [[contribuidor]] abre a requisição de envio de um [[conjunto de commits]] para outra [[branch]], alterando o estado do mesmo para *aberto* |
 | **Impacto**   | Quando um colaborador aceita o [[pull request]], o mesmo é fechado, tornando um [[pull request fechado]] |
@@ -215,21 +232,27 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 <!-- ## Q -->
 
 ## R
-#### Repositório Local
-| Termo         | Repositório Local - Objeto |
+#### Repositório
+| Termo         | objeto |
 | ------------- | ------------- |
-| **Noção**     | Repositório [[Git]] que é criado na máquina do usuário, iniciado através de um comando ou com a [[clonagem]] de um [[repositório remoto]]. Sua utilização independe do Github |
-| **Impacto**   | Objeto nos qual ações como [[push]] , [[pull]] e [[commit]] são realizadas e abriga as alterações anteriores à um [[push]]  |
+| **Noção**     | É um termo que denota o lugar onde se guarda diversas [versões](#versionar) através do registro de [commits](#commits), podendo ser dividido em várias [branches](#branch), além de conter outras informações de um software.  |
+| **Impacto**   | Versões diferentes do [código](#code) são armanezadas no repositório.  |
+
+#### Repositório Local
+| Termo         | objeto |
+| ------------- | ------------- |
+| **Noção**     | Repositório [Git](#git) que é criado na máquina do [usuário](#usuário), iniciado através de um comando ou com a [clonagem](#clone) de um [repositório remoto](#repositório-remoto). Sua utilização independe do [Github](#github) |
+| **Impacto**   | Objeto nos qual ações como [[push]] , [[pull]] e [[commit]] são realizados e abriga as alterações anteriores à um [[push]]  |
 
 #### Repositório Remoto
-| Termo         | Objeto |
+| Termo         | objeto |
 | ------------- | ------------- |
-| **Noção**     | Repositório [[Git]] que é hospedado no Github, que o foco é abrigar um repositório previamente [[local]] e agora pode ser compartilhado e utilizado por diversos [[colaboradores]]. |
+| **Noção**     | Repositório [Git](#git) que é hospedado no [Github](#github), que o foco é abrigar um repositório previamente [local](#repositório-local) e agora pode ser compartilhado e utilizado por diversos [colaboradores](#colaborador). |
 | **Impacto**   | Objeto nos qual ações como [[push]], [[pull]] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
 
 ## S
 #### Star
-| Termo         | star - verbo |
+| Termo         | verbo |
 | ------------- | ------------- |
 | **Noção**       | É o ato de favoritar um repositório do [GitHub](#github). Assim o usuário consegue rastrear [repositórios](#reposit%C3%B3rio-remoto) que ele julgue interessantes. |
 | **Impacto**     | O repositório favoritado passa a ser mostrado no perfil do usuário, na aba "Stars"|
@@ -238,10 +261,10 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 ## T
 
 #### Task
-| Termo         | task - Substantivo |
+| Termo         | objeto |
 | ------------- | ------------- |
 | **Noção**       |È uma tarefa dentro de uma lista de tarefas definidas apartir da repartição de uma issue |
-| **Impacto**     |A existência de uma task permite tratar uma issue como um processo , no qual cada task concluída mais próximo está de toda issue ser resolvida|
+| **Impacto**     |A existência de uma task permite tratar uma [issue](#issue) como um processo , no qual cada task concluída mais próximo está de toda [issue](#issue) ser resolvida|
 
 #### Time
 | **Termo** | Time |
@@ -278,19 +301,25 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## U
 #### Upstream
-| Termo         | Objeto |
+| Termo         | Estado |
 | ------------- | ------------- |
 | **Noção**     | Refere-se a uma [branch](#branch) ou [fork](#fork), a [branch primária](#branch-primária), no [[repositório](#reposit%C3%B3rio-remoto) original é referenciada como *upstream*. |
 | **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras [branches](#branch) são chamadas de [*downstream*](#downstream).  |
 #### Usuário
 | Termo         | Objeto |
 | ------------- | ------------- |
-| **Noção**     | Refere-se a uma [branch](#branch) ou [fork](#fork), a [branch primária](#branch-primária), no [[repositório](#reposit%C3%B3rio-remoto) original é referenciada como *upstream*. |
-| **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras [branches](#branch) são chamadas de [*downstream*](#downstream).  |
+| **Noção**     | Usuário da plataforma [GitHub](#github) |
+| **Impacto**   | Cria conta no [GitHub](#github), usa a plataforma. |
+| **Sinônimos**   | Desenvolvedor, colaborador, contribuidor |
 
 ## V
+#### Versionar
+| Termo         | Verbo |
+| ------------- | ------------- |
+| **Noção**     | Guardar diferentes versões de um [código](#code). |
+| **Impacto**   | As alterações são aplicadas ao [código](#code), porém há o rastreio de alterações anteriores. |
 
-## W
+
 ## W
 #### Wiki
 | Termo         | Objeto |
