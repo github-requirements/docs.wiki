@@ -2,7 +2,7 @@
 #### Diagrama
 ![nfr performance diagram](images/nfr/performance.png)
 #### Informações
-* **Autor** - 
+* **Autor** - Luiz Guilherme
 * **Versão** - 1.0
 
 #### Fontes

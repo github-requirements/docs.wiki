@@ -8,3 +8,4 @@
 | 6 | Varley Silva  | 11/09/2017 | [Acessar](https://docs.google.com/document/d/1Fb43wsHm5UOz3e8hurGEltg45oznILyh0pgr36-X4iY/edit?usp=sharing) |
 | 7 | Thiago Ribeiro | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s446/nl/176237778/9d6736b0-026d-4267-8912-61303bac4cf8?title=Entrevista%201) |
 | 8 | Thiago Ribeiro | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s446/nl/176237778/479cda49-845a-4a86-a477-992ccd8ef57a?title=Entrevista%202) |
+| 9 | Victor Leite |11/09/2017 | [Acessar](#)
