@@ -1,7 +1,7 @@
 ## Cenários relaciodados à feature _**Code Review**_ do Github
 Autores: Varley e Victor
-### C1 - Abrir um pull-request
-| **Titulo**  | Abrir um pull-request |
+### C1 - Abrir um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo)
+| **Titulo**  | Abrir um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) |
 | ------------- | ------------- |
 | **Objetivo** | Disponibilizar alterações realizadas para visualização de outros desenvolvedores e/ou gerentes |
 | **Contexto** | Após FINALIZAR alterações e realizar os PUSHs |
@@ -10,61 +10,61 @@ Autores: Varley e Victor
 | **Episódios** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) realiza alterações no código ou implementa novo código em NOVA branch |
 | | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) realiza commit das alterações feitas |
 | | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) realiza push dos commits feitos na nova branch |
-| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) abre pull-request para avaliação do código contido na branch |
+| | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) abre [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) para avaliação do código contido na branch |
 | **Restrição** | Código ter sido desenvolvido em uma branch separada da branch principal |
 
-### C2 - Aceitar um pull-request
-| **Titulo**  | Aceitar um pull-request |
+### C2 - Aceitar um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo)
+| **Titulo**  | Aceitar um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) |
 | ------------- | ------------- |
 | **Objetivo** | Realizar merge das alterações realizadas numa branch à branch principal |
-| **Contexto** | Após um pull-request ter sido ABERTO |
+| **Contexto** | Após um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) ter sido ABERTO |
 | **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador), [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) |
-| **Recursos** | branches, commits, arquivos, pull-request aberto |
-| **Episódios** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) e [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) DISCUTEM o código contido no pull-request aberto |
+| **Recursos** | branches, commits, arquivos, [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
+| **Episódios** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) e [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) DISCUTEM o código contido no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 | | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) e [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) e/ou gerentes certificam-se de que o código está CORRETO |
-| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) aceita o pull-request aberto |
-| **Restrição** | Haver um pull-request aberto |
-| | O código contido no pull-request aberto estar correto |
-| **Exceção** | O código contido no pull-request aberto NÃO estar correto |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) aceita o [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
+| **Restrição** | Haver um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
+| | O código contido no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto estar correto |
+| **Exceção** | O código contido no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto NÃO estar correto |
 
-### C3 - Fechar um pull-request
-| **Titulo**  | Fechar um pull-request |
+### C3 - Fechar um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo)
+| **Titulo**  | Fechar um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) |
 | ------------- | ------------- |
-| **Objetivo** | Fechar um pull-request aberto SEM REALIZAR MERGE das alteração realizadas à branch principal |
+| **Objetivo** | Fechar um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto SEM REALIZAR MERGE das alteração realizadas à branch principal |
 | **Contexto** | Quando código não é necessário |
 | **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) |
-| **Recursos** | branches, commits, arquivos, pull-request aberto |
+| **Recursos** | branches, commits, arquivos, [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 | **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) percebe que o código não é necessário ou que outra solução foi implementada em uma branch diferente |
-| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) ou gerente fecha pull-request aberto |
-| **Restrição** | Haver um pull-request aberto |
-| **Exceção** | Pull-request aberto ser aceito |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) ou gerente fecha [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
+| **Restrição** | Haver um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
+| **Exceção** | [Pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto ser aceito |
 
-### C4 - Utilizar o diff no pull-request aberto
-| **Titulo**  | Utilizar o diff no pull-request aberto |
+### C4 - Utilizar o diff no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto
+| **Titulo**  | Utilizar o diff no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 | ------------- | ------------- |
-| **Objetivo** | Visualizar alterações realizadas no código contido no pull-request aberto  |
-| **Contexto** | ANTES de aceitar ou fechar pull-request aberto |
+| **Objetivo** | Visualizar alterações realizadas no código contido no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto  |
+| **Contexto** | ANTES de aceitar ou fechar [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 | **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador)  |
-| **Recursos** | branches, commits, arquivos, pull-request aberto, código |
-| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) verifica que há um pull-request aberto  |
-| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) desejam visualiza as alterações realizadas pelo código contido no pull-request aberto em comparação à branch principal |
-| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica no link "Files changed" na página do pull-request aberto |
+| **Recursos** | branches, commits, arquivos, [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto, código |
+| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) verifica que há um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto  |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) desejam visualiza as alterações realizadas pelo código contido no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto em comparação à branch principal |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica no link "Files changed" na página do [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) visualiza as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
-| **Restrição** | Haver um pull-request aberto |
+| **Restrição** | Haver um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 
-### C5 - Discutir o código do pull-request aberto
-| **Titulo**  | Discutir o código do pull-request aberto |
+### C5 - Discutir o código do [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto
+| **Titulo**  | Discutir o código do [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 | ------------- | ------------- |
-| **Objetivo** | Certificar-se de que o código contido no pull-request aberto está correto |
-| **Contexto** | ANTES de aceitar ou fechar pull-request aberto |
+| **Objetivo** | Certificar-se de que o código contido no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto está correto |
+| **Contexto** | ANTES de aceitar ou fechar [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 | **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) |
-| **Recursos** | branches, commits, arquivos, pull-request aberto, código |
-| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) verificam que há um pull-request aberto  |
-| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) visualizam as alterações realizadas pelo código contido no pull-request aberto em comparação à branch principal |
-| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clicam no link "Files changed" na página do pull-request aberto |
+| **Recursos** | branches, commits, arquivos, [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto, código |
+| **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) verificam que há um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto  |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) visualizam as alterações realizadas pelo código contido no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto em comparação à branch principal |
+| | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clicam no link "Files changed" na página do [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) visualizam as linhas de código que foram alteradas, adicionadas ou excluídas ao código da branch principal |
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clicam no link para comentar a linha do código, todo o código ou requerir uma revisão |
-| **Restrição** | Haver um pull-request aberto |
+| **Restrição** | Haver um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 
 | **Titulo**  | Efetuar um rebase |
 | ------------- | ------------- |
@@ -78,8 +78,8 @@ Autores: Varley e Victor
 
 | **Titulo**  | Requerir review |
 | ------------- | ------------- |
-| **Objetivo** | Solicitar review de seu código no pull-request |
-| **Contexto** | APÓS abrir um pull-request |
+| **Objetivo** | Solicitar review de seu código no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) |
+| **Contexto** | APÓS abrir um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) |
 | **Atores** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) |
 | **Recursos** | branches, commits, pull-request aberto, código, arquivos |
 | **Episódios** | [Contribuidor](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#contribuidor) abre um pull-request |
