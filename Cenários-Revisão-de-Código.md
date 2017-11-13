@@ -66,16 +66,18 @@ Autores: Varley e Victor
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clicam no link para comentar a linha do código, todo o código ou requerir uma revisão |
 | **Restrição** | Haver um [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) aberto |
 
+### C6 - Efetuar um rebase
 | **Titulo**  | Efetuar um rebase |
 | ------------- | ------------- |
 | **Objetivo** | Atualizar a [branch](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#branch) corrente com uma nova versão da mesma ou de outra [branch](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#branch) |
 | **Contexto** | ANTES/DEPOIS de efetuar um push/[commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit) |
-| **Atores** | Desenvolvedores |
+| **Atores** | Colaborador e Contribuidor |
 | **Recursos** | [branch](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#branch)es, [commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit)s |
 | **Episódios** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) realiza um [commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit) e/ou deseja realizar um push |
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) verifica que houve ou não mudanças |
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) realiza o rebase para atualizar sua [branch](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#branch) com a [branch](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#branch) de destino |
 
+### C6 - Requerir review
 | **Titulo**  | Requerir review |
 | ------------- | ------------- |
 | **Objetivo** | Solicitar review de seu código no [pull-request](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#pull-request-substantivo) |
@@ -89,8 +91,7 @@ Autores: Varley e Victor
 | **Restrição** | Haver um pull-request aberto |
 | | A pessoa a quem será solicitada a revisão do código do pull-request aberto deve estar incluída no repositório do projeto |
 
----
-
+### C7 - Utilizar blame view
 | **Titulo**  | Utilizar blame view |
 | ------------- | ------------- |
 | **Objetivo** | Ver como estava um arquivo antes de uma mudança em particular   |
@@ -102,11 +103,12 @@ Autores: Varley e Victor
 | | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clicam em _Blame_ para abrir o _blame view_ |
 | **Restrição** | Ser o primeiro _[commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit)_ |
 
+### C8 - Resolver um conflito de _merge_ no GitHub
 | **Titulo**  | Resolver um conflito de _merge_ no GitHub |
 | ------------- | ------------- |
 | **Objetivo** | _Merjar_ pull requests resolvendo simples conflitos no GitHub  |
 | **Contexto** | Foi aberto um Pull Request e o GitHub alertou que há conflitos |
-| **Atores** | Desenvolvedores |
+| **Atores** | Colaborador e Contribuidor |
 | **Recursos** | [Commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit)s, [branch](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#branch)s, pull-request aberto |
 | **Episódios** | Desenvolvedor navega para a página principal do _repsitório_  |
 | | Desenvolvedor clica em Pull requests  |
@@ -115,3 +117,16 @@ Autores: Varley e Victor
 | | Desenvolvedor decide o que fica e o que irá sair do código em conflito |
 | | Desenvolvedor clica em "Mark as resolved" |
 | **Restrição** | Haver conflitos, Haver Pull Requests abertos |
+
+### C9- Revisar Pull-Rquest
+| **Titulo**  | Revisar Pull-Rquest |
+| ------------- | ------------- |
+| **Objetivo** | Revisar o código vindo do Pull-Request aberto  |
+| **Contexto** | Foi aberto um Pull Request, o Contribuidor selecionou um colaborador para revisar o código |
+| **Atores** | Contribuidor e Colaborador |
+| **Recursos** | [Commit](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#commit)s, [branch](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#branch)s, pull-request aberto |
+| **Episódios** | Colaborador navega para a página principal do _repsitório_  |
+| | Colaborador clica em notificações  |
+| | Colaborador seleciona a notificação onde mostra que ele foi marcado como revisor de um Pull-Request |
+| | Colaborador revisa o código  |
+| **Restrição** | Haver Pull Requests abertos, ser marcado como revisor |
