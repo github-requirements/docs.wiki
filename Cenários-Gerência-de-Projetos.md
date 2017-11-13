@@ -1,122 +1,101 @@
-# DOCUMENTO DE CASOS DE USOS
-## Tema: Gerência de Projetos| Grupo: GitHub
-### Aluno responsável: Thiago Ribeiro Pereira
+Autor: Thiago Ribeiro 
 
 
-## 1. Introdução
+| **Título** | Criar uma Issue|
+| ------------- | ------------- |
+| **Objetivo** | Rastrear idéias, aprimoramentos, tarefa ou erros para o projeto Github |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Título da [Issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
+| **Episódios** | O usuário acessa a página principal do repositório.
+| | O usuário clica em "Issues"
+| | O usuário clica em "New [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)"
+| | O usuário digita um Título
+| | O usuário clica em "Submit new [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)"
+| **Restrição** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) com um escopo bem definido. |
+| **Exceção** | A [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) proposta já foi feita e não foi rastreada. |
 
-Nesse documento é exibido as principais funcionalidades relacionadas a gerência de projetos (Project management) do GitHub, exibido em especial através de um Diagrama de Casos de Uso e suas Especificações.
+| **Título** | Adicionar uma Task list|
+| ------------- | ------------- |
+| **Objetivo** | Elaborar uma lista de tarefas, quebrando uma grande [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) em tarefas menores|
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
+| **Episódios** | O usuário acessa a página principal do repositório
+| | O usuário clica em "Issues"
+| | O usuário clica no ícone " Add a [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) list "
+| | O usuário digita sua [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) 
+| | O usuário clica em "Comment"
+| **Restrição** | Criar uma [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task)  organizada e com bons nomes|
+| **Exceção** | A [task](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task)  proposta já foi feita e não foi rastreada |
 
-## 2. Identificação dos atores
-| Ator   |      Nome do Ator      |  Descrição Ator |
-|--------|:----------------------:|:----------------:|
-| Ator 01 |  Colaborador | Uma pessoa que está envolvida em alguma organização e que possa ler, escrever ou ter permissões de administrador para um ou mais repositórios na sua organização. |
+| **Título** | Adicionar uma Label|
+| ------------- | ------------- |
+| **Objetivo** |  Atribuir uma característica ou tipo para a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue), possibilitando posteriormente encontrar rapidamente as [issues](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que estão relacionadas entre si|
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
+| **Episódios** | O usuário acessa a página principal do repositório
+| | O usuário clica em "Issues"
+| | O usuário seleciona o checkbox da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que desejar adicionar uma [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
+| | O usuário clica em ["Label"](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
+| | O usuário seleciona o tipo desejado da [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label)
+| **Restrição** | Adicionar o tipo de [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label) precisamente certo para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
+| **Exceção** | Adicionar uma [label](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#label) não apropriada para o tipo de [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
 
+| **Título** | Criar um milestone|
+| ------------- | ------------- |
+| **Objetivo** | Rastrear um projeto como parte de um objetivo maior |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Ter um título |
+| **Episódios** | O usuário acessa a página principal do repositório
+| | O usuário clica em "Issues"
+| | O usuário clica em "[Milestone](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#milestone)"
+| | O usuário clica em "new [Milestone](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#milestone)"
+| | O usuário digita um título, descrição e seleciona uma data
+| | O usuário clica em "Create [milestone](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#milestone)"
+| **Restrição** | O usuário ter inserido um título claro para a equipe |
+| **Exceção** | O usuário adicionar um [milestone](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#milestone) não apropriado para o projeto |
 
-## 3. Identificação dos Casos de Uso
-| #UC   |      Nome UC      |  Descrição UC |
-|--------|:----------------------:|:----------------:|
-| UC-01 |  Criar Issue | Uma ferramenta que armazena componentes que auxilia a rastrear idéias, aprimoramentos, tarefa ou erros para o projeto Github. |
-| UC-02 |  Criar Project Board | Uma plataforma que exibe todo o trabalho da equipe. |
-| UC-03 |  Criar Task List | Uma lista de tarefas.  |
-| UC-04 |  Criar Label | Uma característica ou tipo de uma Issue  |
-| UC-05 | Criar Milestone | Componente que informará sobre o projeto como um todo  |
-| UC-06 | Criar Assign | A atribuição de responsabilidades. |
-| UC-07 | Criar Coluna | Um componentes que armazena outros componentes em uma Project Board  |
+| **Título** | Adicionar um Assign|
+| ------------- | ------------- |
+| **Objetivo** | Atribuir até 10 companheiros de equipe um problema para garantir que a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) tem um ou vários proprietários |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Ter uma [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) |
+| **Episódios** | O usuário acessa a página principal do repositório.
+| | O usuário clica em "Issues"
+| | O usuário seleciona o checkbox da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) que deseja atribuir um proprietário
+| | O usuário clica em "Assignee"
+| | O usuário seleciona o futuro proprietário da [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)
+| **Restrição** | Atribuir precisamente os proprietários que devem assumir a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
+| **Exceção** | Atribuir um proprietário que não tem aptidão para a [issue](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue)|
 
-## 4. Diagrama de Caso de Uso
+| **Título** | Criar uma Project Board|
+| ------------- | ------------- |
+| **Objetivo** | Visualizar todo o trabalho e priorizar [issues](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#issue) ao lado do seu código, ver quais as [tasks](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#task) planejadas ou em andamento, seja em um repositório ou em toda a organização |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Um nome para a [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board) |
+| **Episódios** | O usuário acessa a página principal do repositório.
+| | O usuário clica em "Projects"
+| | O usuário clica em "New Project"
+| | O usuário digita um nome e se desejar descrição"
+| | O usuário clica em "Save project"
+| **Restrição** | A [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board) possuir um nome explicativo para o tipo de projeto e uma boa descrição |
+| **Exceção** | A [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board) ser criada e os usuários não serem diligentes em utiliza-la |
 
-<a href="http://pt-br.tinypic.com?ref=2a9nsyo" target="_blank"><img src="http://i67.tinypic.com/2a9nsyo.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
-
-## 5. Especificação dos Casos de Uso
-
-### UC-01 Criar Issue
-
-#### Atores  
-Colaborador
-
-#### Pré-Condições
-1. Colaborar deve estar logado em sua conta
-
-#### Fluxo Principal (FP)
-
-1. O usuário acessa a página principal do repositório.
-1. O usuário clica em “Issues”.
-1. O usuário clica em "New issue"
-1. O usuário digita um Título.
-1. O usuário clica em "Submit new issue"
-1. O caso de uso é encerrado.
-
-#### Fluxos de Exceção (FE)
-
-**Botão "Submit new issue" bloqueado porque campo Titulo esta em branco na criação de uma issue**
-
-1. Esse fluxo é chamado no passo 5 do FP.
-1. O caso de uso retorna ao fluxo de origem.
-
-
-#### Pós-condições
-*  Uma issue é criada e fica disponível para ser ultilizada .
-
-### UC-02 Criar Project Board
-
-#### Atores  
-Colaborador
-
-#### Pré-Condições
-1. Colaborador deve estar logado em sua conta
-1. Colaborador deve estar em um projeto e ter permissão para alterar o projeto. 
-
-#### Fluxo Principal (FP)
-
-1. O usuário acessa a página principal do repositório.
-1. O usuário clica em “Projects”.
-1. O usuário clica em "New Project".
-1. O usuário digita um nome e uma descrição.
-1. O usuário clica em "Save project".
-1. O caso de uso é encerrado.
-
-#### Fluxos de Exceção (FE)
-
-**Campo nome obrigatório em branco na criação de uma Project Board**
-1. Esse fluxo é chamado no passo 3 do FP.    
-1. O usuário clica em “Save Label”.
-1. O sistema apresenta uma mensagem de erro : “can't be blank”.
-1. O caso de uso retorna ao fluxo de origem.
-
-
-#### Pós-condições
-*  Uma Project Board é criada e fica disponível para ser ultilizada na lista de Projects.
-
-
-### UC-04 Criar Label
-
-#### Atores  
-Colaborador
-
-#### Pré-Condições
-1. Colaborar deve estar logado em sua conta
-
-#### Fluxo Principal (FP)
-
-1. O usuário acessa a página principal do repositório.    
-1. O usuário clica em “Issues”.    
-1. O usuário clica em “Labels”.
-1. O usuário clica em "New Label"
-1. O usuário digita um nome para a label.
-1. O usuário seleciona uma quadrado de cor para representar a label.
-1. O usuário clica em "Create Label"
-1. O caso de uso é encerrado.    
-
-#### Fluxos de Exceção (FE)
-
-**Campo nome obrigatório em branco na criação de uma label**
-1. Esse fluxo é chamado no passo 4 do FP.    
-1. O usuário clica em “ Create Label”
-1. O sistema apresenta uma mensagem de erro : “Name can't be blank”.
-1. O caso de uso retorna ao fluxo de origem.
-
-
-#### Pós-condições
-*  Uma label é criada e fica disponível para ser ultilizada na lista de Labels 
-
+| **Título** | Adicionar coluna em uma Project Board |
+| ------------- | ------------- |
+| **Objetivo** | Adicionar características de um modelo de controle de desenvolvimento, como o kanban |
+| **Contexto** | Gerenciamento de Projeto |
+| **Atores** | Usuário |
+| **Recursos** | Um nome para a coluna e uma [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board)|
+| **Episódios** | O usuário acessa a página principal do repositório.
+| | O usuário clica em "Projects"
+| | O usuário clica em "Add column"
+| | O usuário digita um nome para a coluna"
+| | O usuário clica em "Create column"
+| **Restrição** | A coluna possuir um nome explicativo para a etapa apropriada do projeto e estar na [Project Board](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#project-board) apropriada |
+| **Exceção** | A coluna ser criada e os usuários não serem diligentes em utiliza-la |

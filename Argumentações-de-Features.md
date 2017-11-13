@@ -32,10 +32,10 @@ Ao final do processo, obteve-se o diagrama de argumentação de cada funcionalid
 
 ### 2. Revisão de Código
 #### 2.1. Diagrama
- *Inserir*
+![code-review-v1](images/argumentation/code-review-v1.png)
 #### 2.2. Informações
 * Data: 04/09/2017
-* Autor: *inserir*
+* Autor: Thiago Ribeiro
 * Versão: 1.0
 
 #### 2.3. Argumentações
@@ -51,11 +51,11 @@ i(p4): Essa demora para ser aprovado não é algo negativo pois o dono do reposi
 ### 3. Documentação
 #### 3.1. Diagrama
 
- *Inserir*  
+![documentation-v1](images/argumentation/documentation-v1.png)
 
 #### 3.2. Informações
 * Data: 04/09/2017
-* Autor: *inserir*
+* Autor: Varley Silva
 * Versão: 1.0
 
 #### 3.2. Argumentações
@@ -68,11 +68,12 @@ i(p4): Essa demora para ser aprovado não é algo negativo pois o dono do reposi
 
 ### 4. Hospedagem de Código no GitHub (Code Hosting)
 #### 4.1. Diagrama
-*Inserir*
+
+![code-hosting-v1](images/argumentation/code-hosting-v1.png)
 
 #### 4.2. Informações
 * Data: 04/09/2017
-* Autor: *Inserir*
+* Autor: Luiz Guilherme
 * Versão: 1.0
 
 #### 4.3. Argumentações
@@ -101,15 +102,3 @@ gerenciamento mais horizontal, contribuindo para o aumento de riscos e não cump
 * i(p3): Promove a integração contínua e a transparência sobre o andamento do projeto.  
 * i(p4): Proporciona uma gerencia remota.
 * P1: A horizontalidade criada é positiva.  
-
-### 6. Gerenciamento de Comunidade (Community Management)
-#### 6.1. Diagrama
-*Inserir*
-
-#### 6.2. Informações
-* Data: *Inserir*  
-* Autor: *Inserir*
-* Versão: 1.0
-
-#### 6.3. Argumentações
-*Inserir*

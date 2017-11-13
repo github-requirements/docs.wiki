@@ -1,4 +1,5 @@
 ## Cenários relaciodados à feature _**Code Review**_ do Github
+Autores: Varley e Victor
 ### C1 - Abrir um pull-request
 | **Titulo**  | Abrir um pull-request |
 | ------------- | ------------- |
