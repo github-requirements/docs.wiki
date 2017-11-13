@@ -15,18 +15,23 @@ O diagrama completo contém todas as associações.
 
 ### Rationales
 #### GitHub
-![github diagram](images/istar/rationale-github.png)  
-**Versão:** 1.0
-
-#### Colaborador
-![colaborador diagram](images/istar/rationale-colaborador.png)  
+![github diagram](images/istar/rationale-github-v2.png)  
 **Versão:** 2.0
 ###### Versões Anteriores
+* [**Versão 1.0**](images/istar/rationale-github.png)
+
+#### Colaborador
+![colaborador diagram](images/istar/rationale-colaborador-v3.png)  
+**Versão:** 3.0
+###### Versões Anteriores
+* [**Versão 2.0**](images/istar/rationale-colaborador.png)
 * [**Versão 1.0**](images/istar/rationale-colaborador-v1.png)
 
 #### Usuário
-![Usuário diagram](images/istar/rationale-user.png)  
-**Versão:** 1.0
+![Usuário diagram](images/istar/rationale-user-v2.png)  
+**Versão:** 2.0
+###### Versões Anteriores
+* [**Versão 1.0**](images/istar/rationale-user.png)
 
 #### Contribuidor
 ![Contribuidor diagram](images/istar/rationale-contribuidor.png)  
