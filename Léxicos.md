@@ -6,8 +6,8 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### .gitignore
 | Termo         | .gitignore - Objeto |
 | ------------- | ------------- |
-| **Noção**       | É o arquivo criado automaticamente ou manualmente para definir quais arquivos não serão levados ao [[repositório remoto]]  |
-| **Impacto**     | Caso utilizado o .gitignore, evita-se uma sobrecarga ou a publicação de arquivos indevidos no [[repositório remoto]] |
+| **Noção**       | É o arquivo criado automaticamente ou manualmente para definir quais arquivos não serão levados ao [repositório remoto](#reposit%C3%B3rio-remoto)  |
+| **Impacto**     | Caso utilizado o .gitignore, evita-se uma sobrecarga ou a publicação de arquivos indevidos no [repositório remoto](#reposit%C3%B3rio-remoto) |
 
 ## A
 
@@ -18,20 +18,28 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Noção** | Ramo paralelo de desenvolvimento |
 | | É utilizado para implementar um código paralelamente à outro |
 | **Impacto** | Desenvolvedor cria uma branch |
-| | Desenvolvedor realizar merge (integra) de duas branches |
+| | Desenvolvedor realizar [merge](#merge) de duas branches |
 | **Sinônimos** | Ramo, thread |
+
+#### Branch Primária
+| **Termo** | Objeto|
+| ------------- | ------------- |
+| **Noção** | [Ramo](#branch) principal de um [repositório](#reposit%C3%B3rio) |
+| **Impacto** | As [branches](#branch) são referenciadas com base na branch principal |
+| **Sinônimos** | branch estável, branch principal, branch master, master |
 
 ## C
 #### Clone
-| **Termo** | Clone - Verbo |
+| **Termo** | Verbo |
 | ------------- | ------------- |
-| **Noção** | É o ato de copiar um [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto) para uma máquina |
-| **Impacto** | O [repositório](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto) é copiado inteiramente para a máquina desejada e não fica atrelado a uma possível conta do usuário/visitante que o clonou |
+| **Noção** | É o ato de copiar um [repositório remoto](#reposit%C3%B3rio-remoto) para uma máquina |
+| **Impacto** | O [repositório](#reposit%C3%B3rio-remoto) é copiado inteiramente para a máquina desejada e não fica atrelado a uma conta do [usuário](#usuário) que o clonou |
 | **Sinônimos** | copiar, download do repositório |
+
 #### Code
 | **Termo** | Código - Objeto |
 | ------------- | ------------- |
-| **Noção** | Comandos ou textos em liguagem de programação implementados pelo desenvolvedor |
+| **Noção** | Comandos ou textos em liguagem de programação implementados pelo [desenvolvedor](#usuário) |
 | **Impacto** | Desenvolvedor implementa o código para a funcionalidade de pesquisa do sistema |
 | | Desenvolvedor abre um pull-request com o código desenvolvido |
 | | Desenvolvedor ou gerente revisa o código |
@@ -47,7 +55,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Sinônimos** | Revisar, avaliar [código] |
 
 #### Commit
-| Termo         | Commit - Verbo/Substantivo |
+| Termo         | Verbo/Substantivo |
 | ------------- | ------------- |
 | **Noção**       | É o nome dado ao ato de encapsular e submeter um grupo de código ao [[repositório local]], coloquialmente a ação pode ser referenciada como *commitar*.  |
 | **Impacto**     | O grupo de arquivos selecionados são reservados e preparados para serem enviados como commit ao [[repositório remoto]], gerando uma nova submissão ao [[registro de commits (log)]] |
@@ -55,41 +63,48 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Colaborador
 | Termo         | Objeto |
 | ------------- | ------------- |
-| **Noção**       | É um tipo de usuário que possui total controle do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)  |
+| **Noção**       | É um tipo de usuário que possui total controle do [repositório remoto](#reposit%C3%B3rio-remoto)  |
 | **Impacto**     | Pode realizar todas as ações de gerenciamento em um repositório, com exceção das ações de administração.  |
-| **Sinônimos** | Desenvolvedor |
+| **Sinônimos** | Desenvolvedor, usuário |
 
 #### Contribuidor
 | Termo         | Contribuidor - Objeto |
 | ------------- | ------------- |
-| **Noção**       | É um tipo de usuário que teve um [pull request mesclado](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#mesclar-um-pull-request---verbo) ao projeto. É diferente de [[colaborador]].  |
+| **Noção**       | É um tipo de usuário que teve um [pull request mesclado](#mesclar-um-pull-request---verbo) ao projeto. É diferente de [colaborador](#colaborador).  |
 | **Impacto**     | O seu nome é incluído no projeto como contribuidor. |
-| **Sinônimos** | Desenvolvedor |
+| **Sinônimos** | Desenvolvedor, usuário |
 
 #### Criar um time
-| **Termo** | Criar um time |
+| **Termo** | Verbo |
 | ------------- | ------------- |
 | **Noção** | O usuário que possuir permissão suficiente na organização pode criar um time. |
 | **Impacto** | O time é criado. |
 
 #### Criar uma organização
-| **Termo** | Criar uma organização |
+| **Termo** | Verbo |
 | ------------- | ------------- |
 | **Noção** | Tarefa realizada pelo usuário. |
 | | É necessária apenas uma conta criada. |
 | **Impacto** | A organização é criada. |
 
 
-<!-- ## D
+## D
+#### Downstream
+| **Termo** | O |
+| ------------- | ------------- |
+| **Noção** | São [branches](#branch) e/ou [repositórios](#reposit%C3%B3rio-remoto), criados a partir da [branch primária](), por meio de um [clone](#clone) ou [checkout](#checkout). |
+| **Impacto** |  |
+| **Sinônimos** | Desenvolvedor |
 
-## E -->
+<!-- ## E -->
 
-## F 
+## F
 #### Fetch
 | Termo         | Fetch - Verbo |
 | ------------- | ------------- |
 | **Noção**       | É o procedimento de verificação de alterações disponíveis no [repositório remoto](#reposit%C3%B3rio-remoto), porém sem a realização do pull e é realizado pelo usuário. |
 | **Impacto**     | As mudanças são disponibilizadas na máquina local do usuário. O usuário pode consultar as alterações realizadas antes de realizar um [merge]().  |
+| **Sinônimos** | Pegar, consultar |
 ## G
 #### Git (plataforma)
 | Termo         | Git (plataforma) - Substantivo |
@@ -225,25 +240,25 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | | Excluir o time. |
 
 #### Time filho
-| **Termo** | Time filho |
+| **Termo** | Objeto |
 | ------------- | ------------- |
 | **Noção** | O time filho pertence à um único time pai. |
 | **Impacto** | Quando se adiciona um time filho ao time, o time passa a ser: ESTADO - Time pai. |
 
 #### Time pai
-| **Termo** | Time pai |
+| **Termo** | Objeto |
 | ------------- | ------------- |
 | **Noção** | O time pai possui um ou mais time(s) filho(s). |
 | **Impacto** | Um time, quando adicionado à um time pai, passa a ser: ESTADO - Time filho. |
 
 #### Time secreto
-| **Termo** | Time está secreto |
+| **Termo** | Objeto |
 | ------------- | ------------- |
 | **Noção** | Um time secreto só é visível para os membros do time e para os colaboradores da organização. |
 | **Impacto** | Quando o usuário altera a visibilidade de um time: ESTADO – Time está visível. |
 
 #### Time visível
-| **Termo** | Time está visível |
+| **Termo** | Objeto |
 | ------------- | ------------- |
 | **Noção** | Um time visível pode ser visto e mencionado por todos os membros de uma organização. |
 | **Impacto** | Quando o usuário altera a visibilidade de um time: ESTADO – Time está secreto. |
@@ -252,8 +267,13 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Upstream
 | Termo         | Objeto |
 | ------------- | ------------- |
-| **Noção**     | Refere-se a uma [[branch]] ou [[fork]], a [[branch primária]], no [[repositório]] original é referenciada como *upstream*. |
-| **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras branches são chamadas de *downstream*.  |
+| **Noção**     | Refere-se a uma [branch](#branch) ou [fork](#fork), a [branch primária](#branch-primária), no [[repositório](#reposit%C3%B3rio-remoto) original é referenciada como *upstream*. |
+| **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras [branches](#branch) são chamadas de [*downstream*](#downstream).  |
+#### Usuário
+| Termo         | Objeto |
+| ------------- | ------------- |
+| **Noção**     | Refere-se a uma [branch](#branch) ou [fork](#fork), a [branch primária](#branch-primária), no [[repositório](#reposit%C3%B3rio-remoto) original é referenciada como *upstream*. |
+| **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras [branches](#branch) são chamadas de [*downstream*](#downstream).  |
 
 ## V
 
