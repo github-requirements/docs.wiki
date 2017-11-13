@@ -137,10 +137,10 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## I
 #### Issue
-| Termo         | issue - Substantivo |
+| Termo         | objeto |
 | ------------- | ------------- |
-| **Noção**       |Um problema que foi registrado para ser resolvido, seja problemas já existentes ou novas funcionalidades. Sua ultilização também é relevante para rastrear o que tem sido feito no projeto|
-| **Impacto**     | A existência de uma issue possibilita haver uma gerência efetiva no desenvolvimento do projeto |
+| **Noção**       | Descreve, geralmente, um problema ou uma dúvida acerca do [projeto](#projeto). Sua ultilização também é relevante para rastrear o que tem sido feito no [projeto](#projeto)|
+  | **Impacto**     | A existência de uma [issue](#issue) possibilita haver uma gerência efetiva no desenvolvimento do [projeto](projeto) |
 
 <!--
 ## J
@@ -151,10 +151,17 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### label
 | Termo         | label - Substantivo |
 | ------------- | ------------- |
-| **Noção**       |Uma etiqueta que  define uma caracterítica em especial de uma issue, uma lebel revela o tipo da issue|
-| **Impacto**     |Atribuir uma label a uma issue habilita ser feito posteriormente um filtro para o tipo de issue desejada ajudando a gerência do projeto|
+| **Noção**       |Uma etiqueta que  define uma caracterítica em especial de uma [issue](#issue), uma label revela o tipo da [issue](#issue)|
+| **Impacto**     |Atribuir uma label a uma [issue](#issue) habilita ser feito posteriormente um filtro para o tipo de [issue](#issue) desejada ajudando a gerência do [projeto](#projeto)|
 
 ## M
+#### Merge
+| Termo         | Verbo |
+| ------------- | ------------- |
+| **Noção**       | É o procedimento de mesclar duas [branches](#branch) |
+| **Impacto**     | Uma [branch](#branch) é mesclada a outra. Os [commits](#commit) de uma branch são adicionados ao registro de [commits](#commit) de outra branch  |
+| **Sinônimos** | Mesclar |
+
 #### Mesclar um pull request - Verbo
 | Termo         | Push - Verbo |
 | ------------- | ------------- |
@@ -168,7 +175,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Impacto** | Realiza as ações: criar um time, renomear time, remover time, mudar visibilidade do time. |
 
 #### Milestone
-| **Termo** | Milestone - Substantivo |
+| **Termo** | Substantivo |
 | ------------- | ------------- |
 | **Noção** | Uma ferramenta que rastreia o progresso do grupo através de issues ou pull requests no repositório|
 | **Impacto** | A existência de uma issue possibilita haver uma gerência efetiva do projeto como um todo durante o desenvolvimento |
@@ -179,12 +186,12 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Organização
 | **Termo** | Organização |
 | ------------- | ------------- |
-| **Noção** | Conta compartilhada por empresas e projetos open-source. |
+| **Noção** | Conta compartilhada por empresas e [projetos](#projeto) [open-source](#open-source). |
 | | Os membros colaboram em vários projetos dentro de uma organização. |
-| **Impacto** | Inserção/exclusão de membros na organização. |
-| | Adicionar e excluir times da organização. |
-| | Adicionar colaboradores aos repositórios. |
-| | Excluir a conta da organização. |
+| **Impacto** | Inserção/exclusão de membros na [organização](#organização). |
+| | Adicionar e excluir [times](#time) da organização. |
+| | Adicionar [colaboradores](#colaborador) aos [repositórios](#repositório). |
+| | Excluir a conta da [organização](#organização). |
 
 ## O
 #### open-source
@@ -195,36 +202,43 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Sinônimos** | código-aberto |
 
 ## P
+#### Perfil
+| **Termo** | objeto |
+| ------------- | ------------- |
+| **Noção** | É uma página que contém informações como [repositórios](#repositório-remoto), [favoritos](#star), seguidores e outros [usuários](#usuário) que o [usuário](#usuário) segue. |
+| **Impacto** | Informações pessoais como e-mail, local, [organizações](#organização) e gráfico de [contribuições](#contribuidor) são apresentadas. |
+| **Sinônimos** | Profile, página pessoal |
+
 #### Pull
-| **Termo** | Objeto |
+| **Termo** | objeto |
 | ------------- | ------------- |
 | **Noção** | [Mesclagem] de alterações no repositório remoto ao repositório local. |
 | | É efetuado quando deseja-se _importar_ (pull) o código de uma [[branch]] remota para uma [[branch]] local |
 | **Impacto** | colaborador realiza um pull da branch master |
 | **Sinônimos** | Importar, puxar |
 
-#### Pull Request (substantivo)
-| Termo         | Substantitivo |
+#### Pull Request
+| Termo         | objeto |
 | ------------- | ------------- |
 | **Noção**       | Tarefa realizada pelo contribuidor envolvido com a funcionalidade, acontece quando um conjunto de [[commits]] é realizado e outro [[colaborador]] verifica se o pedido cumpre os critérios definidos previamente. Ao aceito, a funcionalidade é transferida para outra [[branch]] |
 | **Impacto**     | O projeto recebe uma nova [[funcionalidade]] ou [[correção]] |
 
 
 #### Pull Request Aberto
-| Termo         | Objeto |
+| Termo         | objeto |
 | ------------- | ------------- |
 | **Noção**     | Um [[contribuidor]] abre a requisição de envio de um [[conjunto de commits]] para outra [[branch]], alterando o estado do mesmo para *aberto* |
 | **Impacto**   | Quando um colaborador aceita o [[pull request]], o mesmo é fechado, tornando um [[pull request fechado]] |
 
 #### Pull Request Fechado
-| Termo         | Pull Request Fechado - Objeto |
+| Termo         | objeto |
 | ------------- | ------------- |
-| **Noção**     | Um [[colaborador]] aceita um [[pull request aberto]] e o estado do mesmo é alterado para *fechado* |
+| **Noção**     | Um [[colaborador]] aceita um [pull request aberto](#pull-request-aberto) e o estado do mesmo é alterado para *fechado* |
 | **Impacto**   | Um [[pull request]] é considerado resolvido e é fechado |
 
 
 #### Project Board
-| Termo         | Project Board - Substantivo |
+| Termo         | objeto |
 | ------------- | ------------- |
 | **Noção**     | São constituídas por issues, pull requests e notas que são classificados como cards em colunas de sua escolha. |
 | **Impacto**   | Um ambiente de gerenciamento é criado |
@@ -248,14 +262,14 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | Termo         | objeto |
 | ------------- | ------------- |
 | **Noção**     | Repositório [Git](#git) que é hospedado no [Github](#github), que o foco é abrigar um repositório previamente [local](#repositório-local) e agora pode ser compartilhado e utilizado por diversos [colaboradores](#colaborador). |
-| **Impacto**   | Objeto nos qual ações como [[push]], [[pull]] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao Github são utilizadas neste repositório  |
+| **Impacto**   | Objeto nos qual ações como [[push]], [[pull]] e [[commit]] são realizadas e abriga as alterações posteriores à um [[push]]. Todas as referências em relação ao [Github](#github) são utilizadas neste [repositório](#repositório)  |
 
 ## S
 #### Star
 | Termo         | verbo |
 | ------------- | ------------- |
-| **Noção**       | É o ato de favoritar um repositório do [GitHub](#github). Assim o usuário consegue rastrear [repositórios](#reposit%C3%B3rio-remoto) que ele julgue interessantes. |
-| **Impacto**     | O repositório favoritado passa a ser mostrado no perfil do usuário, na aba "Stars"|
+| **Noção**       | É o ato de favoritar um repositório do [GitHub](#github). Assim o [usuário](#usuário) consegue rastrear [repositórios](#reposit%C3%B3rio-remoto) que ele julgue interessantes. |
+| **Impacto**     | O [repositório](#repositório-remoto) favoritado passa a ser mostrado no [perfil](#perfil) do [usuário](#usuário), na aba "Stars"|
 | **Sinônimos**     |Favoritar|
 
 ## T
@@ -265,45 +279,47 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | ------------- | ------------- |
 | **Noção**       |È uma tarefa dentro de uma lista de tarefas definidas apartir da repartição de uma issue |
 | **Impacto**     |A existência de uma task permite tratar uma [issue](#issue) como um processo , no qual cada task concluída mais próximo está de toda [issue](#issue) ser resolvida|
+| **Sinônimos** | tarefa |
 
 #### Time
 | **Termo** | Time |
 | ------------- | ------------- |
-| **Noção** | Grupos de membros de uma organização. |
+| **Noção** | Grupos de membros de uma [organização](#organização). |
 | **Impacto** | Inserção/exclusão de membros no time. |
 | | Alterar a visibilidade do time. |
 | | Renomear o time. |
 | | Excluir o time. |
+| **Sinônimos** | equipe |
 
 #### Time filho
 | **Termo** | Objeto |
 | ------------- | ------------- |
-| **Noção** | O time filho pertence à um único time pai. |
-| **Impacto** | Quando se adiciona um time filho ao time, o time passa a ser: ESTADO - Time pai. |
+| **Noção** | O time filho pertence à um único [time pai](#time-pai). |
+| **Impacto** | Quando se adiciona um time filho ao [time](#time), o [time](#time) passa a ser: ESTADO - [Time pai](#time-pai). |
 
 #### Time pai
 | **Termo** | Objeto |
 | ------------- | ------------- |
-| **Noção** | O time pai possui um ou mais time(s) filho(s). |
-| **Impacto** | Um time, quando adicionado à um time pai, passa a ser: ESTADO - Time filho. |
+| **Noção** | O [time pai](#time-pai) possui um ou mais [time(s) filho(s)](#time-filho). |
+| **Impacto** | Um [time](#time), quando adicionado à um [time pai](#time-pai), passa a ser: ESTADO - [Time filho](#time). |
 
 #### Time secreto
 | **Termo** | Objeto |
 | ------------- | ------------- |
-| **Noção** | Um time secreto só é visível para os membros do time e para os colaboradores da organização. |
-| **Impacto** | Quando o usuário altera a visibilidade de um time: ESTADO – Time está visível. |
+| **Noção** | Um time secreto só é visível para os membros do [time](#time) e para os [colaboradores](#colaboradores) da [organização](#organização). |
+| **Impacto** | Quando o [usuário](#usuário) altera a visibilidade de um [time](#time): ESTADO – [Time está visível](#time-visível). |
 
 #### Time visível
 | **Termo** | Objeto |
 | ------------- | ------------- |
-| **Noção** | Um time visível pode ser visto e mencionado por todos os membros de uma organização. |
-| **Impacto** | Quando o usuário altera a visibilidade de um time: ESTADO – Time está secreto. |
+| **Noção** | Um time visível pode ser visto e mencionado por todos os membros de uma [organização](#organização). |
+| **Impacto** | Quando o [usuário](#usuário) altera a visibilidade de um [time](#time): ESTADO – [Time está secreto](#time-secreto). |
 
 ## U
 #### Upstream
 | Termo         | Estado |
 | ------------- | ------------- |
-| **Noção**     | Refere-se a uma [branch](#branch) ou [fork](#fork), a [branch primária](#branch-primária), no [[repositório](#reposit%C3%B3rio-remoto) original é referenciada como *upstream*. |
+| **Noção**     | Refere-se a uma [branch](#branch) ou [fork](#fork), a [branch primária](#branch-primária), no [repositório](#reposit%C3%B3rio-remoto) original é referenciada como *upstream*. |
 | **Impacto**   | A upstream pode ser a principal origem das mudanças futuras, já que as outras [branches](#branch) são chamadas de [*downstream*](#downstream).  |
 #### Usuário
 | Termo         | Objeto |
