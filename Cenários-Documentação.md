@@ -4,8 +4,8 @@ Autor: Kairon Velozo
 ### C1 - Criar Páginas na Wiki
 | | |
 | ------------- | ------------- |
-| **Objetivo** | Criação de páginas na _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto]()_ |
-| **Contexto** | Gerenciamento de documentação do projeto |
+| **Objetivo** | Criação de páginas na _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#repositório-remoto)_ |
+| **Contexto** | Gerenciamento de documentação do [projeto](#https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#projeto) |
 | **Atores** | [Colaborador]() |
 | **Recursos** | Título da página  |
 || Conteúdo da página  |
@@ -21,13 +21,13 @@ Autor: Kairon Velozo
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Alteração de informações e conteúdo de páginas existentes na _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
-| **Contexto** | Gerenciamento de documentação do projeto |
+| **Contexto** | Gerenciamento de [documentação](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#documentação) do [projeto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#projeto) |
 | **Atores** | [Colaborador]() |
 | **Recursos** | Título da página |
 || Conteúdo da página  |
 || Mensagem de alteração (opcional)
 | **Exceções** | Alteração para um título de página já utilizado por outra página |
-| **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa o repositório do projeto.
+| **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa o [repositório]*(https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#repositório-remoto) do [projeto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#projeto).
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki)_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa a página desejada através do menu lateral
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _Edit Page_
@@ -38,8 +38,8 @@ Autor: Kairon Velozo
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Visualizar o conteúdo de páginas existentes na _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
-| **Contexto** | Gerenciamento de documentação do projeto |
-| **Atores** | [Colaborador](), [Visitante]() |
+| **Contexto** | Gerenciamento de [documentação](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#documentação) do [projeto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#projeto) |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador), Visitante |
 | **Recursos** | Página |
 | **Exceções** | Tentar acessar uma página existente |
 | **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa o repositório do projeto.
@@ -49,8 +49,8 @@ Autor: Kairon Velozo
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Excluir páginas existentes na _[WIki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
-| **Contexto** | Gerenciamento de documentação do projeto |
-| **Atores** | [Colaborador]() |
+| **Contexto** | Gerenciamento de [documentação](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#documentação) do [projeto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#projeto) |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) |
 | **Recursos** | Página |
 | **Exceções** | Tentar excluir uma página inexistente |
 | **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa o repositório do projeto.
@@ -62,11 +62,11 @@ Autor: Kairon Velozo
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Rastrear alterações de uma página da _[WIki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
-| **Contexto** | Gerenciamento de documentação do projeto |
-| **Atores** | [Colaborador](), [Visitante]() |
+| **Contexto** | Gerenciamento de [documentação](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#documentação) do [projeto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#projeto) |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) |
 | **Recursos** | Página |
 | **Exceções** | Inexistência de múltiplas versões da página |
-| **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa o repositório do projeto.
+| **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa o [repositório](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#repositório-remoto) do [projeto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#projeto).
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _[Wiki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki)_
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa a página desejada através do menu lateral
 | | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) clica em _revisions_
@@ -76,8 +76,8 @@ Autor: Kairon Velozo
 | | |
 | ------------- | ------------- |
 | **Objetivo** | Localização especifica de páginas da _[WIki](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#wiki) do [repositório remoto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#reposit%C3%B3rio-remoto)_ |
-| **Contexto** | Gerenciamento de documentação do projeto |
-| **Atores** | [Colaborador](), [Visitante]() |
+| **Contexto** | Gerenciamento de [documentação](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#documentação) do [projeto](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#projeto) |
+| **Atores** | [Colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) |
 | **Recursos** | Título da página |
 | **Exceções** | Inexistência de páginas para o termo buscado |
 | **Episódios** | O [colaborador](https://github.com/github-requirements/docs/wiki/L%C3%A9xicos#colaborador) acessa o repositório do projeto.

@@ -6,5 +6,6 @@
 | 4 | Kairon Velozo  | 08/09/2017 | [Acessar](https://www.evernote.com/shard/s501/sh/649bd428-0af1-45a1-baa4-b205df0979f0/1319f5d76e848d46db45c9c7ae19cb8a) |
 | 5 | Kairon Velozo  | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s501/sh/d0c74176-bcbc-4f41-b4e9-a9a61efea196/91fcb2a2c78ae0153baf9cf286e3c332) |
 | 6 | Varley Silva  | 11/09/2017 | [Acessar](https://docs.google.com/document/d/1Fb43wsHm5UOz3e8hurGEltg45oznILyh0pgr36-X4iY/edit?usp=sharing) |
-| 7 | Thiago Ribeiro | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s446/nl/176237778/9d6736b0-026d-4267-8912-61303bac4cf8?title=Entrevista%201) |
-| 8 | Thiago Ribeiro | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s446/nl/176237778/479cda49-845a-4a86-a477-992ccd8ef57a?title=Entrevista%202) |
+| 7 | Thiago Ribeiro | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s446/sh/9d6736b0-026d-4267-8912-61303bac4cf8/2f1161d09158a5dda80f4c6d2858bec8) |
+| 8 | Thiago Ribeiro | 11/09/2017 | [Acessar](https://www.evernote.com/shard/s446/sh/479cda49-845a-4a86-a477-992ccd8ef57a/be5f43557c9922b81990404f2ff4260d) |
+| 9 | Victor Leite |11/09/2017 | [Acessar](https://www.evernote.com/shard/s606/sh/798cf847-564a-4126-b86f-d4e0e6a88420/88443c00c2f599cf178200c5c9c6460d)

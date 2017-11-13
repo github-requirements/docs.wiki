@@ -22,10 +22,10 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 | UC-03 |  Requerer Review | Revisão de Pull Request por um segundo ator  |
 | UC-04 |  Discutir Código | Comentar em Pull Request ou em Issues  |
 | UC-05 |  Iniciar Integração Contínua | Verificação automatizada de código  |
-| UC-06 |  Fechar Pull-Request | Insira aqui a descrição  |
+| UC-06 |  Fechar Pull-Request | Rejeição ou cancelamento de um pull request aberto  |
 | UC-07 |  Aceitar Pull-Request | Merge dos commits de um pull request aberto à branch destino  |
-| UC-08 |  Utilizar Diff | Insira aqui a descrição  |
-| UC-09 |  Revisar Código | Insira aqui a descrição  |
+| UC-08 |  Utilizar Diff | Visualização de alterações de um pull request aberto em relação à branch destino  |
+| UC-09 |  Revisar Código | Verificação do código de um pull request aberto  |
 | UC-10 |  Comentar | Insira aqui a descrição  |
 
 ## 5. Diagrama de Caso de Uso
@@ -124,27 +124,6 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 **Pós-condições**:
 * **Revisor é adicionado ao Pull Request**: O Pull Request é criado com um revisor e será só merjado a branch de destino após a revisão.
 
-### 3. UC-04 Comentar Código
-
-**Atores**: Contribuidor
-
-**Pré-Condições**:
-1. Colaborar deve estar logado em sua conta
-1. Colaborador deve ter enviado commits para o GitHub
-1. O projeto deve ter ao menos duas branchs
-1. Deve ter Pull Request aberto 
-
-**Fluxo Princicpal**:
-1. O cotribuidor entra no repositório do projeto e clica em "Pull Requests" 
-1. Contribuidor seleciona um Pull Request aberto
-1. Contribuidor clica no campo de comentário
-1. Contribuidor inseri no campo o comentário 
-1. Colaborador é notificado sobre o comentário
-
-
-**Pós-condições**:
-* **Adicionado comentário no Pull Request**: O Pull Request recebe um comentário e os envolvidos são notificados.
-
 ### 4. UC-04 Comentar Código
 
 **Atores**: Contribuidor
@@ -198,35 +177,44 @@ Através de uma análise profunda da equipe, foi decidido "dividir" o GitHub em 
 **Pós-condições**:
 * **Pull Request é analisado**: O Pull Request é analisado e retornado a métrica que a ferramenta mediu.
 
+### UC-06 Fechar Pull Request
 
+**Atores**: Colaborador, Contribuidor
 
-### UC-07 Aceitar Pull-Request
+**Pré-Condições**:
+1. Deve existir um pull request aberto
+1. Colaborar/contribuidor deve estar logado em sua conta
 
-#### Descrição
-<p align="justify">
-Este caso de uso é destinado ao usuário contribuidor que deseja aceitar um pull request aberto. Permite ao usuário contribuidor integrar realizar o merge dos commits contidos no pull request aberto à branch de destino, geralmente a branch principal do projeto.  
-</p>
+**Fluxo Principal**:
+1. O usuário acessa o repositório do projeto e clica em "Pull Requests"
+2. Na paǵina de pul requests, o usuário clica no link do pull request aberto que deseja fechar
+3. O usuário vai até o final da página, e clica no botão 'Close Pull Request', abaixo da caixa de comentário [FA01]
+4. O sistema notifica os envolvidos no pull request de que o mesmo foi fechado
 
-#### Atores
-Contribuidor, Sistema.
+**Fluxos Alternativos**
 
-#### Condições
+##### [FA01] - Deixar um comentário
+1. O usuário clica na caixa de texto
+2. O usuário deixa algum comentário antes de fechar o pull request
+3. O sistema dispara um email notificando os envolvidos no pull request do novo comentário
 
-##### _Pré-condições_
-<p align="justify">
-Caso o usuário contribuidor queira aceitar um pull request aberto, é necessário que o mesmo esteja logado no sistema e tenha as devidas permissões no repositório, além de existir um pull request aberto.
-</p>
+**Pós-condições**:
+* **Pull Request é fechado**: O Pull Request é fechado e deletado.
 
-##### _Pós-condições_
+### UC-07 Aceitar Pull Request
 
-Ao final desse caso de uso, os commits do pull request devem estar contidos na branch destino.
+Este caso de uso é destinado ao usuário contribuidor que deseja aceitar um pull request aberto. Permite ao usuário contribuidor integrar realizar o merge dos commits contidos no pull request aberto à branch de destino, geralmente a branch principal do projeto.
 
-#### Fluxo de Eventos
+**Atores**: Contribuidor, Sistema.
 
-#### Fluxo Principal
-<p align="justify">
+**Pré-condições**
+1. Existir um pull request aberto
+2. Contribuidor deve estar logado no sistema
+3. Contribuir deve possuir as devidas permissões no repositório
+
+**Fluxo Principal**
+
 O fluxo principal inicia quando o usuário contribuidor clica no link _Pull requests_, que o redirecionará para a página de listagem de pull requests do projeto. 
-</p>
 
 1. O sistema lista os pull requests abertos, se houver. [FE01]
 2. O contribuidor clica no _nome_ do pull request a ser aceito.
@@ -238,7 +226,7 @@ O fluxo principal inicia quando o usuário contribuidor clica no link _Pull requ
 8. O sistema cria um commit de merge.
 9. O caso de uso é encerrado.
 
-#### Fluxos Alternativos
+**Fluxos Alternativos**
 
 ##### [FA01] - Ver commits.
 1. O contribuidor clica no link _Commits_, no menu da página de detalhamento do pull request aberto.
@@ -253,6 +241,7 @@ O fluxo principal inicia quando o usuário contribuidor clica no link _Pull requ
 #### Fluxo de Exceção
 
 ##### [FE01] - Campo em branco
-<p aling="justify">
-No episódio 1 do fluxo principal, não existe nenhum pull request aberto. O sistema retorna a mensagem "There aren’t any open pull requests.".
-</p>
+1. No episódio 1 do fluxo principal, não existe nenhum pull request aberto. O sistema retorna a mensagem "There aren’t any open pull requests.".
+
+**Pós-condições**
+1. Ao final desse caso de uso, os commits do pull request devem estar contidos na branch destino.
