@@ -7,9 +7,10 @@ O diagrama completo contém todas as associações.
 * [**Versão 1.0**](images/istar/full-v1.png)
 
 ### Dependência
-![dependency diagram](images/istar/dependency.png)  
-**Versão:** 2.0
+![dependency diagram](images/istar/dependency-v3.png)  
+**Versão:** 3.0
 ###### Versões Anteriores
+* [**Versão 2.0**](images/istar/dependency.png)
 * [**Versão 1.0**](images/istar/dependency-v1.png)
 
 ### Rationales
