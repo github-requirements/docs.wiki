@@ -55,9 +55,9 @@ Cada etapa foi realizada e temos como objetivo analisar e inspecionar cada artef
 
 ## Formulário de Inspeção de Documentos De Software
 
-Abaixo realizamos um formulário de acordo o artigo da Lilian Aparecida Bertini, da UNIMEP, que se baseia no modelo LBCh. Link do artigo `https://www.unimep.br/phpg/bibdig/pdfs/2006/WJBIFYDXBSEG.pdf`. Acesso ao documento da aplicação no trabalho do GitHub:
+Abaixo realizamos um formulário de acordo o artigo da Lilian Aparecida Bertini, da UNIMEP, que se baseia no modelo LBCh. [Link do artigo](https://www.unimep.br/phpg/bibdig/pdfs/2006/WJBIFYDXBSEG.pdf). Acesso ao documento da aplicação no trabalho do GitHub:
 
-`https://docs.google.com/spreadsheets/d/1R5WyFsmVd84VGZ86ltrEZZnjf0WiPtOU1TG3wbqOoXU/edit?usp=sharing` 
+[Inspeção de Documento de Software](https://docs.google.com/spreadsheets/d/1R5WyFsmVd84VGZ86ltrEZZnjf0WiPtOU1TG3wbqOoXU/edit?usp=sharing)
 
 ## Referências
 * Breitman, K.; Sayão, M. Gerência de Requisitos. Simpósio Brasileiro de Engenharia de Software - SBES, 2005.
