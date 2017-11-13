@@ -30,7 +30,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## C
 #### Checkout
-| Termo         | Verrbo |
+| Termo         | Verbo |
 | ------------- | ------------- |
 | **Noção**       | Troca de [branch](#branch) ou restaura arquivos da árvore de trabalho  |
 | **Impacto**     | Atualiza arquivos na árvore de trabalho para coincidir com a versão no índice ou um [commit](#commit) específico. Se nenhum caminho é fornecido, também atualizará [HEAD](#head) para configurar [commit](#commit) especificado como o [commit](#commit) atual. |
@@ -84,26 +84,13 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Impacto**     | Pode realizar todas as ações de gerenciamento em um [repositório](#repositório-remoto), inclusive alterações de configuração.  |
 | **Sinônimos** | Desenvolvedor, usuário |
 
-#### Criar um time
-| **Termo** | Verbo |
-| ------------- | ------------- |
-| **Noção** | O [usuário](#usuário) que possuir permissão suficiente na organização pode criar um time. |
-| **Impacto** | O [time](#time) é criado. |
-
-#### Criar uma organização
-| **Termo** | Verbo |
-| ------------- | ------------- |
-| **Noção** | Tarefa realizada pelo [usuário](#usuário). |
-| | É necessária apenas uma conta criada. |
-| **Impacto** | A organização é criada. |
-
 
 ## D
 #### Downstream
 | **Termo** | Estado |
 | ------------- | ------------- |
 | **Noção** | São [branches](#branch) e/ou [repositórios](#repositório-remoto), criados a partir da [branch primária](#branch-primária), por meio de um [clone](#clone) ou [checkout](#checkout). |
-| **Impacto** | A branch ou repositório toma sempre como referência a [upstream](#upstream)  |
+| **Impacto** | A [branch](#branch) ou [repositório](#repositório) toma sempre como referência a [upstream](#upstream)  |
 
 <!-- ## E -->
 
@@ -121,15 +108,16 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | ------------- | ------------- |
 | **Noção**       | É um software de versionamento de código, utilizada em sua versão para usuários comuns, por meio de terminal, porém também utilizada por alguns clientes gráficos. É a base do [Github](#github) |
 | **Impacto**     | A existência do Git é o que possibilita qualquer funcionamento do [Github](#github), do [versionamento](#versionamento) de [código](#código) e da comunidade mundial de [códigos abertos](open-source)  |
-#### Githuh
+
+#### Github
 | Termo         | Substantivo |
 | ------------- | ------------- |
-| **Noção**       | É a plataforma web que permite a interação entre usuários e a plataforma e infraestrutura do Github, é o principal site de acesso ao Github |
-| **Impacto**     | É o centralizador da plataforma de versionamento que utiliza o [[Git]] como base para o gerenciamento de versões  |
+| **Noção**       | É a plataforma web que permite a interação entre [usuários](#usuário) e a plataforma e infraestrutura do Github, é o principal site de acesso ao Github |
+| **Impacto**     | É o centralizador da plataforma de versionamento que utiliza o [Git](#git) como base para o [gerenciamento de versões](#versionamento)  |
 
 ## H
 #### HEAD
-| Termo         | Github (website) - Substantivo |
+| Termo         | Objeto |
 | ------------- | ------------- |
 | **Noção**       | É o nome dado ao [commit](#commit) o qual, a árvore de trabalho atual, foi instanciada. Cada [branch](#branch) possui uma HEAD. |
 | **Impacto**     | Novos [commits](#commit) são adicionados a HEAD. |
@@ -137,10 +125,11 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## I
 #### Issue
-| Termo         | objeto |
+| Termo         | Objeto |
 | ------------- | ------------- |
 | **Noção**       | Descreve, geralmente, um problema ou uma dúvida acerca do [projeto](#projeto). Sua ultilização também é relevante para rastrear o que tem sido feito no [projeto](#projeto)|
   | **Impacto**     | A existência de uma [issue](#issue) possibilita haver uma gerência efetiva no desenvolvimento do [projeto](projeto) |
+  |  **Sinônimos** | Problemas, bugs |
 
 <!--
 ## J
@@ -149,30 +138,31 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 
 ## L
 #### label
-| Termo         | label - Substantivo |
+| Termo         |  Substantivo |
 | ------------- | ------------- |
 | **Noção**       |Uma etiqueta que  define uma caracterítica em especial de uma [issue](#issue), uma label revela o tipo da [issue](#issue)|
-| **Impacto**     |Atribuir uma label a uma [issue](#issue) habilita ser feito posteriormente um filtro para o tipo de [issue](#issue) desejada ajudando a gerência do [projeto](#projeto)|
+| **Impacto**     |Atribuir uma label a uma [issue](#issue) habilita a aplicação de filtros por tipo de [issue](#issue) desejada ajudando a gerência do [projeto](#projeto) na classificação dos problemas. |
+| **Sinônimos** | etiqueta, tag  |
 
 ## M
 #### Merge
-| Termo         | Verbo |
+| Termo         | verbo |
 | ------------- | ------------- |
 | **Noção**       | É o procedimento de mesclar duas [branches](#branch) |
-| **Impacto**     | Uma [branch](#branch) é mesclada a outra. Os [commits](#commit) de uma branch são adicionados ao registro de [commits](#commit) de outra branch  |
+| **Impacto**     | Uma [branch](#branch) é mesclada a outra. Os [commits](#commit) de uma [branch](#branch) são adicionados ao registro de [commits](#commit) de outra [branch](#branch)  |
 | **Sinônimos** | Mesclar |
 
-#### Mesclar um pull request - Verbo
-| Termo         | Push - Verbo |
+#### Merge pull-request
+| Termo         | verbo |
 | ------------- | ------------- |
-| **Noção**       | É o procedimento de mesclar alterações feitas por um [[colaborador]] ou um [[contribuidor]] ao [[repositório]] do projeto. |
-| **Impacto**     | As alterações são disponibilizadas no repositório. O usuário é incluído como colaborador, ou contribuidor se ele não tiver acesso de escrita ao repositório. |
+| **Noção**       | É o procedimento de mesclar alterações feitas por um [[colaborador]] ou um [[contribuidor]] ao [[repositório]] do [projeto](#projeto). |
+| **Impacto**     | As alterações são disponibilizadas no [repositório](#repositório-remoto). O [usuário](#usuário) é incluído como [colaborador](#colaborador), ou [contribuidor](#contribuidor) se ele não tiver acesso de escrita ao [repositório](#repositório-remoto). |
 
 #### Membro
-| **Termo** | Membro |
+| **Termo** | objeto |
 | ------------- | ------------- |
-| **Noção** | Usuário que possui permissões reduzidas com relação ao colaborador de uma organização |
-| **Impacto** | Realiza as ações: criar um time, renomear time, remover time, mudar visibilidade do time. |
+| **Noção** | [Usuário](#usuário) que possui permissões reduzidas com relação ao [colaborador](#colaborador) de uma [organização](#organização) |
+| **Impacto** | Realiza as ações: criar um [time](#time), renomear [time](#time), remover [time](#time), mudar visibilidade do [time](#time). |
 
 #### Milestone
 | **Termo** | Substantivo |
