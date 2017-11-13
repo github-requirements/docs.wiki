@@ -165,10 +165,10 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Impacto** | Realiza as ações: criar um [time](#time), renomear [time](#time), remover [time](#time), mudar visibilidade do [time](#time). |
 
 #### Milestone
-| **Termo** | Substantivo |
+| **Termo** | objeto |
 | ------------- | ------------- |
-| **Noção** | Uma ferramenta que rastreia o progresso do grupo através de issues ou pull requests no repositório|
-| **Impacto** | A existência de uma issue possibilita haver uma gerência efetiva do projeto como um todo durante o desenvolvimento |
+| **Noção** | Uma ferramenta que rastreia o progresso do grupo através de [issues] ou [pull requests](#pull-request) no [repositório](#repositório-remoto)|
+| **Impacto** | A existência de uma [issue](#issue) possibilita haver uma gerência efetiva do [projeto](#projeto) como um todo durante o desenvolvimento |
 
 <!-- ## N -->
 
@@ -177,15 +177,15 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 | **Termo** | Organização |
 | ------------- | ------------- |
 | **Noção** | Conta compartilhada por empresas e [projetos](#projeto) [open-source](#open-source). |
-| | Os membros colaboram em vários projetos dentro de uma organização. |
-| **Impacto** | Inserção/exclusão de membros na [organização](#organização). |
-| | Adicionar e excluir [times](#time) da organização. |
+| | Os [membros](#membro) colaboram em vários [projetos](#projeto) dentro de uma [organização](#organização). |
+| **Impacto** | Inserção/exclusão de [membros](#membro) na [organização](#organização). |
+| | Adicionar e excluir [times](#time) da [organização](#organização). |
 | | Adicionar [colaboradores](#colaborador) aos [repositórios](#repositório). |
 | | Excluir a conta da [organização](#organização). |
 
 ## O
 #### open-source
-| **Termo** | Objeto |
+| **Termo** | objeto |
 | ------------- | ------------- |
 | **Noção** | Denotação para softwares cujo [código-fonte](#code) é livremente distribuído e pode ser redistribuído ou modificado. |
 | **Impacto** | [Código-fonte](#code) é distribuído livremente. |
@@ -230,7 +230,7 @@ Na engenharia de requisitos, o significado de léxico não se mostra muito difer
 #### Project Board
 | Termo         | objeto |
 | ------------- | ------------- |
-| **Noção**     | São constituídas por issues, pull requests e notas que são classificados como cards em colunas de sua escolha. |
+| **Noção**     | São constituídas por [issues](#issue), [pull requests](#pull-request) e notas que são classificados como cards em colunas de sua escolha. |
 | **Impacto**   | Um ambiente de gerenciamento é criado |
 
 <!-- ## Q -->
