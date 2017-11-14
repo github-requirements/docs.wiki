@@ -118,7 +118,7 @@ Autores: Varley e Victor
 | | Desenvolvedor clica em "Mark as resolved" |
 | **Restrição** | Haver conflitos, Haver Pull Requests abertos |
 
-### C9 - Revisar Pull-Rquest
+### C9- Revisar Pull-Rquest
 | **Titulo**  | Revisar Pull-Rquest |
 | ------------- | ------------- |
 | **Objetivo** | Revisar o código vindo do Pull-Request aberto  |
